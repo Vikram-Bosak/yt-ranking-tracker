@@ -181,3 +181,48 @@ function doPost(e) {
     .createTextOutput(JSON.stringify({ ok: true, synced_channels: summaryList.length, scanned_at: scannedAt }))
     .setMimeType(ContentService.MimeType.JSON);
 }
+
+function doGet(e) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheets = ss.getSheets();
+  var result = {
+    ok: true,
+    spreadsheet_id: ss.getId(),
+    spreadsheet_url: ss.getUrl(),
+    channels: []
+  };
+
+  for (var i = 0; i < sheets.length; i++) {
+    var sh = sheets[i];
+    var name = sh.getName();
+    if (name.indexOf("@") !== 0) continue;
+    var lastRow = sh.getLastRow();
+    var videos = [];
+    if (lastRow >= 4) {
+      var rows = sh.getRange(4, 1, lastRow - 3, 7).getValues();
+      for (var r = 0; r < rows.length; r++) {
+        if (!rows[r][2]) continue;
+        videos.push({
+          topic: String(rows[r][0] || ""),
+          title: String(rows[r][1] || ""),
+          url: String(rows[r][2] || ""),
+          search_keywords: String(rows[r][3] || ""),
+          upload_date: String(rows[r][4] || ""),
+          upload_time: String(rows[r][5] || ""),
+          day_status: String(rows[r][6] || "")
+        });
+      }
+    }
+    var r1 = sh.getRange(1, 1, 1, 5).getValues()[0];
+    result.channels.push({
+      handle: name,
+      subscribers_text: String(r1[2] || "").replace("Subscribers: ", ""),
+      total_tracked: videos.length,
+      videos: videos
+    });
+  }
+
+  return ContentService
+    .createTextOutput(JSON.stringify(result))
+    .setMimeType(ContentService.MimeType.JSON);
+}

@@ -1,0 +1,500 @@
+const DEFAULT_REPO = "Vikram-Bosak/yt-ranking-tracker";
+const WORKFLOW_FILE = "track-channels.yml";
+
+const els = {
+  btnOpenSheet: document.getElementById("btnOpenSheet"),
+  btnScanNow: document.getElementById("btnScanNow"),
+  btnToggleSettings: document.getElementById("btnToggleSettings"),
+  settingsPanel: document.getElementById("settingsPanel"),
+  ghRepo: document.getElementById("ghRepo"),
+  ghToken: document.getElementById("ghToken"),
+  appsScriptUrl: document.getElementById("appsScriptUrl"),
+  extraChannelsIn: document.getElementById("extraChannelsIn"),
+  btnSaveSettings: document.getElementById("btnSaveSettings"),
+  btnPullSheet: document.getElementById("btnPullSheet"),
+  settingsMsg: document.getElementById("settingsMsg"),
+  scanBanner: document.getElementById("scanBanner"),
+
+  kpiChannels: document.getElementById("kpiChannels"),
+  kpiTodayLabel: document.getElementById("kpiTodayLabel"),
+  kpiTodayCount: document.getElementById("kpiTodayCount"),
+  kpiYestCount: document.getElementById("kpiYestCount"),
+  kpiTotalVideos: document.getElementById("kpiTotalVideos"),
+  kpiLastScan: document.getElementById("kpiLastScan"),
+  kpiCountdown: document.getElementById("kpiCountdown"),
+
+  channelCards: document.getElementById("channelCards"),
+  dailyChart: document.getElementById("dailyChart"),
+  btnToggleMatrix: document.getElementById("btnToggleMatrix"),
+  dailyMatrixWrap: document.getElementById("dailyMatrixWrap"),
+
+  activeChannelTitle: document.getElementById("activeChannelTitle"),
+  filteredCount: document.getElementById("filteredCount"),
+  btnExportCsv: document.getElementById("btnExportCsv"),
+  searchInput: document.getElementById("searchInput"),
+  dateFilter: document.getElementById("dateFilter"),
+  topicFilter: document.getElementById("topicFilter"),
+  btnResetFilters: document.getElementById("btnResetFilters"),
+  videosTbody: document.getElementById("videosTbody"),
+  toast: document.getElementById("toast"),
+};
+
+let dashData = null;
+let selectedChannel = "all";
+let lastFilteredRows = [];
+let scanPollTimer = null;
+
+function esc(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function showToast(msg) {
+  els.toast.textContent = msg;
+  els.toast.classList.remove("hidden");
+  setTimeout(() => els.toast.classList.add("hidden"), 1800);
+}
+
+function copyText(txt, label = "Copied!") {
+  navigator.clipboard.writeText(txt).then(() => showToast(label)).catch(() => {});
+}
+
+function guessRepo() {
+  const host = location.hostname;
+  const parts = location.pathname.split("/").filter(Boolean);
+  if (host.endsWith(".github.io") && parts.length >= 1) {
+    return `${host.replace(".github.io", "")}/${parts[0]}`;
+  }
+  return DEFAULT_REPO;
+}
+
+function loadSettings() {
+  els.ghRepo.value = localStorage.getItem("ytrt_repo") || guessRepo();
+  els.ghToken.value = localStorage.getItem("ytrt_token") || localStorage.getItem("rss_token") || "";
+  els.appsScriptUrl.value = localStorage.getItem("ytrt_gas_url") || "";
+}
+
+function saveSettings() {
+  localStorage.setItem("ytrt_repo", els.ghRepo.value.trim() || DEFAULT_REPO);
+  localStorage.setItem("ytrt_token", els.ghToken.value.trim());
+  localStorage.setItem("ytrt_gas_url", els.appsScriptUrl.value.trim());
+  els.settingsMsg.textContent = "✓ Saved!";
+  setTimeout(() => (els.settingsMsg.textContent = ""), 2000);
+}
+
+function getYesterdayIstDate(todayStr) {
+  const parts = String(todayStr || "").split("-").map(Number);
+  if (parts.length !== 3) return "";
+  const dt = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2] - 1));
+  return dt.toISOString().slice(0, 10);
+}
+
+async function fetchDashboardData() {
+  const gasUrl = els.appsScriptUrl.value.trim();
+  // Always load GitHub Pages pre-built dashboard.json first (instant & zero CORS)
+  try {
+    const res = await fetch(`data/dashboard.json?_=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) {
+      dashData = await res.json();
+    }
+  } catch (err) {
+    console.error("Failed loading dashboard.json:", err);
+  }
+
+  // Optional live overlay from Google Apps Script doGet() if user added Web App URL
+  if (gasUrl) {
+    try {
+      const gRes = await fetch(`${gasUrl}?_=${Date.now()}`, { cache: "no-store" });
+      if (gRes.ok) {
+        const gJson = await gRes.json();
+        if (gJson?.ok && Array.isArray(gJson.channels) && gJson.channels.length) {
+          mergeLiveSheetChannels(gJson);
+        }
+      }
+    } catch {}
+  }
+
+  if (dashData) {
+    renderAll();
+  }
+}
+
+function mergeLiveSheetChannels(gJson) {
+  if (!dashData) {
+    dashData = {
+      spreadsheet_id: gJson.spreadsheet_id,
+      spreadsheet_url: gJson.spreadsheet_url,
+      today_date: new Date().toISOString().slice(0, 10),
+      scanned_at_ist: "Live from Google Sheet",
+      channels: [],
+      daily_matrix_rows: [],
+    };
+  }
+  const byHandle = new Map((dashData.channels || []).map((c) => [c.handle, c]));
+  for (const ch of gJson.channels) {
+    const prev = byHandle.get(ch.handle) || {};
+    const todayDate = dashData.today_date;
+    const todayCnt = (ch.videos || []).filter((v) => v.upload_date === todayDate).length;
+    byHandle.set(ch.handle, {
+      ...prev,
+      handle: ch.handle,
+      subscribers_text: ch.subscribers_text || prev.subscribers_text || "",
+      total_tracked: ch.videos.length,
+      today_uploads_count: todayCnt,
+      videos: ch.videos,
+    });
+  }
+  dashData.channels = [...byHandle.values()];
+}
+
+function renderAll() {
+  if (!dashData) return;
+  if (dashData.spreadsheet_url) {
+    els.btnOpenSheet.href = dashData.spreadsheet_url;
+  }
+
+  const channels = dashData.channels || [];
+  const today = dashData.today_date || "";
+  const yesterday = getYesterdayIstDate(today);
+
+  let todayTotal = 0;
+  let yestTotal = 0;
+  let totalVideos = 0;
+  const topicSet = new Set();
+  const dateSet = new Set();
+
+  for (const ch of channels) {
+    totalVideos += ch.videos?.length || ch.total_tracked || 0;
+    for (const v of ch.videos || []) {
+      if (v.upload_date === today) todayTotal++;
+      if (v.upload_date === yesterday) yestTotal++;
+      if (v.topic) topicSet.add(v.topic);
+      if (v.upload_date) dateSet.add(v.upload_date);
+    }
+  }
+
+  els.kpiChannels.textContent = channels.length;
+  els.kpiTodayLabel.textContent = today || "Today";
+  els.kpiTodayCount.textContent = todayTotal;
+  els.kpiYestCount.textContent = yestTotal;
+  els.kpiTotalVideos.textContent = totalVideos;
+  els.kpiLastScan.textContent = dashData.scanned_at_ist || "-";
+
+  // Populate Topic & Date filters
+  const prevTopic = els.topicFilter.value;
+  els.topicFilter.innerHTML = `<option value="all">All Topics (${topicSet.size})</option>` +
+    [...topicSet].sort().map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  if ([...topicSet].includes(prevTopic)) els.topicFilter.value = prevTopic;
+
+  const prevDate = els.dateFilter.value;
+  const extraDates = [...dateSet].sort().reverse().slice(0, 30);
+  els.dateFilter.innerHTML = `
+    <option value="all">All Dates</option>
+    <option value="today">Today (${esc(today)})</option>
+    <option value="yesterday">Yesterday (${esc(yesterday)})</option>
+    ${extraDates.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join("")}
+  `;
+  if (["all", "today", "yesterday", ...extraDates].includes(prevDate)) {
+    els.dateFilter.value = prevDate;
+  }
+
+  renderChannelCards(channels, today);
+  renderDailyChartAndMatrix();
+  renderVideosTable();
+}
+
+function renderChannelCards(channels, today) {
+  const totalToday = channels.reduce((s, c) => s + (c.today_uploads_count || 0), 0);
+  const totalAll = channels.reduce((s, c) => s + (c.videos?.length || 0), 0);
+
+  const cards = [
+    `<div class="ch-card ${selectedChannel === "all" ? "active" : ""}" data-ch="all">
+      <div class="ch-top">
+        <span class="ch-handle">🌐 All Channels (${channels.length})</span>
+        <span class="ch-today ${totalToday > 0 ? "has" : ""}">${totalToday} Today</span>
+      </div>
+      <div class="ch-meta">Total Tracked: ${totalAll} videos</div>
+      <div class="ch-latest">Click to view combined feed</div>
+    </div>`,
+  ];
+
+  for (const ch of channels) {
+    const latest = (ch.videos || [])[0] || {};
+    const cnt = ch.today_uploads_count || 0;
+    cards.push(`
+      <div class="ch-card ${selectedChannel === ch.handle ? "active" : ""}" data-ch="${esc(ch.handle)}">
+        <div class="ch-top">
+          <span class="ch-handle">${esc(ch.handle)}</span>
+          <span class="ch-today ${cnt > 0 ? "has" : ""}">${cnt > 0 ? `+${cnt} Today` : "0 Today"}</span>
+        </div>
+        <div class="ch-meta">${esc(ch.subscribers_text || "")} · ${ch.videos?.length || 0} videos</div>
+        <div class="ch-latest" title="${esc(latest.title || "")}">
+          ${latest.title ? `▶ ${esc(latest.title)}` : "No recent videos"}
+        </div>
+        <div class="ch-meta">${latest.upload_date === today ? "🟢 " : ""}${esc(latest.upload_date || "")} ${esc(latest.upload_time || "")}</div>
+      </div>
+    `);
+  }
+
+  els.channelCards.innerHTML = cards.join("");
+  els.channelCards.querySelectorAll(".ch-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      selectedChannel = card.dataset.ch;
+      renderChannelCards(dashData.channels || [], dashData.today_date || "");
+      renderVideosTable();
+    });
+  });
+}
+
+function renderDailyChartAndMatrix() {
+  const rows = dashData.daily_matrix_rows || [];
+  if (rows.length < 2) {
+    els.dailyChart.innerHTML = `<div class="hint">No daily matrix data yet.</div>`;
+    return;
+  }
+
+  const header = rows[0];
+  const dataRows = rows.slice(1, 15).reverse(); // oldest -> newest for chart left-to-right
+  const maxTotal = Math.max(1, ...dataRows.map((r) => Number(r[r.length - 1] || 0)));
+
+  els.dailyChart.innerHTML = dataRows
+    .map((r) => {
+      const dateStr = r[0];
+      const total = Number(r[r.length - 1] || 0);
+      const hPct = Math.max(8, Math.round((total / maxTotal) * 85));
+      return `
+        <div class="bar-col" title="${esc(dateStr)}: ${total} uploads">
+          <span class="bar-count">${total}</span>
+          <div class="bar-fill" style="height:${hPct}%"></div>
+          <span class="bar-date">${esc(dateStr.slice(5))}</span>
+        </div>
+      `;
+    })
+    .join("");
+
+  // Full matrix table (newest first)
+  const thHtml = header.map((h) => `<th>${esc(h)}</th>`).join("");
+  const tbHtml = rows
+    .slice(1)
+    .map((r) => `<tr>${r.map((cell, idx) => `<td>${idx === 0 || idx === r.length - 1 ? `<strong>${esc(cell)}</strong>` : esc(cell)}</td>`).join("")}</tr>`)
+    .join("");
+
+  els.dailyMatrixWrap.innerHTML = `
+    <table class="data-table">
+      <thead><tr>${thHtml}</tr></thead>
+      <tbody>${tbHtml}</tbody>
+    </table>
+  `;
+}
+
+function renderVideosTable() {
+  const channels = dashData.channels || [];
+  const today = dashData.today_date || "";
+  const yesterday = getYesterdayIstDate(today);
+  const q = els.searchInput.value.trim().toLowerCase();
+  const dVal = els.dateFilter.value;
+  const tVal = els.topicFilter.value;
+
+  els.activeChannelTitle.textContent = selectedChannel === "all" ? "All 7 Channels" : selectedChannel;
+
+  let flat = [];
+  for (const ch of channels) {
+    if (selectedChannel !== "all" && ch.handle !== selectedChannel) continue;
+    for (const v of ch.videos || []) {
+      flat.push({ ...v, channel: ch.handle });
+    }
+  }
+
+  flat.sort((a, b) => String(b.published_utc || b.upload_date).localeCompare(String(a.published_utc || a.upload_date)));
+
+  const filtered = flat.filter((v) => {
+    if (dVal === "today" && v.upload_date !== today) return false;
+    if (dVal === "yesterday" && v.upload_date !== yesterday) return false;
+    if (dVal !== "all" && dVal !== "today" && dVal !== "yesterday" && v.upload_date !== dVal) return false;
+    if (tVal !== "all" && v.topic !== tVal) return false;
+    if (q) {
+      const hay = `${v.channel} ${v.topic} ${v.title} ${v.search_keywords}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  lastFilteredRows = filtered;
+  els.filteredCount.textContent = `${filtered.length} videos shown`;
+
+  if (!filtered.length) {
+    els.videosTbody.innerHTML = `<tr><td colspan="5" class="hint" style="padding:18px;text-align:center;">इस फ़िल्टर के लिए कोई वीडियो नहीं मिला।</td></tr>`;
+    return;
+  }
+
+  els.videosTbody.innerHTML = filtered
+    .map((v) => {
+      const isToday = v.upload_date === today;
+      return `
+        <tr>
+          <td>
+            <span class="pill-ch" data-pick-ch="${esc(v.channel)}">${esc(v.channel)}</span>
+          </td>
+          <td><span class="pill-topic">${esc(v.topic)}</span></td>
+          <td>
+            <div class="vid-title">${esc(v.title)}</div>
+            <div class="vid-links">
+              <a class="mini-btn" href="${esc(v.url)}" target="_blank" rel="noopener">▶ Watch ↗</a>
+              <button type="button" class="mini-btn btn-copy-url" data-copy="${esc(v.url)}">📋 Copy URL</button>
+            </div>
+          </td>
+          <td>
+            <div class="kw-box">
+              <span class="kw-text">${esc(v.search_keywords)}</span>
+              <button type="button" class="mini-btn btn-copy-kw" data-copy="${esc(v.search_keywords)}">📋 Copy</button>
+            </div>
+          </td>
+          <td style="white-space:nowrap;">
+            <div>${isToday ? `<span class="pill-today">TODAY</span> ` : ""}<strong>${esc(v.upload_date)}</strong></div>
+            <div class="hint">${esc(v.upload_time)}</div>
+          </td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  els.videosTbody.querySelectorAll("[data-pick-ch]").forEach((el) => {
+    el.addEventListener("click", () => {
+      selectedChannel = el.dataset.pickCh;
+      renderChannelCards(dashData.channels || [], dashData.today_date || "");
+      renderVideosTable();
+    });
+  });
+  els.videosTbody.querySelectorAll(".btn-copy-url").forEach((btn) => {
+    btn.addEventListener("click", () => copyText(btn.dataset.copy, "✓ Video Link Copied!"));
+  });
+  els.videosTbody.querySelectorAll(".btn-copy-kw").forEach((btn) => {
+    btn.addEventListener("click", () => copyText(btn.dataset.copy, "✓ Keywords Copied!"));
+  });
+}
+
+function exportFilteredCsv() {
+  if (!lastFilteredRows.length) return;
+  const headers = ["Channel", "Topic", "Video Title", "Video Link", "Search Keywords", "Upload Date", "Upload Time (IST)"];
+  const csvEscape = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
+  const lines = [
+    headers.map(csvEscape).join(","),
+    ...lastFilteredRows.map((v) =>
+      [v.channel, v.topic, v.title, v.url, v.search_keywords, v.upload_date, v.upload_time].map(csvEscape).join(",")
+    ),
+  ];
+  const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `yt_ranking_tracker_${selectedChannel === "all" ? "all" : selectedChannel}.csv`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+async function triggerScanNow() {
+  const repo = els.ghRepo.value.trim() || DEFAULT_REPO;
+  const token = els.ghToken.value.trim();
+  if (!token) {
+    els.settingsPanel.classList.remove("hidden");
+    els.settingsMsg.textContent = "Scan Now चलाने के लिए पहले GitHub PAT भरें (या हर 3 घंटे में ऑटो-स्कैन अपने-आप चलेगा)।";
+    return;
+  }
+
+  const extra = els.extraChannelsIn.value.trim();
+  els.btnScanNow.disabled = true;
+  els.scanBanner.classList.remove("hidden");
+  els.scanBanner.innerHTML = "🚀 GitHub Actions पर सभी चैनलों का लाइव स्कैन शुरू हो रहा है (~45s)...";
+
+  const dispatchedAt = Date.now();
+  try {
+    const res = await fetch(
+      `https://api.github.com/repos/${repo}/actions/workflows/${WORKFLOW_FILE}/dispatches`,
+      {
+        method: "POST",
+        headers: {
+          Accept: "application/vnd.github+json",
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: { extra_channels: extra },
+        }),
+      }
+    );
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+    if (scanPollTimer) clearInterval(scanPollTimer);
+    scanPollTimer = setInterval(async () => {
+      const rRes = await fetch(
+        `https://api.github.com/repos/${repo}/actions/workflows/${WORKFLOW_FILE}/runs?per_page=5&_=${Date.now()}`,
+        { headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}` }, cache: "no-store" }
+      );
+      if (!rRes.ok) return;
+      const rData = await rRes.json();
+      const target = (rData.workflow_runs || []).find(
+        (r) => new Date(r.created_at).getTime() >= dispatchedAt - 15000
+      );
+      if (!target) return;
+
+      if (target.status !== "completed") {
+        els.scanBanner.innerHTML = `🔄 GitHub Scan Run #${target.run_number} (${target.status}) चल रहा है... पूरा होते ही डैशबोर्ड ऑटो-रिफ्रेश होगा।`;
+        return;
+      }
+
+      clearInterval(scanPollTimer);
+      scanPollTimer = null;
+      els.btnScanNow.disabled = false;
+      els.scanBanner.innerHTML = `✅ Scan #${target.run_number} (${target.conclusion}) पूरा हुआ! नया डेटा लोड हो रहा है...`;
+      await fetchDashboardData();
+      setTimeout(() => els.scanBanner.classList.add("hidden"), 4500);
+    }, 4000);
+  } catch (err) {
+    els.btnScanNow.disabled = false;
+    els.scanBanner.innerHTML = `❌ Scan dispatch failed: ${esc(err.message)}`;
+  }
+}
+
+function updateCountdown() {
+  if (!dashData?.scanned_at_utc) return;
+  const lastMs = new Date(dashData.scanned_at_utc).getTime();
+  if (!lastMs) return;
+  const nextMs = lastMs + 3 * 3600 * 1000;
+  const diff = nextMs - Date.now();
+  if (diff <= 0) {
+    els.kpiCountdown.textContent = "Next 3h auto-scan due soon";
+    return;
+  }
+  const hrs = Math.floor(diff / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  els.kpiCountdown.textContent = `Next auto-scan in ~${hrs}h ${mins}m`;
+}
+
+// Events
+els.btnToggleSettings.addEventListener("click", () => els.settingsPanel.classList.toggle("hidden"));
+els.btnSaveSettings.addEventListener("click", saveSettings);
+els.btnPullSheet.addEventListener("click", fetchDashboardData);
+els.btnScanNow.addEventListener("click", triggerScanNow);
+els.btnToggleMatrix.addEventListener("click", () => els.dailyMatrixWrap.classList.toggle("hidden"));
+els.btnExportCsv.addEventListener("click", exportFilteredCsv);
+els.searchInput.addEventListener("input", renderVideosTable);
+els.dateFilter.addEventListener("change", renderVideosTable);
+els.topicFilter.addEventListener("change", renderVideosTable);
+els.btnResetFilters.addEventListener("click", () => {
+  selectedChannel = "all";
+  els.searchInput.value = "";
+  els.dateFilter.value = "all";
+  els.topicFilter.value = "all";
+  renderChannelCards(dashData?.channels || [], dashData?.today_date || "");
+  renderVideosTable();
+});
+
+// Boot
+loadSettings();
+fetchDashboardData();
+setInterval(updateCountdown, 30000);
+setInterval(fetchDashboardData, 5 * 60 * 1000);

@@ -46,6 +46,7 @@ def main() -> int:
     parser.add_argument("--config", default="channels.json")
     parser.add_argument("--state", default="data/state.json")
     parser.add_argument("--output", default="output/latest_report.json")
+    parser.add_argument("--dashboard-out", default="docs/data/dashboard.json")
     parser.add_argument("--extra-channels", default="", help="Comma-separated extra @handles or URLs")
     parser.add_argument("--dry-run", action="store_true", help="Scan YouTube without posting to Google Sheets")
     args = parser.parse_args()
@@ -146,6 +147,34 @@ def main() -> int:
 
     state_path.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
     out_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    if args.dashboard_out:
+        dash_path = Path(args.dashboard_out)
+        dash_path.parent.mkdir(parents=True, exist_ok=True)
+        dashboard_payload = {
+            "spreadsheet_id": cfg.get("spreadsheet_id", ""),
+            "spreadsheet_url": f"https://docs.google.com/spreadsheets/d/{cfg.get('spreadsheet_id', '')}/edit",
+            "timezone": tz_name,
+            "today_date": today_date,
+            "scanned_at_ist": scanned_at_ist,
+            "scanned_at_utc": datetime.now(ZoneInfo("UTC")).isoformat(),
+            "scan_interval_hours": 3,
+            "daily_matrix_rows": daily_matrix_rows,
+            "channels": [
+                {
+                    "channel_id": ch["channel_id"],
+                    "handle": ch["handle"],
+                    "title": ch["title"],
+                    "subscribers_text": ch["subscribers_text"],
+                    "subscribers_count": ch["subscribers_count"],
+                    "today_uploads_count": ch["today_uploads_count"],
+                    "total_tracked": ch["total_tracked"],
+                    "videos": ch["all_tracked_videos"],
+                }
+                for ch in channels_payload
+            ],
+        }
+        dash_path.write_text(json.dumps(dashboard_payload, indent=2, ensure_ascii=False), encoding="utf-8")
 
     if args.dry_run:
         print("Dry-run mode enabled: skipped Google Sheets push.")

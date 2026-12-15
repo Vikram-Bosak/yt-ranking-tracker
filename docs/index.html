@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YT Ranking Tracker — Live Dashboard &amp; Google Sheet Sync</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">LIVE 3H</span>
+        <div>
+          <h1>YouTube Ranking Tracker Dashboard</h1>
+          <p class="subtitle">सभी टॉप रैंकिंग चैनलों के नए अपलोड, टॉपिक, कीवर्ड्स और Google Sheet ट्रैकिंग — हर 3 घंटे में ऑटो-अपडेट</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a id="btnOpenSheet" class="btn btn-sheet" href="https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit" target="_blank" rel="noopener">📊 Open Google Sheet ↗</a>
+        <a class="btn btn-secondary" href="https://vikram-bosak.github.io/ranking-shorts-studio/" target="_blank" rel="noopener">🎬 Rank Studio ↗</a>
+        <button id="btnScanNow" class="btn btn-accent" type="button">🔄 Scan Now</button>
+        <button id="btnToggleSettings" class="btn btn-secondary" type="button">⚙️ Settings</button>
+      </div>
+    </header>
+
+    <section id="settingsPanel" class="card hidden">
+      <div class="card-head">
+        <h2>GitHub &amp; Google Sheet Live Connection</h2>
+        <span class="hint">सिर्फ़ आपके ब्राउज़र के localStorage में सेव होता है</span>
+      </div>
+      <div class="grid-3">
+        <label class="field">
+          <span>GitHub Repo (owner/repo)</span>
+          <input id="ghRepo" type="text" value="Vikram-Bosak/yt-ranking-tracker" />
+        </label>
+        <label class="field">
+          <span>GitHub PAT (Scan Now चलाने के लिए)</span>
+          <input id="ghToken" type="password" placeholder="ghp_xxxxxxxxxxxx" />
+        </label>
+        <label class="field">
+          <span>Apps Script URL (Optional Live Sheet Pull)</span>
+          <input id="appsScriptUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" />
+        </label>
+      </div>
+      <div class="row-actions" style="margin-top:10px;">
+        <input id="extraChannelsIn" type="text" placeholder="Optional: नया @handle जोड़कर स्कैन करें (e.g. @NewChannel)" style="max-width:380px;" />
+        <button id="btnSaveSettings" class="btn btn-primary" type="button">Save Settings</button>
+        <button id="btnPullSheet" class="btn btn-secondary" type="button">↻ Refresh Data</button>
+        <span id="settingsMsg" class="hint"></span>
+      </div>
+    </section>
+
+    <div id="scanBanner" class="card scan-banner hidden"></div>
+
+    <!-- Top KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">Tracked Channels</span>
+        <strong id="kpiChannels" class="kpi-val">-</strong>
+        <span class="kpi-sub">Top Ranking Creators</span>
+      </div>
+      <div class="kpi-card highlight">
+        <span class="kpi-label">Uploaded Today (<span id="kpiTodayLabel">-</span>)</span>
+        <strong id="kpiTodayCount" class="kpi-val">-</strong>
+        <span class="kpi-sub">नए वीडियो आज अपलोड हुए</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Uploaded Yesterday</span>
+        <strong id="kpiYestCount" class="kpi-val">-</strong>
+        <span class="kpi-sub">पिछले दिन का कुल अपलोड</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Tracked Videos</span>
+        <strong id="kpiTotalVideos" class="kpi-val">-</strong>
+        <span class="kpi-sub">Keywords &amp; Links Ready</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Last Scan &amp; Next Auto-Run</span>
+        <strong id="kpiLastScan" class="kpi-val small">-</strong>
+        <span id="kpiCountdown" class="kpi-sub">Auto-Scan Every 3 Hours</span>
+      </div>
+    </section>
+
+    <!-- Channel Selector Cards -->
+    <section class="card">
+      <div class="card-head">
+        <h2>1. Channels Overview (अलग-अलग चैनल चुनें)</h2>
+        <span class="hint">किसी भी चैनल कार्ड पर क्लिक करें — नीचे उसी चैनल की पूरी शीट खुलेगी</span>
+      </div>
+      <div id="channelCards" class="channel-cards"></div>
+    </section>
+
+    <!-- Daily Chart + Matrix -->
+    <section class="card">
+      <div class="card-head">
+        <h2>2. Daily Upload History (किस चैनल ने किस तारीख को कितने वीडियो डाले)</h2>
+        <button id="btnToggleMatrix" class="btn btn-secondary btn-sm" type="button">📅 Date Matrix Show/Hide</button>
+      </div>
+      <div id="dailyChart" class="daily-chart"></div>
+      <div id="dailyMatrixWrap" class="table-wrap hidden" style="margin-top:12px;"></div>
+    </section>
+
+    <!-- Video Feed & Search Keywords Table -->
+    <section class="card">
+      <div class="card-head">
+        <h2>3. Videos, Links &amp; Search Keywords (<span id="activeChannelTitle">All Channels</span>)</h2>
+        <div class="row-actions">
+          <span id="filteredCount" class="hint">0 videos</span>
+          <button id="btnExportCsv" class="btn btn-secondary btn-sm" type="button">⬇️ Export Excel (.csv)</button>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <input id="searchInput" type="text" placeholder="🔍 टाइटल, टॉपिक या कीवर्ड सर्च करें..." />
+        <select id="dateFilter">
+          <option value="all">All Dates</option>
+          <option value="today">Today Only</option>
+          <option value="yesterday">Yesterday Only</option>
+        </select>
+        <select id="topicFilter">
+          <option value="all">All Topics</option>
+        </select>
+        <button id="btnResetFilters" class="btn btn-secondary btn-sm" type="button">Reset</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Channel</th>
+              <th>Topic</th>
+              <th>Video Title &amp; Link</th>
+              <th>Search Keywords (Click to Copy)</th>
+              <th>Upload Date &amp; Time (IST)</th>
+            </tr>
+          </thead>
+          <tbody id="videosTbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast hidden">Copied!</div>
+  <script src="app.js"></script>
+</body>
+</html>

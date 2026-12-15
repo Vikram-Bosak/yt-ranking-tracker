@@ -3,6 +3,12 @@ name: Track Top YouTube Ranking Channels
 on:
   schedule:
     - cron: "0 */3 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "channels.json"
   workflow_dispatch:
     inputs:
       extra_channels:
@@ -13,6 +19,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "tracker-pages"
+  cancel-in-progress: false
 
 jobs:
   scan-and-sync:
@@ -41,6 +53,7 @@ jobs:
             --config channels.json \
             --state data/state.json \
             --output output/latest_report.json \
+            --dashboard-out docs/data/dashboard.json \
             --extra-channels "${{ inputs.extra_channels }}"
 
       - name: Write GitHub Step Summary
@@ -65,12 +78,24 @@ jobs:
           EOF
           cat summary.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit updated tracking state
+      - name: Commit updated tracking state & dashboard data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/state.json
+          git add data/state.json docs/data/dashboard.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update tracked channel history [skip ci]"
+            git commit -m "chore: update tracked channel history & dashboard [skip ci]"
             git push
           fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "docs"
+
+      - name: Deploy Dashboard to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
