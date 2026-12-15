@@ -118,8 +118,10 @@
         <input id="searchInput" type="text" placeholder="🔍 टाइटल, टॉपिक या कीवर्ड सर्च करें..." />
         <select id="dateFilter">
           <option value="all">All Dates</option>
-          <option value="today">Today Only</option>
-          <option value="yesterday">Yesterday Only</option>
+          <option value="24h">Last 24 Hours</option>
+          <option value="today">Today (🇮🇳 India IST)</option>
+          <option value="usa_today">Today (🇺🇸 USA EST)</option>
+          <option value="yesterday">Yesterday</option>
         </select>
         <select id="topicFilter">
           <option value="all">All Topics</option>
@@ -132,10 +134,10 @@
           <thead>
             <tr>
               <th>Channel</th>
-              <th>Topic</th>
+              <th>Upload Time (🇺🇸 USA / 🇮🇳 IST)</th>
               <th>Video Title &amp; Link</th>
+              <th>Topic</th>
               <th>Search Keywords (Click to Copy)</th>
-              <th>Upload Date &amp; Time (IST)</th>
             </tr>
           </thead>
           <tbody id="videosTbody"></tbody>

@@ -92,6 +92,40 @@ function getYesterdayIstDate(todayStr) {
   return dt.toISOString().slice(0, 10);
 }
 
+function formatTimeAgo(isoStr) {
+  if (!isoStr) return "";
+  const diffSec = Math.max(0, Math.floor((Date.now() - new Date(isoStr).getTime()) / 1000));
+  if (Number.isNaN(diffSec)) return "";
+  if (diffSec < 3600) return `${Math.max(1, Math.floor(diffSec / 60))}m ago`;
+  if (diffSec < 86400) {
+    const h = Math.floor(diffSec / 3600);
+    const m = Math.floor((diffSec % 3600) / 60);
+    return `${h}h ${m}m ago`;
+  }
+  return `${Math.floor(diffSec / 86400)}d ago`;
+}
+
+function getUsaDateTime(v) {
+  if (v.usa_date && v.usa_time) {
+    return { usaDate: v.usa_date, usaTime: v.usa_time };
+  }
+  if (!v.published_utc) return { usaDate: "", usaTime: "" };
+  try {
+    const d = new Date(v.published_utc);
+    const usaDate = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d);
+    const usaTime = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: true,
+      timeZoneName: "short",
+    }).format(d);
+    return { usaDate, usaTime };
+  } catch {
+    return { usaDate: "", usaTime: "" };
+  }
+}
+
 async function fetchDashboardData() {
   const gasUrl = els.appsScriptUrl.value.trim();
   // Always load GitHub Pages pre-built dashboard.json first (instant & zero CORS)
@@ -190,20 +224,24 @@ function renderAll() {
   if ([...topicSet].includes(prevTopic)) els.topicFilter.value = prevTopic;
 
   const prevDate = els.dateFilter.value;
+  const usaToday = dashData.usa_today_date || "";
   const extraDates = [...dateSet].sort().reverse().slice(0, 30);
   els.dateFilter.innerHTML = `
     <option value="all">All Dates</option>
-    <option value="today">Today (${esc(today)})</option>
+    <option value="24h">Last 24 Hours</option>
+    <option value="today">Today 🇮🇳 (${esc(today)})</option>
+    <option value="usa_today">Today 🇺🇸 (${esc(usaToday || today)})</option>
     <option value="yesterday">Yesterday (${esc(yesterday)})</option>
     ${extraDates.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join("")}
   `;
-  if (["all", "today", "yesterday", ...extraDates].includes(prevDate)) {
+  if (["all", "24h", "today", "usa_today", "yesterday", ...extraDates].includes(prevDate)) {
     els.dateFilter.value = prevDate;
   }
 
   renderChannelCards(channels, today);
   renderDailyChartAndMatrix();
   renderVideosTable();
+  updateCountdown();
 }
 
 function renderChannelCards(channels, today) {
@@ -223,6 +261,8 @@ function renderChannelCards(channels, today) {
 
   for (const ch of channels) {
     const latest = (ch.videos || [])[0] || {};
+    const { usaDate, usaTime } = getUsaDateTime(latest);
+    const ago = formatTimeAgo(latest.published_utc);
     const cnt = ch.today_uploads_count || 0;
     cards.push(`
       <div class="ch-card ${selectedChannel === ch.handle ? "active" : ""}" data-ch="${esc(ch.handle)}">
@@ -234,7 +274,12 @@ function renderChannelCards(channels, today) {
         <div class="ch-latest" title="${esc(latest.title || "")}">
           ${latest.title ? `▶ ${esc(latest.title)}` : "No recent videos"}
         </div>
-        <div class="ch-meta">${latest.upload_date === today ? "🟢 " : ""}${esc(latest.upload_date || "")} ${esc(latest.upload_time || "")}</div>
+        <div class="ch-meta" style="color:#67e8f9;font-weight:600;">
+          🇺🇸 ${esc(usaTime || "-")} (${esc(usaDate || "")}) ${ago ? `· ${esc(ago)}` : ""}
+        </div>
+        <div class="ch-meta">
+          🇮🇳 ${esc(latest.upload_time || "")} (${esc(latest.upload_date || "")})
+        </div>
       </div>
     `);
   }
@@ -293,10 +338,12 @@ function renderDailyChartAndMatrix() {
 function renderVideosTable() {
   const channels = dashData.channels || [];
   const today = dashData.today_date || "";
+  const usaToday = dashData.usa_today_date || "";
   const yesterday = getYesterdayIstDate(today);
   const q = els.searchInput.value.trim().toLowerCase();
   const dVal = els.dateFilter.value;
   const tVal = els.topicFilter.value;
+  const cutoff24h = Date.now() - 24 * 3600 * 1000;
 
   els.activeChannelTitle.textContent = selectedChannel === "all" ? "All 7 Channels" : selectedChannel;
 
@@ -304,16 +351,26 @@ function renderVideosTable() {
   for (const ch of channels) {
     if (selectedChannel !== "all" && ch.handle !== selectedChannel) continue;
     for (const v of ch.videos || []) {
-      flat.push({ ...v, channel: ch.handle });
+      const { usaDate, usaTime } = getUsaDateTime(v);
+      flat.push({ ...v, channel: ch.handle, usaDate, usaTime });
     }
   }
 
   flat.sort((a, b) => String(b.published_utc || b.upload_date).localeCompare(String(a.published_utc || a.upload_date)));
 
   const filtered = flat.filter((v) => {
-    if (dVal === "today" && v.upload_date !== today) return false;
-    if (dVal === "yesterday" && v.upload_date !== yesterday) return false;
-    if (dVal !== "all" && dVal !== "today" && dVal !== "yesterday" && v.upload_date !== dVal) return false;
+    if (dVal === "24h") {
+      const ts = new Date(v.published_utc || 0).getTime();
+      if (!ts || ts < cutoff24h) return false;
+    } else if (dVal === "today" && v.upload_date !== today) {
+      return false;
+    } else if (dVal === "usa_today" && v.usaDate !== usaToday) {
+      return false;
+    } else if (dVal === "yesterday" && v.upload_date !== yesterday) {
+      return false;
+    } else if (!["all", "24h", "today", "usa_today", "yesterday"].includes(dVal) && v.upload_date !== dVal) {
+      return false;
+    }
     if (tVal !== "all" && v.topic !== tVal) return false;
     if (q) {
       const hay = `${v.channel} ${v.topic} ${v.title} ${v.search_keywords}`.toLowerCase();
@@ -333,12 +390,19 @@ function renderVideosTable() {
   els.videosTbody.innerHTML = filtered
     .map((v) => {
       const isToday = v.upload_date === today;
+      const ago = formatTimeAgo(v.published_utc);
       return `
         <tr>
           <td>
             <span class="pill-ch" data-pick-ch="${esc(v.channel)}">${esc(v.channel)}</span>
           </td>
-          <td><span class="pill-topic">${esc(v.topic)}</span></td>
+          <td>
+            <div class="time-stack">
+              <div class="time-usa">🇺🇸 ${esc(v.usaTime || "-")} <span class="hint">(${esc(v.usaDate || "")})</span></div>
+              <div class="time-ist">🇮🇳 ${esc(v.upload_time)} · ${esc(v.upload_date)}</div>
+              <div class="time-ago">${isToday ? `<span class="pill-today">TODAY</span> ` : ""}${esc(ago)}</div>
+            </div>
+          </td>
           <td>
             <div class="vid-title">${esc(v.title)}</div>
             <div class="vid-links">
@@ -346,15 +410,12 @@ function renderVideosTable() {
               <button type="button" class="mini-btn btn-copy-url" data-copy="${esc(v.url)}">📋 Copy URL</button>
             </div>
           </td>
+          <td><span class="pill-topic">${esc(v.topic)}</span></td>
           <td>
             <div class="kw-box">
               <span class="kw-text">${esc(v.search_keywords)}</span>
               <button type="button" class="mini-btn btn-copy-kw" data-copy="${esc(v.search_keywords)}">📋 Copy</button>
             </div>
-          </td>
-          <td style="white-space:nowrap;">
-            <div>${isToday ? `<span class="pill-today">TODAY</span> ` : ""}<strong>${esc(v.upload_date)}</strong></div>
-            <div class="hint">${esc(v.upload_time)}</div>
           </td>
         </tr>
       `;
@@ -378,12 +439,12 @@ function renderVideosTable() {
 
 function exportFilteredCsv() {
   if (!lastFilteredRows.length) return;
-  const headers = ["Channel", "Topic", "Video Title", "Video Link", "Search Keywords", "Upload Date", "Upload Time (IST)"];
+  const headers = ["Channel", "USA Date", "USA Time", "India Date", "India Time (IST)", "Topic", "Video Title", "Video Link", "Search Keywords"];
   const csvEscape = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
   const lines = [
     headers.map(csvEscape).join(","),
     ...lastFilteredRows.map((v) =>
-      [v.channel, v.topic, v.title, v.url, v.search_keywords, v.upload_date, v.upload_time].map(csvEscape).join(",")
+      [v.channel, v.usaDate, v.usaTime, v.upload_date, v.upload_time, v.topic, v.title, v.url, v.search_keywords].map(csvEscape).join(",")
     ),
   ];
   const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });

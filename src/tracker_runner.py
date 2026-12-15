@@ -71,8 +71,11 @@ def main() -> int:
 
     state = load_json(state_path, {"channels": {}})
     now_local = datetime.now(ZoneInfo(tz_name))
+    now_usa = datetime.now(ZoneInfo("America/New_York"))
     today_date = now_local.strftime("%Y-%m-%d")
+    usa_today_date = now_usa.strftime("%Y-%m-%d")
     scanned_at_ist = now_local.strftime("%Y-%m-%d %I:%M %p IST")
+    scanned_at_usa = now_usa.strftime(f"%Y-%m-%d %I:%M %p {now_usa.tzname() or 'ET'}")
 
     channels_payload: list[dict] = []
     handles_order: list[str] = []
@@ -156,7 +159,9 @@ def main() -> int:
             "spreadsheet_url": f"https://docs.google.com/spreadsheets/d/{cfg.get('spreadsheet_id', '')}/edit",
             "timezone": tz_name,
             "today_date": today_date,
+            "usa_today_date": usa_today_date,
             "scanned_at_ist": scanned_at_ist,
+            "scanned_at_usa": scanned_at_usa,
             "scanned_at_utc": datetime.now(ZoneInfo("UTC")).isoformat(),
             "scan_interval_hours": 3,
             "daily_matrix_rows": daily_matrix_rows,

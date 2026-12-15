@@ -34,6 +34,8 @@ class VideoEntry:
     published_utc: str
     upload_date: str
     upload_time: str
+    usa_date: str
+    usa_time: str
     topic: str
     search_keywords: str
 
@@ -133,8 +135,14 @@ def resolve_channel(ref: str) -> ChannelInfo:
 def _format_local_dt(iso_ts: str, tz_name: str) -> tuple[str, str]:
     dt_utc = datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
     dt_local = dt_utc.astimezone(ZoneInfo(tz_name))
-    tz_abbr = "IST" if tz_name == "Asia/Kolkata" else dt_local.strftime("%Z")
+    tz_abbr = "IST" if tz_name == "Asia/Kolkata" else (dt_local.tzname() or "ET")
     return dt_local.strftime("%Y-%m-%d"), dt_local.strftime(f"%I:%M %p {tz_abbr}")
+
+
+def _format_ist_and_usa(iso_ts: str, tz_name: str) -> tuple[str, str, str, str]:
+    up_date, up_time = _format_local_dt(iso_ts, tz_name)
+    usa_date, usa_time = _format_local_dt(iso_ts, "America/New_York")
+    return up_date, up_time, usa_date, usa_time
 
 
 def _fetch_watch_publish_iso(video_id: str) -> str | None:
@@ -230,7 +238,7 @@ def fetch_channel_videos(
         if not vid or not pub_iso:
             continue
 
-        up_date, up_time = _format_local_dt(pub_iso, tz_name)
+        up_date, up_time, usa_date, usa_time = _format_ist_and_usa(pub_iso, tz_name)
         topic = topic_classifier(title) if topic_classifier else "Viral Moments"
         kw = keyword_generator(title, topic) if keyword_generator else title
         videos_by_id[vid] = VideoEntry(
@@ -240,6 +248,8 @@ def fetch_channel_videos(
             published_utc=pub_iso,
             upload_date=up_date,
             upload_time=up_time,
+            usa_date=usa_date,
+            usa_time=usa_time,
             topic=topic,
             search_keywords=kw,
         )
@@ -253,7 +263,7 @@ def fetch_channel_videos(
         if not pub_iso:
             continue
         title = s_title or f"Short {vid}"
-        up_date, up_time = _format_local_dt(pub_iso, tz_name)
+        up_date, up_time, usa_date, usa_time = _format_ist_and_usa(pub_iso, tz_name)
         topic = topic_classifier(title) if topic_classifier else "Viral Moments"
         kw = keyword_generator(title, topic) if keyword_generator else title
         videos_by_id[vid] = VideoEntry(
@@ -263,6 +273,8 @@ def fetch_channel_videos(
             published_utc=pub_iso,
             upload_date=up_date,
             upload_time=up_time,
+            usa_date=usa_date,
+            usa_time=usa_time,
             topic=topic,
             search_keywords=kw,
         )
