@@ -104,6 +104,14 @@ def main() -> int:
                 new_count += 1
             ch_state["videos"][v.video_id] = entry_to_dict(v)
 
+        # Ensure all historical entries in state also reflect updated short raw keywords & topics
+        for vid, v_obj in ch_state["videos"].items():
+            v_title = v_obj.get("title", "")
+            if v_title:
+                t = classify_topic(v_title)
+                v_obj["topic"] = t
+                v_obj["search_keywords"] = generate_search_keywords(v_title, t)
+
         ch_state["handle"] = info.handle
         ch_state["title"] = info.title
         ch_state["subscribers_text"] = info.subscribers_text
