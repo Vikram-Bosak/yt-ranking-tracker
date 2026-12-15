@@ -1,0 +1,76 @@
+name: Track Top YouTube Ranking Channels
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      extra_channels:
+        description: "Optional comma-separated extra @handles or URLs"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout tracker repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scan YouTube channels and sync to Google Sheets
+        env:
+          APPS_SCRIPT_WEBHOOK_URL: ${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: |
+          python3 src/tracker_runner.py \
+            --config channels.json \
+            --state data/state.json \
+            --output output/latest_report.json \
+            --extra-channels "${{ inputs.extra_channels }}"
+
+      - name: Write GitHub Step Summary
+        if: always() && hashFiles('output/latest_report.json') != ''
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+          rep = json.loads(Path("output/latest_report.json").read_text(encoding="utf-8"))
+          lines = [
+              f"## YouTube Ranking Channels Scan ({rep.get('scanned_at_ist')})",
+              "",
+              "| Channel | Subscribers | Today Uploads | Total Tracked | Latest Upload |",
+              "|---|---|---:|---:|---|",
+          ]
+          for ch in rep.get("channels", []):
+              latest = (ch.get("videos") or [{}])[0]
+              lines.append(
+                  f"| {ch['handle']} | {ch['subscribers_text']} | {ch['today_uploads_count']} | {ch['total_tracked']} | {latest.get('title', '')} ({latest.get('upload_date', '')} {latest.get('upload_time', '')}) |"
+              )
+          Path("summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          EOF
+          cat summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit updated tracking state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update tracked channel history [skip ci]"
+            git push
+          fi
