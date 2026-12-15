@@ -2,7 +2,7 @@ name: Track Top YouTube Ranking Channels
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */3 * * *"
   workflow_dispatch:
     inputs:
       extra_channels:

@@ -71,8 +71,9 @@ def parse_subscriber_number(text: str) -> int:
 
 
 def normalize_channel_url(ref: str) -> str:
-    raw = ref.strip()
+    raw = ref.strip().rstrip("/")
     if raw.startswith("http://") or raw.startswith("https://"):
+        raw = re.sub(r"/(?:shorts|videos|streams|playlists|community|featured|about)$", "", raw, flags=re.IGNORECASE)
         return raw.rstrip("/")
     if raw.startswith("UC") and len(raw) >= 22:
         return f"https://www.youtube.com/channel/{raw}"
@@ -97,11 +98,17 @@ def resolve_channel(ref: str) -> ChannelInfo:
     title_match = re.search(r'<meta property="og:title" content="([^"]+)"', html)
     title = title_match.group(1).strip() if title_match else ref.strip()
 
-    handle_match = re.search(r'https://www\.youtube\.com/(@[A-Za-z0-9_.-]+)', html)
-    if handle_match:
-        handle = handle_match.group(1)
-    elif ref.strip().startswith("@"):
+    url_handle = re.search(r'youtube\.com/(@[A-Za-z0-9_.-]+)', url)
+    vanity_handle = re.search(r'"vanityChannelUrl"\s*:\s*"https?://(?:www\.)?youtube\.com/(@[A-Za-z0-9_.-]+)"', html)
+    canonical_handle = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/(@[A-Za-z0-9_.-]+)"', html)
+    if ref.strip().startswith("@"):
         handle = ref.strip()
+    elif url_handle:
+        handle = url_handle.group(1)
+    elif vanity_handle:
+        handle = vanity_handle.group(1)
+    elif canonical_handle:
+        handle = canonical_handle.group(1)
     else:
         handle = title
 
