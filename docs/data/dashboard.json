@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-15",
   "usa_today_date": "2026-12-15",
-  "scanned_at_ist": "2026-12-15 05:54 PM IST",
-  "scanned_at_usa": "2026-12-15 07:24 AM EST",
-  "scanned_at_utc": "2026-12-15T12:24:56.365089+00:00",
+  "scanned_at_ist": "2026-12-15 07:00 PM IST",
+  "scanned_at_usa": "2026-12-15 08:30 AM EST",
+  "scanned_at_utc": "2026-12-15T13:31:10.489631+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -277,12 +277,12 @@
       "2026-11-20",
       "0",
       "0",
-      "0",
+      "1",
       "0",
       "0",
       "1",
       "0",
-      "1"
+      "2"
     ],
     [
       "2026-11-19",
@@ -587,7 +587,7 @@
       "channel_id": "UCUnbOxUiYjzRQpwMV6SAZLg",
       "handle": "@AuraShorts67",
       "title": "AuraShorts",
-      "subscribers_text": "3.14M subscribers",
+      "subscribers_text": "3.14 million subscribers",
       "subscribers_count": 3140000,
       "today_uploads_count": 2,
       "total_tracked": 20,
@@ -1068,7 +1068,7 @@
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
       "today_uploads_count": 0,
-      "total_tracked": 17,
+      "total_tracked": 18,
       "videos": [
         {
           "video_id": "pyBPSgAaHbE",
@@ -1261,6 +1261,18 @@
           "usa_time": "09:44 PM EST",
           "topic": "Animals & Pets",
           "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+        },
+        {
+          "video_id": "cSzGYGC6op4",
+          "title": "Ranking Best Sheep Moments",
+          "url": "https://www.youtube.com/watch?v=cSzGYGC6op4",
+          "published_utc": "2026-11-19T13:34:32-08:00",
+          "upload_date": "2026-11-20",
+          "upload_time": "03:04 AM IST",
+          "usa_date": "2026-11-19",
+          "usa_time": "04:34 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "sheep fail, sheep prank, sheep reaction, couple prank, mom prank"
         },
         {
           "video_id": "N38gewXyogU",
@@ -1486,8 +1498,8 @@
           "upload_time": "11:30 PM IST",
           "usa_date": "2026-12-11",
           "usa_time": "01:00 PM EST",
-          "topic": "Viral Moments & Fails",
-          "search_keywords": "dropping your phone on your face hurts differently moments, dropping your phone on your face hurts differently funny shorts, dropping your phone on your face hurts differently viral clips, viral moments shorts, Dropping your phone on your face hurts differently"
+          "topic": "Tech & Gaming",
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
         },
         {
           "video_id": "BR79LrbWCSY",
@@ -1498,8 +1510,8 @@
           "upload_time": "09:30 PM IST",
           "usa_date": "2026-12-11",
           "usa_time": "11:00 AM EST",
-          "topic": "Viral Moments & Fails",
-          "search_keywords": "horror games turn gamers into cowards moments, horror games turn gamers into cowards funny shorts, horror games turn gamers into cowards viral clips, viral moments shorts, Horror games turn gamers into cowards"
+          "topic": "Tech & Gaming",
+          "search_keywords": "horror games, into cowards, horror fail, horror prank, horror reaction"
         }
       ]
     },
@@ -1892,8 +1904,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-14",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         },
         {
           "video_id": "Rk2pU9LP_Ek",
@@ -1904,8 +1916,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-12",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         },
         {
           "video_id": "dTqjmcmuLbo",
@@ -1916,8 +1928,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-10",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         },
         {
           "video_id": "-aJQzVZ9FB8",
@@ -1928,8 +1940,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-07",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         },
         {
           "video_id": "ZX5Daz55GNU",
@@ -1940,8 +1952,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-05",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         },
         {
           "video_id": "7D1a9bJJ9C0",
@@ -1952,8 +1964,8 @@
           "upload_time": "07:30 PM IST",
           "usa_date": "2026-11-03",
           "usa_time": "09:00 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "don't check the sound moments, don't check the sound funny shorts, don't check the sound viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
         }
       ]
     },
@@ -2143,8 +2155,8 @@
           "upload_time": "07:36 PM IST",
           "usa_date": "2026-12-09",
           "usa_time": "09:06 AM EST",
-          "topic": "Voice & Sound Memes",
-          "search_keywords": "random sounds moments, random sounds funny shorts, random sounds viral clips, iconic voice memes, funny sound effect clips"
+          "topic": "Voice & Sound",
+          "search_keywords": "random sounds, random fail, random prank, random reaction, mic prank"
         },
         {
           "video_id": "VuLDRUPta1Q",
@@ -2155,8 +2167,8 @@
           "upload_time": "08:27 AM IST",
           "usa_date": "2026-12-08",
           "usa_time": "09:57 PM EST",
-          "topic": "Relationship & Family",
-          "search_keywords": "the funniest water pool moments, the funniest water pool funny shorts, the funniest water pool viral clips, funny couple moments, family prank shorts"
+          "topic": "Nature & Weather",
+          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
         },
         {
           "video_id": "_PtFZHJxqMw",
@@ -2167,8 +2179,8 @@
           "upload_time": "04:39 AM IST",
           "usa_date": "2026-12-08",
           "usa_time": "06:09 PM EST",
-          "topic": "Relationship & Family",
-          "search_keywords": "the best water pool moments, the best water pool funny shorts, the best water pool viral clips, funny couple moments, family prank shorts"
+          "topic": "Nature & Weather",
+          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
         },
         {
           "video_id": "U9qQFCN92uE",
@@ -2180,7 +2192,7 @@
           "usa_date": "2026-12-08",
           "usa_time": "11:16 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "the best parkour moments, the best parkour funny shorts, the best parkour viral clips, funny couple moments, family prank shorts"
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank"
         },
         {
           "video_id": "nJ3N96l-RbI",
@@ -2191,8 +2203,8 @@
           "upload_time": "07:56 AM IST",
           "usa_date": "2026-12-07",
           "usa_time": "09:26 PM EST",
-          "topic": "Relationship & Family",
-          "search_keywords": "the best water slide moments, the best water slide funny shorts, the best water slide viral clips, funny couple moments, family prank shorts"
+          "topic": "Nature & Weather",
+          "search_keywords": "water slide, big slide, playground slide, slide fail, snow slide"
         },
         {
           "video_id": "7f7khTv6fYg",
@@ -2204,7 +2216,7 @@
           "usa_date": "2026-12-07",
           "usa_time": "06:01 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "the best axe designs moments, the best axe designs funny shorts, the best axe designs viral clips, viral moments shorts, RANKING THE BEST AXE DESIGNS"
+          "search_keywords": "axe designs, axe fail, axe prank, axe reaction, funny fail"
         }
       ]
     }
