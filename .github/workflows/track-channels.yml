@@ -85,7 +85,10 @@ jobs:
           git add data/state.json docs/data/dashboard.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update tracked channel history & dashboard [skip ci]"
-            git push
+            git pull --rebase --autostash origin main
+            git push || (git pull --rebase --autostash origin main && git push)
+          else
+            git pull --rebase origin main || true
           fi
 
       - name: Setup Pages
@@ -96,6 +99,13 @@ jobs:
         with:
           path: "docs"
 
+  deploy-pages:
+    needs: scan-and-sync
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy Dashboard to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
