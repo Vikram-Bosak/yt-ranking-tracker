@@ -30,6 +30,7 @@ const els = {
 
   activeChannelTitle: document.getElementById("activeChannelTitle"),
   markedStats: document.getElementById("markedStats"),
+  markDbStatus: document.getElementById("markDbStatus"),
   filteredCount: document.getElementById("filteredCount"),
   btnExportCsv: document.getElementById("btnExportCsv"),
   searchInput: document.getElementById("searchInput"),
@@ -41,16 +42,64 @@ const els = {
   toast: document.getElementById("toast"),
 };
 
+const MARKS_DB_PATH = "docs/data/marks.json";
+
 let dashData = null;
 let selectedChannel = "all";
 let lastFilteredRows = [];
 let scanPollTimer = null;
 let videoMarks = {};
+let remoteMarksSha = "";
+let dbSyncTimer = null;
+let dbSyncInFlight = false;
+let dbDirty = false;
+
+function normalizeMarksMap(raw) {
+  const out = {};
+  if (!raw || typeof raw !== "object") return out;
+  for (const [k, v] of Object.entries(raw)) {
+    const key = String(k || "").trim();
+    if (key && v) out[key] = "yellow";
+  }
+  return out;
+}
+
+function encodeUtf8Base64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin);
+}
+
+function decodeUtf8Base64(b64) {
+  const bin = atob(String(b64 || "").replace(/\s+/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+function setDbStatus(mode, text) {
+  if (!els.markDbStatus) return;
+  if (!text) {
+    els.markDbStatus.innerHTML = "";
+    return;
+  }
+  const cls = mode === "ok" ? "ok" : mode === "saving" ? "saving" : "warn";
+  if (mode === "warn") {
+    els.markDbStatus.innerHTML = `<button type="button" class="db-sync-pill warn" id="btnFixDbPat">${esc(text)}</button>`;
+    document.getElementById("btnFixDbPat")?.addEventListener("click", () => {
+      els.settingsPanel?.classList.remove("hidden");
+      els.ghToken?.focus();
+    });
+  } else {
+    els.markDbStatus.innerHTML = `<span class="db-sync-pill ${cls}">${esc(text)}</span>`;
+  }
+}
 
 function loadVideoMarks() {
   try {
     const raw = JSON.parse(localStorage.getItem("ytrt_video_marks") || "{}");
-    videoMarks = raw && typeof raw === "object" ? raw : {};
+    videoMarks = normalizeMarksMap(raw);
   } catch {
     videoMarks = {};
   }
@@ -60,27 +109,174 @@ function saveVideoMarks() {
   localStorage.setItem("ytrt_video_marks", JSON.stringify(videoMarks));
 }
 
+async function fetchMarksFromDatabase() {
+  const repo = els.ghRepo?.value.trim() || DEFAULT_REPO;
+  const token = els.ghToken?.value.trim() || "";
+  let remoteObj = null;
+
+  if (token) {
+    try {
+      const apiRes = await fetch(
+        `https://api.github.com/repos/${repo}/contents/${MARKS_DB_PATH}?ref=main&_=${Date.now()}`,
+        {
+          headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}` },
+          cache: "no-store",
+        }
+      );
+      if (apiRes.ok) {
+        const meta = await apiRes.json();
+        remoteMarksSha = meta.sha || "";
+        remoteObj = JSON.parse(decodeUtf8Base64(meta.content || ""));
+      }
+    } catch {
+      // Fall back to static Pages JSON below
+    }
+  }
+
+  if (!remoteObj) {
+    try {
+      const pageRes = await fetch(`data/marks.json?_=${Date.now()}`, { cache: "no-store" });
+      if (pageRes.ok) {
+        remoteObj = await pageRes.json();
+      }
+    } catch {
+      remoteObj = null;
+    }
+  }
+
+  if (remoteObj && !dbDirty && !dbSyncInFlight) {
+    const remoteMarks = normalizeMarksMap(remoteObj.marks || remoteObj);
+    const hasMigrated = localStorage.getItem("ytrt_marks_db_migrated") === "1";
+    const localCount = Object.keys(videoMarks).length;
+    const remoteCount = Object.keys(remoteMarks).length;
+
+    if (!hasMigrated && localCount > 0 && remoteCount === 0) {
+      videoMarks = { ...videoMarks };
+      saveVideoMarks();
+      if (token) {
+        scheduleMarksSync(150);
+      } else {
+        setDbStatus("warn", "⚠️ Local Only — DB Sync के लिए PAT डालें");
+      }
+    } else {
+      videoMarks = remoteMarks;
+      saveVideoMarks();
+      if (token) {
+        localStorage.setItem("ytrt_marks_db_migrated", "1");
+        setDbStatus("ok", "💾 DB Synced");
+      } else {
+        setDbStatus("warn", "⚠️ DB Read-Only — Save करने को PAT डालें");
+      }
+    }
+  } else if (!token) {
+    setDbStatus("warn", "⚠️ Local Only — DB Sync के लिए PAT डालें");
+  }
+}
+
+async function syncMarksToDatabase(retryOnConflict = true) {
+  const repo = els.ghRepo?.value.trim() || DEFAULT_REPO;
+  const token = els.ghToken?.value.trim() || "";
+  if (!token) {
+    setDbStatus("warn", "⚠️ Local Only — DB Sync के लिए PAT डालें");
+    return;
+  }
+  if (dbSyncInFlight) {
+    dbDirty = true;
+    return;
+  }
+
+  dbSyncInFlight = true;
+  dbDirty = false;
+  setDbStatus("saving", "⏳ Saving to DB...");
+
+  try {
+    if (!remoteMarksSha) {
+      const getRes = await fetch(
+        `https://api.github.com/repos/${repo}/contents/${MARKS_DB_PATH}?ref=main&_=${Date.now()}`,
+        {
+          headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}` },
+          cache: "no-store",
+        }
+      );
+      if (getRes.ok) {
+        const meta = await getRes.json();
+        remoteMarksSha = meta.sha || "";
+      }
+    }
+
+    const payload = {
+      version: 1,
+      updated_at: new Date().toISOString(),
+      marks: normalizeMarksMap(videoMarks),
+    };
+    const putBody = {
+      message: "chore: save done video marks [skip ci]",
+      content: encodeUtf8Base64(JSON.stringify(payload, null, 2) + "\n"),
+      branch: "main",
+      ...(remoteMarksSha ? { sha: remoteMarksSha } : {}),
+    };
+
+    const putRes = await fetch(`https://api.github.com/repos/${repo}/contents/${MARKS_DB_PATH}`, {
+      method: "PUT",
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(putBody),
+    });
+
+    if (putRes.status === 409 && retryOnConflict) {
+      remoteMarksSha = "";
+      dbSyncInFlight = false;
+      return await syncMarksToDatabase(false);
+    }
+
+    if (!putRes.ok) {
+      const errTxt = await putRes.text().catch(() => `HTTP ${putRes.status}`);
+      throw new Error(errTxt.slice(0, 100));
+    }
+
+    const out = await putRes.json();
+    remoteMarksSha = out?.content?.sha || remoteMarksSha;
+    localStorage.setItem("ytrt_marks_db_migrated", "1");
+    setDbStatus("ok", "💾 DB Saved");
+  } catch (err) {
+    console.error("Failed to save marks DB:", err);
+    setDbStatus("warn", "⚠️ DB Save Retry (PAT जांचें)");
+  } finally {
+    dbSyncInFlight = false;
+    if (dbDirty) {
+      scheduleMarksSync(250);
+    }
+  }
+}
+
+function scheduleMarksSync(delayMs = 350) {
+  dbDirty = true;
+  if (dbSyncTimer) clearTimeout(dbSyncTimer);
+  dbSyncTimer = setTimeout(() => {
+    dbSyncTimer = null;
+    syncMarksToDatabase();
+  }, delayMs);
+}
+
 function getMarkKey(v) {
   return String(v.video_id || v.url || "").trim();
 }
 
-function setVideoMark(key, color) {
+function setVideoMark(key) {
   if (!key) return;
-  const cur = videoMarks[key];
-  if (!color || cur === color) {
+  if (videoMarks[key]) {
     delete videoMarks[key];
-    showToast("↺ Mark cleared");
+    showToast("↺ Mark removed");
   } else {
-    videoMarks[key] = color;
-    const labels = {
-      yellow: "🟡 Marked Done (Yellow)!",
-      green: "🟢 Marked Done (Green)!",
-      red: "🔴 Marked Red!",
-    };
-    showToast(labels[color] || "✓ Marked!");
+    videoMarks[key] = "yellow";
+    showToast("🟡 Marked Done — Saving to DB...");
   }
   saveVideoMarks();
   renderVideosTable();
+  scheduleMarksSync(300);
 }
 
 function esc(str) {
@@ -122,6 +318,12 @@ function saveSettings() {
   localStorage.setItem("ytrt_gas_url", els.appsScriptUrl.value.trim());
   els.settingsMsg.textContent = "✓ Saved!";
   setTimeout(() => (els.settingsMsg.textContent = ""), 2000);
+  if (els.ghToken.value.trim()) {
+    fetchMarksFromDatabase().then(() => {
+      if (Object.keys(videoMarks).length > 0) scheduleMarksSync(150);
+      renderVideosTable();
+    });
+  }
 }
 
 function getYesterdayIstDate(todayStr) {
@@ -167,9 +369,12 @@ function getUsaDateTime(v) {
 
 async function fetchDashboardData() {
   const gasUrl = els.appsScriptUrl.value.trim();
-  // Always load GitHub Pages pre-built dashboard.json first (instant & zero CORS)
+  // Always load GitHub Pages pre-built dashboard.json + permanent marks DB in parallel
   try {
-    const res = await fetch(`data/dashboard.json?_=${Date.now()}`, { cache: "no-store" });
+    const [res] = await Promise.all([
+      fetch(`data/dashboard.json?_=${Date.now()}`, { cache: "no-store" }),
+      fetchMarksFromDatabase(),
+    ]);
     if (res.ok) {
       dashData = await res.json();
     }
@@ -420,8 +625,7 @@ function renderVideosTable() {
     }
     if (tVal !== "all" && v.topic !== tVal) return false;
     if (mVal === "unmarked" && v.markColor) return false;
-    if (mVal === "any_marked" && !v.markColor) return false;
-    if (["yellow", "green", "red"].includes(mVal) && v.markColor !== mVal) return false;
+    if (mVal === "yellow" && v.markColor !== "yellow") return false;
     if (q) {
       const hay = `${v.channel} ${v.topic} ${v.title} ${v.search_keywords}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -437,24 +641,20 @@ function renderVideosTable() {
     return;
   }
 
-  const markLabelMap = { yellow: "✓ DONE", green: "✓ DONE", red: "★ RED" };
   els.videosTbody.innerHTML = filtered
     .map((v) => {
       const isToday = v.upload_date === today;
       const ago = formatTimeAgo(v.published_utc);
-      const mc = v.markColor;
-      const rowCls = mc ? `row-marked-${mc}` : "";
+      const isDone = v.markColor === "yellow";
+      const rowCls = isDone ? "row-marked-yellow" : "";
       return `
         <tr class="${rowCls}">
           <td>
             <div class="mark-controls">
-              <div class="mark-dots">
-                <button type="button" class="mark-dot yellow ${mc === "yellow" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="yellow" title="Yellow Mark (Done)"></button>
-                <button type="button" class="mark-dot green ${mc === "green" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="green" title="Green Mark (Done)"></button>
-                <button type="button" class="mark-dot red ${mc === "red" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="red" title="Red Mark"></button>
-                ${mc ? `<button type="button" class="mark-clear" data-mark-key="${esc(v.markKey)}" data-mark-color="" title="Clear mark">✕</button>` : ""}
-              </div>
-              ${mc ? `<span class="mark-badge ${mc}">${markLabelMap[mc] || "MARKED"}</span>` : `<span class="hint" style="font-size:10px;">Not Done</span>`}
+              <button type="button" class="mark-toggle-btn ${isDone ? "active" : ""}" data-mark-key="${esc(v.markKey)}" title="Yellow Done Toggle (Saves Permanently)">
+                <span class="dot-y"></span>
+                <span>${isDone ? "✓ DONE" : "Mark Done"}</span>
+              </button>
             </div>
           </td>
           <td>
@@ -488,7 +688,7 @@ function renderVideosTable() {
 
   els.videosTbody.querySelectorAll("[data-mark-key]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      setVideoMark(btn.dataset.markKey, btn.dataset.markColor);
+      setVideoMark(btn.dataset.markKey);
     });
   });
 

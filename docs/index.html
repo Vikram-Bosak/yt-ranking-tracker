@@ -110,6 +110,7 @@
         <h2>3. Videos, Links &amp; Search Keywords (<span id="activeChannelTitle">All Channels</span>)</h2>
         <div class="row-actions">
           <span id="markedStats" class="hint"></span>
+          <span id="markDbStatus" class="hint"></span>
           <span id="filteredCount" class="hint">0 videos</span>
           <button id="btnExportCsv" class="btn btn-secondary btn-sm" type="button">⬇️ Export Excel (.csv)</button>
         </div>
@@ -129,11 +130,8 @@
         </select>
         <select id="markFilter">
           <option value="all">All Status</option>
-          <option value="unmarked">Unmarked Only</option>
-          <option value="any_marked">✓ Marked / Done</option>
-          <option value="yellow">🟡 Yellow Done</option>
-          <option value="green">🟢 Green Done</option>
-          <option value="red">🔴 Red Marked</option>
+          <option value="unmarked">Pending (Not Done)</option>
+          <option value="yellow">🟡 Done (Yellow)</option>
         </select>
         <button id="btnResetFilters" class="btn btn-secondary btn-sm" type="button">Reset</button>
       </div>
