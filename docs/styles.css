@@ -218,11 +218,11 @@ input:focus, select:focus { border-color: var(--accent); }
 /* Filters & Table */
 .filters-bar {
   display: grid;
-  grid-template-columns: 1fr 165px 195px auto;
+  grid-template-columns: 1fr 165px 175px 160px auto;
   gap: 8px;
   margin-bottom: 12px;
 }
-@media (max-width: 820px) { .filters-bar { grid-template-columns: 1fr; } }
+@media (max-width: 920px) { .filters-bar { grid-template-columns: 1fr; } }
 
 .table-wrap { overflow-x: auto; }
 .data-table {
@@ -245,6 +245,76 @@ input:focus, select:focus { border-color: var(--accent); }
   vertical-align: top;
 }
 .data-table tr:hover td { background: rgba(255, 255, 255, 0.02); }
+
+/* Row Marker Highlighting (Yellow, Green, Red) */
+.data-table tr.row-marked-yellow td {
+  background: rgba(250, 204, 21, 0.14) !important;
+  border-bottom-color: rgba(250, 204, 21, 0.28);
+}
+.data-table tr.row-marked-yellow td:first-child {
+  border-left: 4px solid #facc15;
+}
+.data-table tr.row-marked-green td {
+  background: rgba(34, 197, 94, 0.14) !important;
+  border-bottom-color: rgba(34, 197, 94, 0.28);
+}
+.data-table tr.row-marked-green td:first-child {
+  border-left: 4px solid #22c55e;
+}
+.data-table tr.row-marked-red td {
+  background: rgba(239, 68, 68, 0.14) !important;
+  border-bottom-color: rgba(239, 68, 68, 0.28);
+}
+.data-table tr.row-marked-red td:first-child {
+  border-left: 4px solid #ef4444;
+}
+
+.mark-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 92px;
+}
+.mark-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.mark-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.12s, box-shadow 0.12s, border-color 0.12s;
+}
+.mark-dot:hover { transform: scale(1.12); border-color: #fff; }
+.mark-dot.yellow { background: #facc15; }
+.mark-dot.green { background: #22c55e; }
+.mark-dot.red { background: #ef4444; }
+.mark-dot.active {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.45);
+  transform: scale(1.1);
+}
+.mark-clear {
+  background: #1a2335;
+  border: 1px solid #32415f;
+  color: #cbd5e1;
+  border-radius: 6px;
+  font-size: 10px;
+  padding: 2px 5px;
+  cursor: pointer;
+}
+.mark-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.mark-badge.yellow { color: #fde047; }
+.mark-badge.green { color: #4ade80; }
+.mark-badge.red { color: #fca5a5; }
 
 .pill-ch {
   display: inline-block;

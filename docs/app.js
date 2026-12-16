@@ -29,11 +29,13 @@ const els = {
   dailyMatrixWrap: document.getElementById("dailyMatrixWrap"),
 
   activeChannelTitle: document.getElementById("activeChannelTitle"),
+  markedStats: document.getElementById("markedStats"),
   filteredCount: document.getElementById("filteredCount"),
   btnExportCsv: document.getElementById("btnExportCsv"),
   searchInput: document.getElementById("searchInput"),
   dateFilter: document.getElementById("dateFilter"),
   topicFilter: document.getElementById("topicFilter"),
+  markFilter: document.getElementById("markFilter"),
   btnResetFilters: document.getElementById("btnResetFilters"),
   videosTbody: document.getElementById("videosTbody"),
   toast: document.getElementById("toast"),
@@ -43,6 +45,43 @@ let dashData = null;
 let selectedChannel = "all";
 let lastFilteredRows = [];
 let scanPollTimer = null;
+let videoMarks = {};
+
+function loadVideoMarks() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("ytrt_video_marks") || "{}");
+    videoMarks = raw && typeof raw === "object" ? raw : {};
+  } catch {
+    videoMarks = {};
+  }
+}
+
+function saveVideoMarks() {
+  localStorage.setItem("ytrt_video_marks", JSON.stringify(videoMarks));
+}
+
+function getMarkKey(v) {
+  return String(v.video_id || v.url || "").trim();
+}
+
+function setVideoMark(key, color) {
+  if (!key) return;
+  const cur = videoMarks[key];
+  if (!color || cur === color) {
+    delete videoMarks[key];
+    showToast("↺ Mark cleared");
+  } else {
+    videoMarks[key] = color;
+    const labels = {
+      yellow: "🟡 Marked Done (Yellow)!",
+      green: "🟢 Marked Done (Green)!",
+      red: "🔴 Marked Red!",
+    };
+    showToast(labels[color] || "✓ Marked!");
+  }
+  saveVideoMarks();
+  renderVideosTable();
+}
 
 function esc(str) {
   return String(str || "")
@@ -343,6 +382,7 @@ function renderVideosTable() {
   const q = els.searchInput.value.trim().toLowerCase();
   const dVal = els.dateFilter.value;
   const tVal = els.topicFilter.value;
+  const mVal = els.markFilter ? els.markFilter.value : "all";
   const cutoff24h = Date.now() - 24 * 3600 * 1000;
 
   els.activeChannelTitle.textContent = selectedChannel === "all" ? "All 7 Channels" : selectedChannel;
@@ -352,11 +392,18 @@ function renderVideosTable() {
     if (selectedChannel !== "all" && ch.handle !== selectedChannel) continue;
     for (const v of ch.videos || []) {
       const { usaDate, usaTime } = getUsaDateTime(v);
-      flat.push({ ...v, channel: ch.handle, usaDate, usaTime });
+      const markKey = getMarkKey(v);
+      const markColor = videoMarks[markKey] || "";
+      flat.push({ ...v, channel: ch.handle, usaDate, usaTime, markKey, markColor });
     }
   }
 
   flat.sort((a, b) => String(b.published_utc || b.upload_date).localeCompare(String(a.published_utc || a.upload_date)));
+
+  const markedTotal = flat.filter((v) => Boolean(v.markColor)).length;
+  if (els.markedStats) {
+    els.markedStats.textContent = `✓ ${markedTotal} Marked · ${flat.length - markedTotal} Pending`;
+  }
 
   const filtered = flat.filter((v) => {
     if (dVal === "24h") {
@@ -372,6 +419,9 @@ function renderVideosTable() {
       return false;
     }
     if (tVal !== "all" && v.topic !== tVal) return false;
+    if (mVal === "unmarked" && v.markColor) return false;
+    if (mVal === "any_marked" && !v.markColor) return false;
+    if (["yellow", "green", "red"].includes(mVal) && v.markColor !== mVal) return false;
     if (q) {
       const hay = `${v.channel} ${v.topic} ${v.title} ${v.search_keywords}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -383,16 +433,30 @@ function renderVideosTable() {
   els.filteredCount.textContent = `${filtered.length} videos shown`;
 
   if (!filtered.length) {
-    els.videosTbody.innerHTML = `<tr><td colspan="5" class="hint" style="padding:18px;text-align:center;">इस फ़िल्टर के लिए कोई वीडियो नहीं मिला।</td></tr>`;
+    els.videosTbody.innerHTML = `<tr><td colspan="6" class="hint" style="padding:18px;text-align:center;">इस फ़िल्टर के लिए कोई वीडियो नहीं मिला।</td></tr>`;
     return;
   }
 
+  const markLabelMap = { yellow: "✓ DONE", green: "✓ DONE", red: "★ RED" };
   els.videosTbody.innerHTML = filtered
     .map((v) => {
       const isToday = v.upload_date === today;
       const ago = formatTimeAgo(v.published_utc);
+      const mc = v.markColor;
+      const rowCls = mc ? `row-marked-${mc}` : "";
       return `
-        <tr>
+        <tr class="${rowCls}">
+          <td>
+            <div class="mark-controls">
+              <div class="mark-dots">
+                <button type="button" class="mark-dot yellow ${mc === "yellow" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="yellow" title="Yellow Mark (Done)"></button>
+                <button type="button" class="mark-dot green ${mc === "green" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="green" title="Green Mark (Done)"></button>
+                <button type="button" class="mark-dot red ${mc === "red" ? "active" : ""}" data-mark-key="${esc(v.markKey)}" data-mark-color="red" title="Red Mark"></button>
+                ${mc ? `<button type="button" class="mark-clear" data-mark-key="${esc(v.markKey)}" data-mark-color="" title="Clear mark">✕</button>` : ""}
+              </div>
+              ${mc ? `<span class="mark-badge ${mc}">${markLabelMap[mc] || "MARKED"}</span>` : `<span class="hint" style="font-size:10px;">Not Done</span>`}
+            </div>
+          </td>
           <td>
             <span class="pill-ch" data-pick-ch="${esc(v.channel)}">${esc(v.channel)}</span>
           </td>
@@ -422,6 +486,12 @@ function renderVideosTable() {
     })
     .join("");
 
+  els.videosTbody.querySelectorAll("[data-mark-key]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      setVideoMark(btn.dataset.markKey, btn.dataset.markColor);
+    });
+  });
+
   els.videosTbody.querySelectorAll("[data-pick-ch]").forEach((el) => {
     el.addEventListener("click", () => {
       selectedChannel = el.dataset.pickCh;
@@ -439,12 +509,12 @@ function renderVideosTable() {
 
 function exportFilteredCsv() {
   if (!lastFilteredRows.length) return;
-  const headers = ["Channel", "USA Date", "USA Time", "India Date", "India Time (IST)", "Topic", "Video Title", "Video Link", "Search Keywords"];
+  const headers = ["Mark Status", "Channel", "USA Date", "USA Time", "India Date", "India Time (IST)", "Topic", "Video Title", "Video Link", "Search Keywords"];
   const csvEscape = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
   const lines = [
     headers.map(csvEscape).join(","),
     ...lastFilteredRows.map((v) =>
-      [v.channel, v.usaDate, v.usaTime, v.upload_date, v.upload_time, v.topic, v.title, v.url, v.search_keywords].map(csvEscape).join(",")
+      [v.markColor ? `DONE (${v.markColor.toUpperCase()})` : "Pending", v.channel, v.usaDate, v.usaTime, v.upload_date, v.upload_time, v.topic, v.title, v.url, v.search_keywords].map(csvEscape).join(",")
     ),
   ];
   const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
@@ -545,16 +615,19 @@ els.btnExportCsv.addEventListener("click", exportFilteredCsv);
 els.searchInput.addEventListener("input", renderVideosTable);
 els.dateFilter.addEventListener("change", renderVideosTable);
 els.topicFilter.addEventListener("change", renderVideosTable);
+els.markFilter?.addEventListener("change", renderVideosTable);
 els.btnResetFilters.addEventListener("click", () => {
   selectedChannel = "all";
   els.searchInput.value = "";
   els.dateFilter.value = "all";
   els.topicFilter.value = "all";
+  if (els.markFilter) els.markFilter.value = "all";
   renderChannelCards(dashData?.channels || [], dashData?.today_date || "");
   renderVideosTable();
 });
 
 // Boot
+loadVideoMarks();
 loadSettings();
 fetchDashboardData();
 setInterval(updateCountdown, 30000);
