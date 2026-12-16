@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-16",
   "usa_today_date": "2026-12-16",
-  "scanned_at_ist": "2026-12-16 10:59 AM IST",
-  "scanned_at_usa": "2026-12-16 12:29 AM EST",
-  "scanned_at_utc": "2026-12-16T05:29:57.341685+00:00",
+  "scanned_at_ist": "2026-12-16 07:13 PM IST",
+  "scanned_at_usa": "2026-12-16 08:43 AM EST",
+  "scanned_at_utc": "2026-12-16T13:44:16.251338+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -22,14 +22,14 @@
     ],
     [
       "2026-12-16",
-      "1",
+      "2",
       "0",
       "0",
       "2",
       "1",
       "0",
       "1",
-      "5"
+      "6"
     ],
     [
       "2026-12-15",
@@ -125,10 +125,10 @@
       "0",
       "1",
       "0",
-      "2",
+      "3",
       "0",
       "0",
-      "5"
+      "6"
     ],
     [
       "2026-12-06",
@@ -136,10 +136,10 @@
       "0",
       "1",
       "0",
+      "1",
       "0",
       "0",
-      "0",
-      "2"
+      "3"
     ],
     [
       "2026-12-05",
@@ -158,10 +158,10 @@
       "0",
       "1",
       "0",
-      "1",
+      "2",
       "0",
       "0",
-      "4"
+      "5"
     ],
     [
       "2026-12-03",
@@ -283,6 +283,17 @@
       "1",
       "0",
       "2"
+    ],
+    [
+      "2026-11-21",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
     ],
     [
       "2026-11-20",
@@ -560,6 +571,17 @@
       "1"
     ],
     [
+      "2026-08-23",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
       "2026-08-22",
       "0",
       "1",
@@ -591,6 +613,17 @@
       "0",
       "0",
       "1"
+    ],
+    [
+      "2026-08-19",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1"
     ]
   ],
   "channels": [
@@ -598,11 +631,23 @@
       "channel_id": "UCUnbOxUiYjzRQpwMV6SAZLg",
       "handle": "@AuraShorts67",
       "title": "AuraShorts",
-      "subscribers_text": "3.14 million subscribers",
+      "subscribers_text": "3.14M subscribers",
       "subscribers_count": 3140000,
-      "today_uploads_count": 1,
-      "total_tracked": 21,
+      "today_uploads_count": 2,
+      "total_tracked": 22,
       "videos": [
+        {
+          "video_id": "O1N81P4WFYo",
+          "title": "Ranking Cutest Newborn Baby Moments",
+          "url": "https://www.youtube.com/watch?v=O1N81P4WFYo",
+          "published_utc": "2026-12-16T08:42:21+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "02:12 PM IST",
+          "usa_date": "2026-12-16",
+          "usa_time": "03:42 AM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+        },
         {
           "video_id": "rFw6LKAu1m4",
           "title": "Ranking Best Soda Burp Moments",
@@ -861,10 +906,10 @@
       "channel_id": "UC3Q8cQ3oCGIqb0LDnTgdHoQ",
       "handle": "@CallMeRanks",
       "title": "CallMeRanks",
-      "subscribers_text": "1.68M subscribers",
+      "subscribers_text": "1.68 million subscribers",
       "subscribers_count": 1680000,
       "today_uploads_count": 0,
-      "total_tracked": 18,
+      "total_tracked": 20,
       "videos": [
         {
           "video_id": "eorhf3EYpRA",
@@ -1047,6 +1092,18 @@
           "search_keywords": "mochie making, mochie fail, mochie prank, mochie reaction, couple prank"
         },
         {
+          "video_id": "7VK5GgN7msc",
+          "title": "Ranking Best Fast Drinks Moments! 🤪😅 #usa",
+          "url": "https://www.youtube.com/watch?v=7VK5GgN7msc",
+          "published_utc": "2026-08-22T12:08:41-07:00",
+          "upload_date": "2026-08-23",
+          "upload_time": "12:38 AM IST",
+          "usa_date": "2026-08-22",
+          "usa_time": "03:08 PM EDT",
+          "topic": "Relationship & Family",
+          "search_keywords": "fast drinks, fast fail, fast prank, fast reaction, couple prank"
+        },
+        {
           "video_id": "lc06toJmjts",
           "title": "Ranking The Best Random Sounds! 🔊😂 #usa",
           "url": "https://www.youtube.com/watch?v=lc06toJmjts",
@@ -1081,6 +1138,18 @@
           "usa_time": "03:39 PM EDT",
           "topic": "Relationship & Family",
           "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, couple prank"
+        },
+        {
+          "video_id": "FY9wc1-XNu8",
+          "title": "Ranking Best Wasp Nest Removals! 😮🤪 #usa",
+          "url": "https://www.youtube.com/watch?v=FY9wc1-XNu8",
+          "published_utc": "2026-08-18T12:44:26-07:00",
+          "upload_date": "2026-08-19",
+          "upload_time": "01:14 AM IST",
+          "usa_date": "2026-08-18",
+          "usa_time": "03:44 PM EDT",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "wasp nest, nest removals, wasp fail, wasp prank, wasp reaction"
         }
       ]
     },
@@ -1091,7 +1160,7 @@
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
       "today_uploads_count": 0,
-      "total_tracked": 19,
+      "total_tracked": 20,
       "videos": [
         {
           "video_id": "pyBPSgAaHbE",
@@ -1298,6 +1367,18 @@
           "search_keywords": "shark fail, shark prank, shark reaction, funny dog, funny cat"
         },
         {
+          "video_id": "QLGJdoLGO-w",
+          "title": "Ranking Animals Playing Soccer",
+          "url": "https://www.youtube.com/watch?v=QLGJdoLGO-w",
+          "published_utc": "2026-11-20T15:52:02-08:00",
+          "upload_date": "2026-11-21",
+          "upload_time": "05:22 AM IST",
+          "usa_date": "2026-11-20",
+          "usa_time": "06:52 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+        },
+        {
           "video_id": "cSzGYGC6op4",
           "title": "Ranking Best Sheep Moments",
           "url": "https://www.youtube.com/watch?v=cSzGYGC6op4",
@@ -1327,7 +1408,7 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "944 thousand subscribers",
+      "subscribers_text": "944K subscribers",
       "subscribers_count": 944000,
       "today_uploads_count": 2,
       "total_tracked": 23,
@@ -1614,10 +1695,10 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "925K subscribers",
-      "subscribers_count": 925000,
+      "subscribers_text": "926K subscribers",
+      "subscribers_count": 926000,
       "today_uploads_count": 1,
-      "total_tracked": 17,
+      "total_tracked": 20,
       "videos": [
         {
           "video_id": "BgHvl2TKncQ",
@@ -1812,6 +1893,30 @@
           "search_keywords": "car drift, near miss, truck fail, car crash, dashcam"
         },
         {
+          "video_id": "3bxbCoTR3Tc",
+          "title": "ranking best speaker moments",
+          "url": "https://www.youtube.com/watch?v=3bxbCoTR3Tc",
+          "published_utc": "2026-12-06T11:42:40-08:00",
+          "upload_date": "2026-12-07",
+          "upload_time": "01:12 AM IST",
+          "usa_date": "2026-12-06",
+          "usa_time": "02:42 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank"
+        },
+        {
+          "video_id": "0D6zZKG4o9E",
+          "title": "ranking funniest phone moments",
+          "url": "https://www.youtube.com/watch?v=0D6zZKG4o9E",
+          "published_utc": "2026-12-05T15:33:02-08:00",
+          "upload_date": "2026-12-06",
+          "upload_time": "05:03 AM IST",
+          "usa_date": "2026-12-05",
+          "usa_time": "06:33 PM EST",
+          "topic": "Tech & Gaming",
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+        },
+        {
           "video_id": "_DWTRtrir1I",
           "title": "ranking funniest meme recreations",
           "url": "https://www.youtube.com/watch?v=_DWTRtrir1I",
@@ -1822,6 +1927,18 @@
           "usa_time": "01:08 PM EST",
           "topic": "Food & Cooking",
           "search_keywords": "meme recreations, meme fail, meme prank, meme reaction, cooking fail"
+        },
+        {
+          "video_id": "Vs2W3mvnUHY",
+          "title": "ranking funniest spiderman moments",
+          "url": "https://www.youtube.com/watch?v=Vs2W3mvnUHY",
+          "published_utc": "2026-12-04T08:45:44-08:00",
+          "upload_date": "2026-12-04",
+          "upload_time": "10:15 PM IST",
+          "usa_date": "2026-12-04",
+          "usa_time": "11:45 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "spiderman fail, spiderman prank, spiderman reaction, couple prank, mom prank"
         }
       ]
     },
@@ -1829,7 +1946,7 @@
       "channel_id": "UCrVKjyaxfIOps6f1xV5D1nQ",
       "handle": "@RankZilla23",
       "title": "RankZilla",
-      "subscribers_text": "3.22 million subscribers",
+      "subscribers_text": "3.22M subscribers",
       "subscribers_count": 3220000,
       "today_uploads_count": 0,
       "total_tracked": 20,
