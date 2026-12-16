@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-15",
+  "today_date": "2026-12-16",
   "usa_today_date": "2026-12-15",
-  "scanned_at_ist": "2026-12-15 07:00 PM IST",
-  "scanned_at_usa": "2026-12-15 08:30 AM EST",
-  "scanned_at_utc": "2026-12-15T13:31:10.489631+00:00",
+  "scanned_at_ist": "2026-12-16 09:14 AM IST",
+  "scanned_at_usa": "2026-12-15 10:44 PM EST",
+  "scanned_at_utc": "2026-12-16T03:44:50.750548+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-16",
+      "1",
+      "0",
+      "0",
+      "2",
+      "1",
+      "0",
+      "1",
+      "5"
+    ],
+    [
       "2026-12-15",
       "2",
       "0",
       "0",
+      "5",
+      "1",
+      "1",
       "2",
-      "1",
-      "1",
-      "1",
-      "7"
+      "11"
     ],
     [
       "2026-12-14",
@@ -589,9 +600,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.14 million subscribers",
       "subscribers_count": 3140000,
-      "today_uploads_count": 2,
-      "total_tracked": 20,
+      "today_uploads_count": 1,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "rFw6LKAu1m4",
+          "title": "Ranking Best Soda Burp Moments",
+          "url": "https://www.youtube.com/watch?v=rFw6LKAu1m4",
+          "published_utc": "2026-12-16T02:01:55+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "07:31 AM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "09:01 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank"
+        },
         {
           "video_id": "Uh33R3nFyFs",
           "title": "Ranking Best Iconic Voice Memes",
@@ -838,7 +861,7 @@
       "channel_id": "UC3Q8cQ3oCGIqb0LDnTgdHoQ",
       "handle": "@CallMeRanks",
       "title": "CallMeRanks",
-      "subscribers_text": "1.68 million subscribers",
+      "subscribers_text": "1.68M subscribers",
       "subscribers_count": 1680000,
       "today_uploads_count": 0,
       "total_tracked": 18,
@@ -1292,11 +1315,71 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "943 thousand subscribers",
-      "subscribers_count": 943000,
+      "subscribers_text": "944 thousand subscribers",
+      "subscribers_count": 944000,
       "today_uploads_count": 2,
-      "total_tracked": 18,
+      "total_tracked": 23,
       "videos": [
+        {
+          "video_id": "FWFJccIAs1k",
+          "title": "Football leaves you fighting for your life ⚽",
+          "url": "https://www.youtube.com/watch?v=FWFJccIAs1k",
+          "published_utc": "2026-12-15T22:00:35+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "05:00 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+        },
+        {
+          "video_id": "gkqwy6lnOek",
+          "title": "Growing up with siblings is basically UFC 🥊",
+          "url": "https://www.youtube.com/watch?v=gkqwy6lnOek",
+          "published_utc": "2026-12-15T20:00:24+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "03:00 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "growing up, basically ufc, growing fail, growing prank, growing reaction"
+        },
+        {
+          "video_id": "aZmAe6PBxZU",
+          "title": "Take me back to the PS2 days 🕹️",
+          "url": "https://www.youtube.com/watch?v=aZmAe6PBxZU",
+          "published_utc": "2026-12-15T18:00:25+00:00",
+          "upload_date": "2026-12-15",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "01:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "take me, ps2 days, take fail, take prank, take reaction"
+        },
+        {
+          "video_id": "O2LX6kgjo1c",
+          "title": "Mom's midnight jumpscares are undefeated 👻",
+          "url": "https://www.youtube.com/watch?v=O2LX6kgjo1c",
+          "published_utc": "2026-12-15T16:00:05+00:00",
+          "upload_date": "2026-12-15",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "11:00 AM EST",
+          "topic": "Cars & Driving",
+          "search_keywords": "mom's midnight, are undefeated, mom's fail, mom's prank, mom's reaction"
+        },
+        {
+          "video_id": "7jPuHW6AhcU",
+          "title": "Eating a croissant without making a mess is impossible 🥐",
+          "url": "https://www.youtube.com/watch?v=7jPuHW6AhcU",
+          "published_utc": "2026-12-15T14:00:06+00:00",
+          "upload_date": "2026-12-15",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "09:00 AM EST",
+          "topic": "Food & Cooking",
+          "search_keywords": "eating croissant, is impossible, eating fail, eating prank, eating reaction"
+        },
         {
           "video_id": "14R91Pp-m5A",
           "title": "Suddenly your body weighs a ton at bedtime 🛌",
@@ -1522,8 +1605,20 @@
       "subscribers_text": "925K subscribers",
       "subscribers_count": 925000,
       "today_uploads_count": 1,
-      "total_tracked": 16,
+      "total_tracked": 17,
       "videos": [
+        {
+          "video_id": "BgHvl2TKncQ",
+          "title": "my biggest hater confronted me",
+          "url": "https://www.youtube.com/watch?v=BgHvl2TKncQ",
+          "published_utc": "2026-12-15T20:45:12+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "02:15 AM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "03:45 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "my biggest, confronted me, my fail, my prank, my reaction"
+        },
         {
           "video_id": "3sSvDRL5Pw8",
           "title": "ranking best football moments",
@@ -1724,7 +1819,7 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
         {
@@ -1976,8 +2071,32 @@
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
       "today_uploads_count": 1,
-      "total_tracked": 20,
+      "total_tracked": 22,
       "videos": [
+        {
+          "video_id": "v0c3qfDOwoM",
+          "title": "RANKING THE FUNNIEST ZIPLINE MOMENTS 🪢😱#usa",
+          "url": "https://www.youtube.com/watch?v=v0c3qfDOwoM",
+          "published_utc": "2026-12-16T02:14:00+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "07:44 AM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "09:14 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "zipline fail, zipline fall, rope swing, zip line, water jump"
+        },
+        {
+          "video_id": "tbMyfh3YQGA",
+          "title": "RANKING THE FUNNIEST SKIING MOMENTS ⛷️😂#usa",
+          "url": "https://www.youtube.com/watch?v=tbMyfh3YQGA",
+          "published_utc": "2026-12-15T16:45:07+00:00",
+          "upload_date": "2026-12-15",
+          "upload_time": "10:15 PM IST",
+          "usa_date": "2026-12-15",
+          "usa_time": "11:45 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow"
+        },
         {
           "video_id": "zG0ERoxQbHQ",
           "title": "RANKING HOTTEST TEMPERATURE MOMENTS 🥵🔥#usa",
