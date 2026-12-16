@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-16",
-  "usa_today_date": "2026-12-15",
-  "scanned_at_ist": "2026-12-16 09:14 AM IST",
-  "scanned_at_usa": "2026-12-15 10:44 PM EST",
-  "scanned_at_utc": "2026-12-16T03:44:50.750548+00:00",
+  "usa_today_date": "2026-12-16",
+  "scanned_at_ist": "2026-12-16 10:59 AM IST",
+  "scanned_at_usa": "2026-12-16 12:29 AM EST",
+  "scanned_at_utc": "2026-12-16T05:29:57.341685+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -277,12 +277,12 @@
       "2026-11-22",
       "0",
       "0",
-      "0",
+      "1",
       "0",
       "0",
       "1",
       "0",
-      "1"
+      "2"
     ],
     [
       "2026-11-20",
@@ -1091,7 +1091,7 @@
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
       "today_uploads_count": 0,
-      "total_tracked": 18,
+      "total_tracked": 19,
       "videos": [
         {
           "video_id": "pyBPSgAaHbE",
@@ -1284,6 +1284,18 @@
           "usa_time": "09:44 PM EST",
           "topic": "Animals & Pets",
           "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+        },
+        {
+          "video_id": "ECM2gKK2Y3g",
+          "title": "Ranking Best Shark Moments",
+          "url": "https://www.youtube.com/watch?v=ECM2gKK2Y3g",
+          "published_utc": "2026-11-21T17:15:30-08:00",
+          "upload_date": "2026-11-22",
+          "upload_time": "06:45 AM IST",
+          "usa_date": "2026-11-21",
+          "usa_time": "08:15 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "shark fail, shark prank, shark reaction, funny dog, funny cat"
         },
         {
           "video_id": "cSzGYGC6op4",
