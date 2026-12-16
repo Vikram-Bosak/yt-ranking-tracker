@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-16",
+  "today_date": "2026-12-17",
   "usa_today_date": "2026-12-16",
-  "scanned_at_ist": "2026-12-16 10:07 PM IST",
-  "scanned_at_usa": "2026-12-16 11:37 AM EST",
-  "scanned_at_utc": "2026-12-16T16:37:28.109165+00:00",
+  "scanned_at_ist": "2026-12-17 05:14 AM IST",
+  "scanned_at_usa": "2026-12-16 06:44 PM EST",
+  "scanned_at_utc": "2026-12-16T23:44:15.838351+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-17",
+      "0",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "0",
+      "2"
+    ],
+    [
       "2026-12-16",
       "2",
       "0",
       "0",
-      "4",
+      "5",
       "1",
       "0",
-      "1",
-      "8"
+      "2",
+      "10"
     ],
     [
       "2026-12-15",
@@ -633,7 +644,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.14 million subscribers",
       "subscribers_count": 3140000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 22,
       "videos": [
         {
@@ -1408,11 +1419,47 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "944 thousand subscribers",
-      "subscribers_count": 944000,
-      "today_uploads_count": 4,
-      "total_tracked": 25,
+      "subscribers_text": "945 thousand subscribers",
+      "subscribers_count": 945000,
+      "today_uploads_count": 2,
+      "total_tracked": 28,
       "videos": [
+        {
+          "video_id": "7LPCRpPyU5w",
+          "title": "Washing dishes with siblings starts a war 🍽️",
+          "url": "https://www.youtube.com/watch?v=7LPCRpPyU5w",
+          "published_utc": "2026-12-16T22:00:12+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-16",
+          "usa_time": "05:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "washing dishes, starts war, washing fail, washing prank, washing reaction"
+        },
+        {
+          "video_id": "vrYDOC96dzU",
+          "title": "January gym newcomers are something else 🏋️",
+          "url": "https://www.youtube.com/watch?v=vrYDOC96dzU",
+          "published_utc": "2026-12-16T20:00:06+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-16",
+          "usa_time": "03:00 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "jTuclQJj6pg",
+          "title": "True love begins with popping pimples 💘",
+          "url": "https://www.youtube.com/watch?v=jTuclQJj6pg",
+          "published_utc": "2026-12-16T18:00:04+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-16",
+          "usa_time": "01:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "true love, popping pimples, true fail, true prank, true reaction"
+        },
         {
           "video_id": "oJdpcDhkek0",
           "title": "Trying not to laugh in class is impossible 🤭",
@@ -1721,7 +1768,7 @@
       "title": "Ryth",
       "subscribers_text": "926K subscribers",
       "subscribers_count": 926000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
         {
@@ -2223,9 +2270,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 1,
-      "total_tracked": 22,
+      "today_uploads_count": 0,
+      "total_tracked": 23,
       "videos": [
+        {
+          "video_id": "riZbJXaUWXc",
+          "title": "RANKING THE BEST FISH CASTING MOMENTS🎣#usa",
+          "url": "https://www.youtube.com/watch?v=riZbJXaUWXc",
+          "published_utc": "2026-12-16T17:36:53+00:00",
+          "upload_date": "2026-12-16",
+          "upload_time": "11:06 PM IST",
+          "usa_date": "2026-12-16",
+          "usa_time": "12:36 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "fish casting, fish fail, fish prank, fish reaction, couple prank"
+        },
         {
           "video_id": "v0c3qfDOwoM",
           "title": "RANKING THE FUNNIEST ZIPLINE MOMENTS 🪢😱#usa",
