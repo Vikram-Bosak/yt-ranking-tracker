@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-17",
-  "usa_today_date": "2026-12-16",
-  "scanned_at_ist": "2026-12-17 09:50 AM IST",
-  "scanned_at_usa": "2026-12-16 11:20 PM EST",
-  "scanned_at_utc": "2026-12-17T04:20:16.403509+00:00",
+  "usa_today_date": "2026-12-17",
+  "scanned_at_ist": "2026-12-17 05:45 PM IST",
+  "scanned_at_usa": "2026-12-17 07:15 AM EST",
+  "scanned_at_utc": "2026-12-17T12:15:35.693502+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -1790,8 +1790,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "926K subscribers",
-      "subscribers_count": 926000,
+      "subscribers_text": "927K subscribers",
+      "subscribers_count": 927000,
       "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
