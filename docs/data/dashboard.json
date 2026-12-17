@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-17",
+  "today_date": "2026-12-18",
   "usa_today_date": "2026-12-17",
-  "scanned_at_ist": "2026-12-17 05:45 PM IST",
-  "scanned_at_usa": "2026-12-17 07:15 AM EST",
-  "scanned_at_utc": "2026-12-17T12:15:35.693502+00:00",
+  "scanned_at_ist": "2026-12-18 12:59 AM IST",
+  "scanned_at_usa": "2026-12-17 02:29 PM EST",
+  "scanned_at_utc": "2026-12-17T19:29:55.125624+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-18",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    [
       "2026-12-17",
       "2",
       "0",
       "0",
+      "5",
       "2",
-      "0",
-      "0",
       "1",
-      "5"
+      "1",
+      "11"
     ],
     [
       "2026-12-16",
@@ -644,7 +655,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.14 million subscribers",
       "subscribers_count": 3140000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 24,
       "videos": [
         {
@@ -1445,9 +1456,45 @@
       "title": "Rankexa",
       "subscribers_text": "945 thousand subscribers",
       "subscribers_count": 945000,
-      "today_uploads_count": 2,
-      "total_tracked": 28,
+      "today_uploads_count": 0,
+      "total_tracked": 31,
       "videos": [
+        {
+          "video_id": "SOK3IhIT9dk",
+          "title": "Helping dad move furniture is a survival test 🛋️",
+          "url": "https://www.youtube.com/watch?v=SOK3IhIT9dk",
+          "published_utc": "2026-12-17T18:00:30+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "01:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "helping dad, survival test, helping fail, helping prank, helping reaction"
+        },
+        {
+          "video_id": "xW0RIF5_Ez0",
+          "title": "One bad sleeping position ruins your entire day 😵",
+          "url": "https://www.youtube.com/watch?v=xW0RIF5_Ez0",
+          "published_utc": "2026-12-17T16:00:29+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "11:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "one bad, entire day, one fail, one prank, one reaction"
+        },
+        {
+          "video_id": "IwnxjxizJOU",
+          "title": "The five second rule is sacred 🍕",
+          "url": "https://www.youtube.com/watch?v=IwnxjxizJOU",
+          "published_utc": "2026-12-17T14:00:39+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "five second, is sacred, five fail, five prank, five reaction"
+        },
         {
           "video_id": "7LPCRpPyU5w",
           "title": "Washing dishes with siblings starts a war 🍽️",
@@ -1790,11 +1837,47 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "927K subscribers",
-      "subscribers_count": 927000,
-      "today_uploads_count": 0,
-      "total_tracked": 20,
+      "subscribers_text": "6.94M subscribers",
+      "subscribers_count": 6940000,
+      "today_uploads_count": 1,
+      "total_tracked": 23,
       "videos": [
+        {
+          "video_id": "GP5OXPYkdQM",
+          "title": "ranking funniest soda burp moments",
+          "url": "https://www.youtube.com/watch?v=GP5OXPYkdQM",
+          "published_utc": "2026-12-17T18:41:31+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "12:11 AM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "01:41 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank"
+        },
+        {
+          "video_id": "gnapPKtb2ik",
+          "title": "ranking funniest ice cream fails",
+          "url": "https://www.youtube.com/watch?v=gnapPKtb2ik",
+          "published_utc": "2026-12-17T17:47:54+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "11:17 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "12:47 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+        },
+        {
+          "video_id": "F_CKkAyyIFE",
+          "title": "ranking \"oh no my airpods\" moments",
+          "url": "https://www.youtube.com/watch?v=F_CKkAyyIFE",
+          "published_utc": "2026-12-17T16:51:16+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "10:21 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "11:51 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "oh no, my airpods, oh fail, oh prank, oh reaction"
+        },
         {
           "video_id": "BgHvl2TKncQ",
           "title": "my biggest hater confronted me",
@@ -2044,8 +2127,20 @@
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
       "today_uploads_count": 0,
-      "total_tracked": 20,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "DDKJ3pPH4Iw",
+          "title": "DON'T CHECK THE SOUND 😭😭",
+          "url": "https://www.youtube.com/watch?v=DDKJ3pPH4Iw",
+          "published_utc": "2026-12-17T13:57:43+00:00",
+          "upload_date": "2026-12-17",
+          "upload_time": "07:27 PM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "08:57 AM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+        },
         {
           "video_id": "Ko18_G3-ZcI",
           "title": "DON'T CHECK THE SOUND 😭😭",
@@ -2294,7 +2389,7 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 24,
       "videos": [
         {
