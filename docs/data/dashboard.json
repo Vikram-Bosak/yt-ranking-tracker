@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-18",
-  "usa_today_date": "2026-12-17",
-  "scanned_at_ist": "2026-12-18 05:37 AM IST",
-  "scanned_at_usa": "2026-12-17 07:07 PM EST",
-  "scanned_at_utc": "2026-12-18T00:07:30.245332+00:00",
+  "usa_today_date": "2026-12-18",
+  "scanned_at_ist": "2026-12-18 02:34 PM IST",
+  "scanned_at_usa": "2026-12-18 04:04 AM EST",
+  "scanned_at_utc": "2026-12-18T09:04:34.549411+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -28,8 +28,8 @@
       "2",
       "1",
       "0",
-      "0",
-      "4"
+      "2",
+      "6"
     ],
     [
       "2026-12-17",
@@ -1466,8 +1466,8 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "945 thousand subscribers",
-      "subscribers_count": 945000,
+      "subscribers_text": "946 thousand subscribers",
+      "subscribers_count": 946000,
       "today_uploads_count": 2,
       "total_tracked": 33,
       "videos": [
@@ -2425,9 +2425,33 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 0,
-      "total_tracked": 24,
+      "today_uploads_count": 2,
+      "total_tracked": 26,
       "videos": [
+        {
+          "video_id": "i7e8GYjKMdo",
+          "title": "Ranking The Best Fishing Moments 🎣#usa",
+          "url": "https://www.youtube.com/watch?v=i7e8GYjKMdo",
+          "published_utc": "2026-12-18T02:06:35+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "07:36 AM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "09:06 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "fishing fail, fishing prank, fishing reaction, couple prank, mom prank"
+        },
+        {
+          "video_id": "WCz3ge39qkQ",
+          "title": "RANKING FUNNIEST ICE CREAM🍦😂#usa",
+          "url": "https://www.youtube.com/watch?v=WCz3ge39qkQ",
+          "published_utc": "2026-12-18T00:46:20+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "06:16 AM IST",
+          "usa_date": "2026-12-17",
+          "usa_time": "07:46 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+        },
         {
           "video_id": "g7FR1yHNehI",
           "title": "RANKING THE BEST WALMART MOMENTS🛒😱#usa",
