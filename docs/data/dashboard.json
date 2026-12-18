@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-18",
+  "today_date": "2026-12-19",
   "usa_today_date": "2026-12-18",
-  "scanned_at_ist": "2026-12-18 10:46 PM IST",
-  "scanned_at_usa": "2026-12-18 12:16 PM EST",
-  "scanned_at_utc": "2026-12-18T17:16:25.994937+00:00",
+  "scanned_at_ist": "2026-12-19 03:00 AM IST",
+  "scanned_at_usa": "2026-12-18 04:30 PM EST",
+  "scanned_at_utc": "2026-12-18T21:30:30.323052+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-19",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
       "2026-12-18",
       "2",
       "0",
       "0",
-      "4",
+      "5",
       "1",
       "0",
       "2",
-      "9"
+      "10"
     ],
     [
       "2026-12-17",
@@ -655,7 +666,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 26,
       "videos": [
         {
@@ -1480,9 +1491,33 @@
       "title": "Rankexa",
       "subscribers_text": "946 thousand subscribers",
       "subscribers_count": 946000,
-      "today_uploads_count": 4,
-      "total_tracked": 35,
+      "today_uploads_count": 1,
+      "total_tracked": 37,
       "videos": [
+        {
+          "video_id": "1utuuhdneBo",
+          "title": "Midnight gym bros are built different 🌙",
+          "url": "https://www.youtube.com/watch?v=1utuuhdneBo",
+          "published_utc": "2026-12-18T20:00:08+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-18",
+          "usa_time": "03:00 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "bPUR9_3-yKI",
+          "title": "Parents always find a way to win arguments 🙄",
+          "url": "https://www.youtube.com/watch?v=bPUR9_3-yKI",
+          "published_utc": "2026-12-18T18:00:05+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-18",
+          "usa_time": "01:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "parents always, win arguments, parents fail, parents prank, parents reaction"
+        },
         {
           "video_id": "QlzU-150F3s",
           "title": "Gym machines are secretly humbling 🏋️",
@@ -1909,9 +1944,9 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "38.7K subscribers",
-      "subscribers_count": 38700,
-      "today_uploads_count": 1,
+      "subscribers_text": "6.94M subscribers",
+      "subscribers_count": 6940000,
+      "today_uploads_count": 0,
       "total_tracked": 23,
       "videos": [
         {
@@ -2461,7 +2496,7 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 26,
       "videos": [
         {
