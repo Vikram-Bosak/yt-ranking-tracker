@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-18",
   "usa_today_date": "2026-12-18",
-  "scanned_at_ist": "2026-12-18 02:34 PM IST",
-  "scanned_at_usa": "2026-12-18 04:04 AM EST",
-  "scanned_at_utc": "2026-12-18T09:04:34.549411+00:00",
+  "scanned_at_ist": "2026-12-18 10:46 PM IST",
+  "scanned_at_usa": "2026-12-18 12:16 PM EST",
+  "scanned_at_utc": "2026-12-18T17:16:25.994937+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -22,14 +22,14 @@
     ],
     [
       "2026-12-18",
+      "2",
+      "0",
+      "0",
+      "4",
       "1",
       "0",
-      "0",
       "2",
-      "1",
-      "0",
-      "2",
-      "6"
+      "9"
     ],
     [
       "2026-12-17",
@@ -653,11 +653,23 @@
       "channel_id": "UCUnbOxUiYjzRQpwMV6SAZLg",
       "handle": "@AuraShorts67",
       "title": "AuraShorts",
-      "subscribers_text": "3.14 million subscribers",
-      "subscribers_count": 3140000,
-      "today_uploads_count": 1,
-      "total_tracked": 25,
+      "subscribers_text": "3.15 million subscribers",
+      "subscribers_count": 3150000,
+      "today_uploads_count": 2,
+      "total_tracked": 26,
       "videos": [
+        {
+          "video_id": "__i9sLKn3e0",
+          "title": "Ranking Uncanny Strength Moments Pt. 2",
+          "url": "https://www.youtube.com/watch?v=__i9sLKn3e0",
+          "published_utc": "2026-12-18T09:35:24+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "03:05 PM IST",
+          "usa_date": "2026-12-18",
+          "usa_time": "04:35 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
         {
           "video_id": "ScXj5qrri9Y",
           "title": "Ranking Funniest Kids Painting Moments",
@@ -1468,9 +1480,33 @@
       "title": "Rankexa",
       "subscribers_text": "946 thousand subscribers",
       "subscribers_count": 946000,
-      "today_uploads_count": 2,
-      "total_tracked": 33,
+      "today_uploads_count": 4,
+      "total_tracked": 35,
       "videos": [
+        {
+          "video_id": "QlzU-150F3s",
+          "title": "Gym machines are secretly humbling 🏋️",
+          "url": "https://www.youtube.com/watch?v=QlzU-150F3s",
+          "published_utc": "2026-12-18T16:00:20+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-18",
+          "usa_time": "11:00 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "6aauMKui5ew",
+          "title": "Why do phone cameras betray us 📸",
+          "url": "https://www.youtube.com/watch?v=6aauMKui5ew",
+          "published_utc": "2026-12-18T14:00:18+00:00",
+          "upload_date": "2026-12-18",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-18",
+          "usa_time": "09:00 AM EST",
+          "topic": "Tech & Gaming",
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+        },
         {
           "video_id": "6w7DkhT-ywU",
           "title": "Your dog refuses to give you personal space 🐕",
