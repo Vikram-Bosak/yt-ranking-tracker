@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-19",
-  "usa_today_date": "2026-12-18",
-  "scanned_at_ist": "2026-12-19 09:05 AM IST",
-  "scanned_at_usa": "2026-12-18 10:35 PM EST",
-  "scanned_at_utc": "2026-12-19T03:35:51.059501+00:00",
+  "usa_today_date": "2026-12-19",
+  "scanned_at_ist": "2026-12-19 04:53 PM IST",
+  "scanned_at_usa": "2026-12-19 06:23 AM EST",
+  "scanned_at_utc": "2026-12-19T11:23:27.511924+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -1513,8 +1513,8 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "946 thousand subscribers",
-      "subscribers_count": 946000,
+      "subscribers_text": "947 thousand subscribers",
+      "subscribers_count": 947000,
       "today_uploads_count": 2,
       "total_tracked": 38,
       "videos": [
