@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-19",
+  "today_date": "2026-12-20",
   "usa_today_date": "2026-12-19",
-  "scanned_at_ist": "2026-12-19 09:55 PM IST",
-  "scanned_at_usa": "2026-12-19 11:25 AM EST",
-  "scanned_at_utc": "2026-12-19T16:25:50.336976+00:00",
+  "scanned_at_ist": "2026-12-20 02:18 AM IST",
+  "scanned_at_usa": "2026-12-19 03:48 PM EST",
+  "scanned_at_utc": "2026-12-19T20:48:40.346634+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-20",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
       "2026-12-19",
       "2",
       "0",
       "0",
-      "4",
+      "5",
       "1",
       "1",
       "1",
-      "9"
+      "10"
     ],
     [
       "2026-12-18",
@@ -666,7 +677,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 28,
       "videos": [
         {
@@ -1515,9 +1526,33 @@
       "title": "Rankexa",
       "subscribers_text": "947 thousand subscribers",
       "subscribers_count": 947000,
-      "today_uploads_count": 4,
-      "total_tracked": 40,
+      "today_uploads_count": 1,
+      "total_tracked": 42,
       "videos": [
+        {
+          "video_id": "QzpjUmAOs24",
+          "title": "Bathroom privacy is apparently a myth 🚽",
+          "url": "https://www.youtube.com/watch?v=QzpjUmAOs24",
+          "published_utc": "2026-12-19T20:00:00+00:00",
+          "upload_date": "2026-12-20",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "03:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "bathroom privacy, apparently myth, bathroom fail, bathroom prank, bathroom reaction"
+        },
+        {
+          "video_id": "hDg-9NRGMRc",
+          "title": "Dad's bedtime stories were priceless 🥹",
+          "url": "https://www.youtube.com/watch?v=hDg-9NRGMRc",
+          "published_utc": "2026-12-19T18:00:13+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "01:00 PM EST",
+          "topic": "Pranks & Comedy",
+          "search_keywords": "sleeping funny, waking up, tired fail, sleep prank, morning alarm"
+        },
         {
           "video_id": "vUO2uqlCD8g",
           "title": "Every light turns red when you're late 🚦",
@@ -2006,7 +2041,7 @@
       "title": "Ryth",
       "subscribers_text": "6.94M subscribers",
       "subscribers_count": 6940000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 24,
       "videos": [
         {
@@ -2305,7 +2340,7 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 22,
       "videos": [
         {
@@ -2580,7 +2615,7 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 27,
       "videos": [
         {
