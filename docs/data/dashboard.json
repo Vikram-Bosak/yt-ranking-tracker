@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-20",
   "usa_today_date": "2026-12-19",
-  "scanned_at_ist": "2026-12-20 02:18 AM IST",
-  "scanned_at_usa": "2026-12-19 03:48 PM EST",
-  "scanned_at_utc": "2026-12-19T20:48:40.346634+00:00",
+  "scanned_at_ist": "2026-12-20 05:11 AM IST",
+  "scanned_at_usa": "2026-12-19 06:41 PM EST",
+  "scanned_at_utc": "2026-12-19T23:42:04.557968+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -22,14 +22,14 @@
     ],
     [
       "2026-12-20",
-      "0",
-      "0",
-      "0",
       "1",
       "0",
       "0",
+      "2",
+      "1",
       "0",
-      "1"
+      "0",
+      "4"
     ],
     [
       "2026-12-19",
@@ -677,9 +677,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 0,
-      "total_tracked": 28,
+      "today_uploads_count": 1,
+      "total_tracked": 29,
       "videos": [
+        {
+          "video_id": "j0aEX12yjmE",
+          "title": "Ranking Funniest Kids Drawing Moments",
+          "url": "https://www.youtube.com/watch?v=j0aEX12yjmE",
+          "published_utc": "2026-12-19T23:18:25+00:00",
+          "upload_date": "2026-12-20",
+          "upload_time": "04:48 AM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "06:18 PM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "kids drawing, kids fail, kids prank, kids reaction, baby laughing"
+        },
         {
           "video_id": "ni6gNwa9izo",
           "title": "Ranking Best ASMR Moments",
@@ -1526,9 +1538,21 @@
       "title": "Rankexa",
       "subscribers_text": "947 thousand subscribers",
       "subscribers_count": 947000,
-      "today_uploads_count": 1,
-      "total_tracked": 42,
+      "today_uploads_count": 2,
+      "total_tracked": 43,
       "videos": [
+        {
+          "video_id": "T6AxKYRBEwc",
+          "title": "A perfect dap deserves its own celebration 🤝",
+          "url": "https://www.youtube.com/watch?v=T6AxKYRBEwc",
+          "published_utc": "2026-12-19T22:00:15+00:00",
+          "upload_date": "2026-12-20",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "05:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "perfect dap, own celebration, perfect fail, perfect prank, perfect reaction"
+        },
         {
           "video_id": "QzpjUmAOs24",
           "title": "Bathroom privacy is apparently a myth 🚽",
@@ -2039,11 +2063,23 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "6.94M subscribers",
-      "subscribers_count": 6940000,
-      "today_uploads_count": 0,
-      "total_tracked": 24,
+      "subscribers_text": "39.4K subscribers",
+      "subscribers_count": 39400,
+      "today_uploads_count": 1,
+      "total_tracked": 25,
       "videos": [
+        {
+          "video_id": "x0ddLRAa_6k",
+          "title": "ranking best asmr moments",
+          "url": "https://www.youtube.com/watch?v=x0ddLRAa_6k",
+          "published_utc": "2026-12-19T21:44:58+00:00",
+          "upload_date": "2026-12-20",
+          "upload_time": "03:14 AM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "04:44 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank"
+        },
         {
           "video_id": "GMhKHC3FX_8",
           "title": "ranking funniest kids drawings",
