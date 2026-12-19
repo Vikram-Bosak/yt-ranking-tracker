@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-19",
   "usa_today_date": "2026-12-19",
-  "scanned_at_ist": "2026-12-19 04:53 PM IST",
-  "scanned_at_usa": "2026-12-19 06:23 AM EST",
-  "scanned_at_utc": "2026-12-19T11:23:27.511924+00:00",
+  "scanned_at_ist": "2026-12-19 09:55 PM IST",
+  "scanned_at_usa": "2026-12-19 11:25 AM EST",
+  "scanned_at_utc": "2026-12-19T16:25:50.336976+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -25,11 +25,11 @@
       "2",
       "0",
       "0",
-      "2",
+      "4",
       "1",
-      "0",
-      "0",
-      "5"
+      "1",
+      "1",
+      "9"
     ],
     [
       "2026-12-18",
@@ -1515,9 +1515,33 @@
       "title": "Rankexa",
       "subscribers_text": "947 thousand subscribers",
       "subscribers_count": 947000,
-      "today_uploads_count": 2,
-      "total_tracked": 38,
+      "today_uploads_count": 4,
+      "total_tracked": 40,
       "videos": [
+        {
+          "video_id": "vUO2uqlCD8g",
+          "title": "Every light turns red when you're late 🚦",
+          "url": "https://www.youtube.com/watch?v=vUO2uqlCD8g",
+          "published_utc": "2026-12-19T16:00:37+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "11:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "light turns, you're late, light fail, light prank, light reaction"
+        },
+        {
+          "video_id": "JP3AUG-05fI",
+          "title": "Bathroom breaks turn into meditation sessions 🧘",
+          "url": "https://www.youtube.com/watch?v=JP3AUG-05fI",
+          "published_utc": "2026-12-19T14:00:13+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "bathroom breaks, meditation sessions, bathroom fail, bathroom prank, bathroom reaction"
+        },
         {
           "video_id": "5zXZAjsyKoo",
           "title": "Younger siblings are professional snitches 🐀",
@@ -2281,9 +2305,21 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 0,
-      "total_tracked": 21,
+      "today_uploads_count": 1,
+      "total_tracked": 22,
       "videos": [
+        {
+          "video_id": "TNwwqC7soeE",
+          "title": "DON'T CHECK THE SOUND 😭😭",
+          "url": "https://www.youtube.com/watch?v=TNwwqC7soeE",
+          "published_utc": "2026-12-19T15:58:04+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "09:28 PM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "10:58 AM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+        },
         {
           "video_id": "DDKJ3pPH4Iw",
           "title": "DON'T CHECK THE SOUND 😭😭",
@@ -2544,9 +2580,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 0,
-      "total_tracked": 26,
+      "today_uploads_count": 1,
+      "total_tracked": 27,
       "videos": [
+        {
+          "video_id": "xioWWGDxkxI",
+          "title": "RANKING THE BEST DIVING MOMENTS🏊😱 #usa",
+          "url": "https://www.youtube.com/watch?v=xioWWGDxkxI",
+          "published_utc": "2026-12-19T16:25:15+00:00",
+          "upload_date": "2026-12-19",
+          "upload_time": "09:55 PM IST",
+          "usa_date": "2026-12-19",
+          "usa_time": "11:25 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "diving fail, diving prank, diving reaction, couple prank, mom prank"
+        },
         {
           "video_id": "i7e8GYjKMdo",
           "title": "Ranking The Best Fishing Moments 🎣#usa",
