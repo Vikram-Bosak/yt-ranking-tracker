@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-20",
+  "today_date": "2026-12-21",
   "usa_today_date": "2026-12-20",
-  "scanned_at_ist": "2026-12-20 10:11 PM IST",
-  "scanned_at_usa": "2026-12-20 11:41 AM EST",
-  "scanned_at_utc": "2026-12-20T16:41:36.429671+00:00",
+  "scanned_at_ist": "2026-12-21 02:29 AM IST",
+  "scanned_at_usa": "2026-12-20 03:59 PM EST",
+  "scanned_at_utc": "2026-12-20T20:59:56.549789+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-21",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "2"
+    ],
+    [
       "2026-12-20",
       "1",
       "0",
       "0",
-      "4",
+      "5",
       "1",
       "0",
       "2",
-      "8"
+      "9"
     ],
     [
       "2026-12-19",
@@ -677,7 +688,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 29,
       "videos": [
         {
@@ -1287,9 +1298,21 @@
       "title": "Mugi Ranks",
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
-      "today_uploads_count": 0,
-      "total_tracked": 20,
+      "today_uploads_count": 1,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "_zBHYQmiVL4",
+          "title": "Ranking Best Underwater Moments",
+          "url": "https://www.youtube.com/watch?v=_zBHYQmiVL4",
+          "published_utc": "2026-12-20T19:25:59+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "12:55 AM IST",
+          "usa_date": "2026-12-20",
+          "usa_time": "02:25 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "underwater fail, underwater prank, underwater reaction, slipping ice, storm wind"
+        },
         {
           "video_id": "pyBPSgAaHbE",
           "title": "Ranking Best Fat Cat Moments",
@@ -1538,9 +1561,33 @@
       "title": "Rankexa",
       "subscribers_text": "948 thousand subscribers",
       "subscribers_count": 948000,
-      "today_uploads_count": 4,
-      "total_tracked": 45,
+      "today_uploads_count": 1,
+      "total_tracked": 47,
       "videos": [
+        {
+          "video_id": "tG1hHIhfkRM",
+          "title": "Sibling humor needs no explanation 🤣",
+          "url": "https://www.youtube.com/watch?v=tG1hHIhfkRM",
+          "published_utc": "2026-12-20T20:00:12+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-20",
+          "usa_time": "03:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "sibling humor, no explanation, sibling fail, sibling prank, sibling reaction"
+        },
+        {
+          "video_id": "OqCWw6gOYRE",
+          "title": "Skip one dog walk and you're guilty 🐶",
+          "url": "https://www.youtube.com/watch?v=OqCWw6gOYRE",
+          "published_utc": "2026-12-20T18:00:05+00:00",
+          "upload_date": "2026-12-20",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-20",
+          "usa_time": "01:00 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+        },
         {
           "video_id": "a1Gh2XFFZNs",
           "title": "Using light mode should be illegal ☀️",
@@ -2089,7 +2136,7 @@
       "title": "Ryth",
       "subscribers_text": "39.6K subscribers",
       "subscribers_count": 39600,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 25,
       "videos": [
         {
@@ -2675,7 +2722,7 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 29,
       "videos": [
         {
