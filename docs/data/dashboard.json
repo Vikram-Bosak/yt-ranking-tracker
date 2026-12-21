@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-21",
+  "today_date": "2026-12-22",
   "usa_today_date": "2026-12-21",
-  "scanned_at_ist": "2026-12-21 03:29 PM IST",
-  "scanned_at_usa": "2026-12-21 04:59 AM EST",
-  "scanned_at_utc": "2026-12-21T09:59:40.340325+00:00",
+  "scanned_at_ist": "2026-12-22 02:12 AM IST",
+  "scanned_at_usa": "2026-12-21 03:42 PM EST",
+  "scanned_at_utc": "2026-12-21T20:42:30.631808+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-22",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1",
+      "2"
+    ],
+    [
       "2026-12-21",
       "1",
       "0",
       "1",
-      "2",
-      "0",
-      "0",
+      "5",
       "1",
-      "5"
+      "0",
+      "3",
+      "11"
     ],
     [
       "2026-12-20",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-19",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -688,7 +688,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 30,
       "videos": [
         {
@@ -1310,7 +1310,7 @@
       "title": "Mugi Ranks",
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 21,
       "videos": [
         {
@@ -1571,11 +1571,59 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "948 thousand subscribers",
-      "subscribers_count": 948000,
-      "today_uploads_count": 2,
-      "total_tracked": 48,
+      "subscribers_text": "949 thousand subscribers",
+      "subscribers_count": 949000,
+      "today_uploads_count": 1,
+      "total_tracked": 52,
       "videos": [
+        {
+          "video_id": "boXJU4Vg8Dw",
+          "title": "Even gym bros run out of strength 🪫",
+          "url": "https://www.youtube.com/watch?v=boXJU4Vg8Dw",
+          "published_utc": "2026-12-21T20:00:04+00:00",
+          "upload_date": "2026-12-22",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "03:00 PM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "m0GW0KXeBdo",
+          "title": "Leaving your warm blanket should be illegal 🥶",
+          "url": "https://www.youtube.com/watch?v=m0GW0KXeBdo",
+          "published_utc": "2026-12-21T18:00:18+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "01:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "leaving warm, be illegal, leaving fail, leaving prank, leaving reaction"
+        },
+        {
+          "video_id": "R0fJFFzITS8",
+          "title": "Pretending to drown as a kid was peak acting 🎭",
+          "url": "https://www.youtube.com/watch?v=R0fJFFzITS8",
+          "published_utc": "2026-12-21T16:00:30+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "11:00 AM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "pretending drown, peak acting, pretending fail, pretending prank, pretending reaction"
+        },
+        {
+          "video_id": "qFU_wUTAONk",
+          "title": "Showers turn everyone into professional singers 🎤",
+          "url": "https://www.youtube.com/watch?v=qFU_wUTAONk",
+          "published_utc": "2026-12-21T14:00:37+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "09:00 AM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "showers turn, professional singers, showers fail, showers prank, showers reaction"
+        },
         {
           "video_id": "vP3TRHYri-w",
           "title": "Dad delivers bad news way too casually 💀",
@@ -2158,11 +2206,23 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "39.9K subscribers",
-      "subscribers_count": 39900,
+      "subscribers_text": "6.94M subscribers",
+      "subscribers_count": 6940000,
       "today_uploads_count": 0,
-      "total_tracked": 25,
+      "total_tracked": 26,
       "videos": [
+        {
+          "video_id": "mQS9M95U-Y8",
+          "title": "ranking funniest iphone durability test",
+          "url": "https://www.youtube.com/watch?v=mQS9M95U-Y8",
+          "published_utc": "2026-12-21T16:12:20+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "09:42 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "11:12 AM EST",
+          "topic": "Tech & Gaming",
+          "search_keywords": "iphone durability, durability test, iphone fail, iphone prank, iphone reaction"
+        },
         {
           "video_id": "x0ddLRAa_6k",
           "title": "ranking best asmr moments",
@@ -2747,8 +2807,44 @@
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
       "today_uploads_count": 1,
-      "total_tracked": 30,
+      "total_tracked": 33,
       "videos": [
+        {
+          "video_id": "LU2boFYhw-w",
+          "title": "RANKING THE FUNNIEST HAIRCUT FAILS✂️😂#usa",
+          "url": "https://www.youtube.com/watch?v=LU2boFYhw-w",
+          "published_utc": "2026-12-21T19:51:06+00:00",
+          "upload_date": "2026-12-22",
+          "upload_time": "01:21 AM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "02:51 PM EST",
+          "topic": "Construction & Tools",
+          "search_keywords": "haircut fails, haircut fail, haircut prank, haircut reaction, excavator"
+        },
+        {
+          "video_id": "QRidFVZpbcA",
+          "title": "📱 RANKING IPHONE UNBOXING FAILS #usa",
+          "url": "https://www.youtube.com/watch?v=QRidFVZpbcA",
+          "published_utc": "2026-12-21T15:00:31+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "08:30 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "10:00 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "iphone unboxing, unboxing fails, iphone fail, iphone prank, iphone reaction"
+        },
+        {
+          "video_id": "AhfdpJ75yyQ",
+          "title": "RANKING THE FUNNIEST COCA-COLA MOMENTS🥤😂 #usa",
+          "url": "https://www.youtube.com/watch?v=AhfdpJ75yyQ",
+          "published_utc": "2026-12-21T12:00:00+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "05:30 PM IST",
+          "usa_date": "2026-12-21",
+          "usa_time": "07:00 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "coca-cola fail, coca-cola prank, coca-cola reaction, couple prank, mom prank"
+        },
         {
           "video_id": "3hitCV5MX9M",
           "title": "RANKING THE BEST COLD WEATHER MOMENTS❄️🧊#usa",
