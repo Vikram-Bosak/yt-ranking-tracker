@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-21",
-  "usa_today_date": "2026-12-20",
-  "scanned_at_ist": "2026-12-21 05:49 AM IST",
-  "scanned_at_usa": "2026-12-20 07:19 PM EST",
-  "scanned_at_utc": "2026-12-21T00:19:40.673459+00:00",
+  "usa_today_date": "2026-12-21",
+  "scanned_at_ist": "2026-12-21 03:29 PM IST",
+  "scanned_at_usa": "2026-12-21 04:59 AM EST",
+  "scanned_at_utc": "2026-12-21T09:59:40.340325+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -28,8 +28,8 @@
       "2",
       "0",
       "0",
-      "0",
-      "4"
+      "1",
+      "5"
     ],
     [
       "2026-12-20",
@@ -2158,8 +2158,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "39.6K subscribers",
-      "subscribers_count": 39600,
+      "subscribers_text": "39.9K subscribers",
+      "subscribers_count": 39900,
       "today_uploads_count": 0,
       "total_tracked": 25,
       "videos": [
@@ -2746,9 +2746,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 0,
-      "total_tracked": 29,
+      "today_uploads_count": 1,
+      "total_tracked": 30,
       "videos": [
+        {
+          "video_id": "3hitCV5MX9M",
+          "title": "RANKING THE BEST COLD WEATHER MOMENTS❄️🧊#usa",
+          "url": "https://www.youtube.com/watch?v=3hitCV5MX9M",
+          "published_utc": "2026-12-21T01:29:51+00:00",
+          "upload_date": "2026-12-21",
+          "upload_time": "06:59 AM IST",
+          "usa_date": "2026-12-20",
+          "usa_time": "08:29 PM EST",
+          "topic": "Food & Cooking",
+          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail"
+        },
         {
           "video_id": "oTjMys54Ky0",
           "title": "Ranking The Funniest Coca-Cola Moments 🥤#usa",
