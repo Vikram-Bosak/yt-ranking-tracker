@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-23",
   "usa_today_date": "2026-12-22",
-  "scanned_at_ist": "2026-12-23 12:09 AM IST",
-  "scanned_at_usa": "2026-12-22 01:39 PM EST",
-  "scanned_at_utc": "2026-12-22T18:39:20.156000+00:00",
+  "scanned_at_ist": "2026-12-23 06:27 AM IST",
+  "scanned_at_usa": "2026-12-22 07:57 PM EST",
+  "scanned_at_utc": "2026-12-23T00:57:41.931160+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -19,6 +19,17 @@
       "@RankZilla23",
       "@Rankedflow-z4g",
       "Total Uploads"
+    ],
+    [
+      "2026-12-23",
+      "1",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "1",
+      "4"
     ],
     [
       "2026-12-22",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-20",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -688,9 +688,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 0,
-      "total_tracked": 31,
+      "today_uploads_count": 1,
+      "total_tracked": 32,
       "videos": [
+        {
+          "video_id": "qz8SFSmHAaQ",
+          "title": "Ranking Best Mentos and Cola Moments",
+          "url": "https://www.youtube.com/watch?v=qz8SFSmHAaQ",
+          "published_utc": "2026-12-22T22:25:11+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "03:55 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "05:25 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "mentos cola, mentos fail, mentos prank, mentos reaction, couple prank"
+        },
         {
           "video_id": "cc92wE-ecPc",
           "title": "Ranking Funniest Snowball Fight Moments",
@@ -1693,9 +1705,33 @@
       "title": "Rankexa",
       "subscribers_text": "949 thousand subscribers",
       "subscribers_count": 949000,
-      "today_uploads_count": 0,
-      "total_tracked": 56,
+      "today_uploads_count": 2,
+      "total_tracked": 58,
       "videos": [
+        {
+          "video_id": "SFFZef_penE",
+          "title": "Sleeping positions reveal your personality 💤",
+          "url": "https://www.youtube.com/watch?v=SFFZef_penE",
+          "published_utc": "2026-12-22T22:00:04+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "05:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "sleeping positions, reveal personality, sleeping fail, sleeping prank, sleeping reaction"
+        },
+        {
+          "video_id": "18qzq7eTzo0",
+          "title": "Mom has a comeback for everything 🙄",
+          "url": "https://www.youtube.com/watch?v=18qzq7eTzo0",
+          "published_utc": "2026-12-22T20:00:10+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "03:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "mom has, comeback everything, mom fail, mom prank, mom reaction"
+        },
         {
           "video_id": "NWIJ90XXcpo",
           "title": "Unwrapping Christmas presents is an emotional rollercoaster 🎁",
@@ -3010,9 +3046,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 0,
-      "total_tracked": 39,
+      "today_uploads_count": 1,
+      "total_tracked": 40,
       "videos": [
+        {
+          "video_id": "le7guiTqiAw",
+          "title": "RANKING FUNNIEST COLD WEATHER MOMENTS❄️😂#usa",
+          "url": "https://www.youtube.com/watch?v=le7guiTqiAw",
+          "published_utc": "2026-12-22T21:00:00+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "02:30 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "04:00 PM EST",
+          "topic": "Food & Cooking",
+          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail"
+        },
         {
           "video_id": "f0_uuadq2wU",
           "title": "RANKING THE BEST WATER POOL MOMENTS🌊#usa",
