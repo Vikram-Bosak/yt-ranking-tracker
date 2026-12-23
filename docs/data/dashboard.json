@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-23",
-  "usa_today_date": "2026-12-22",
-  "scanned_at_ist": "2026-12-23 06:27 AM IST",
-  "scanned_at_usa": "2026-12-22 07:57 PM EST",
-  "scanned_at_utc": "2026-12-23T00:57:41.931160+00:00",
+  "usa_today_date": "2026-12-23",
+  "scanned_at_ist": "2026-12-23 02:58 PM IST",
+  "scanned_at_usa": "2026-12-23 04:28 AM EST",
+  "scanned_at_utc": "2026-12-23T09:29:00.515447+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -24,12 +24,12 @@
       "2026-12-23",
       "1",
       "0",
-      "0",
+      "1",
       "2",
       "0",
       "0",
-      "1",
-      "4"
+      "2",
+      "6"
     ],
     [
       "2026-12-22",
@@ -1430,9 +1430,21 @@
       "title": "Mugi Ranks",
       "subscribers_text": "1.01 million subscribers",
       "subscribers_count": 1010000,
-      "today_uploads_count": 0,
-      "total_tracked": 22,
+      "today_uploads_count": 1,
+      "total_tracked": 23,
       "videos": [
+        {
+          "video_id": "GL3kWjDlGzY",
+          "title": "Ranking Best Animals When Wet",
+          "url": "https://www.youtube.com/watch?v=GL3kWjDlGzY",
+          "published_utc": "2026-12-23T01:27:53+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "06:57 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "08:27 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "animals when, when wet, animals fail, animals prank, animals reaction"
+        },
         {
           "video_id": "skNC3Fe8_xU",
           "title": "Ranking Best Baby Goat Moments",
@@ -1703,8 +1715,8 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "949 thousand subscribers",
-      "subscribers_count": 949000,
+      "subscribers_text": "950 thousand subscribers",
+      "subscribers_count": 950000,
       "today_uploads_count": 2,
       "total_tracked": 58,
       "videos": [
@@ -3046,9 +3058,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 1,
-      "total_tracked": 40,
+      "today_uploads_count": 2,
+      "total_tracked": 41,
       "videos": [
+        {
+          "video_id": "ivsbMKRZoM4",
+          "title": "RANKING THE BEST CHRISTMAS MOMENTS🎄🎅#usa",
+          "url": "https://www.youtube.com/watch?v=ivsbMKRZoM4",
+          "published_utc": "2026-12-23T01:28:31+00:00",
+          "upload_date": "2026-12-23",
+          "upload_time": "06:58 AM IST",
+          "usa_date": "2026-12-22",
+          "usa_time": "08:28 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+        },
         {
           "video_id": "le7guiTqiAw",
           "title": "RANKING FUNNIEST COLD WEATHER MOMENTS❄️😂#usa",
