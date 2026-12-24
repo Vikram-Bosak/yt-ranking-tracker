@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-24",
   "usa_today_date": "2026-12-23",
-  "scanned_at_ist": "2026-12-24 12:04 AM IST",
-  "scanned_at_usa": "2026-12-23 01:34 PM EST",
-  "scanned_at_utc": "2026-12-23T18:34:34.000884+00:00",
+  "scanned_at_ist": "2026-12-24 06:34 AM IST",
+  "scanned_at_usa": "2026-12-23 08:04 PM EST",
+  "scanned_at_utc": "2026-12-24T01:05:05.119581+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -19,6 +19,17 @@
       "@RankZilla23",
       "@Rankedflow-z4g",
       "Total Uploads"
+    ],
+    [
+      "2026-12-24",
+      "1",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "2",
+      "5"
     ],
     [
       "2026-12-23",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-21",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -688,9 +688,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
-      "today_uploads_count": 0,
-      "total_tracked": 32,
+      "today_uploads_count": 1,
+      "total_tracked": 33,
       "videos": [
+        {
+          "video_id": "RHPlJST3uw4",
+          "title": "Ranking Funniest Horse Moments",
+          "url": "https://www.youtube.com/watch?v=RHPlJST3uw4",
+          "published_utc": "2026-12-23T23:35:20+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "05:05 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "06:35 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny horse, horse fail, horse jump, wild horse, horse riding"
+        },
         {
           "video_id": "qz8SFSmHAaQ",
           "title": "Ranking Best Mentos and Cola Moments",
@@ -1717,9 +1729,33 @@
       "title": "Rankexa",
       "subscribers_text": "950 thousand subscribers",
       "subscribers_count": 950000,
-      "today_uploads_count": 0,
-      "total_tracked": 61,
+      "today_uploads_count": 2,
+      "total_tracked": 63,
       "videos": [
+        {
+          "video_id": "ksR2QI65iwA",
+          "title": "Petting another animal feels like cheating 🐈",
+          "url": "https://www.youtube.com/watch?v=ksR2QI65iwA",
+          "published_utc": "2026-12-23T22:00:39+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "05:00 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "petting another, like cheating, petting fail, petting prank, petting reaction"
+        },
+        {
+          "video_id": "VFggE5YcSn4",
+          "title": "Dreams feel way too real sometimes 🛌",
+          "url": "https://www.youtube.com/watch?v=VFggE5YcSn4",
+          "published_utc": "2026-12-23T20:00:07+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "03:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "dreams feel, real sometimes, dreams fail, dreams prank, dreams reaction"
+        },
         {
           "video_id": "659yAYEBsME",
           "title": "There's always that one friend who walks too fast 🚶",
@@ -2458,8 +2494,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "6.95M subscribers",
-      "subscribers_count": 6950000,
+      "subscribers_text": "40.7K subscribers",
+      "subscribers_count": 40700,
       "today_uploads_count": 0,
       "total_tracked": 31,
       "videos": [
@@ -3130,9 +3166,33 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 0,
-      "total_tracked": 43,
+      "today_uploads_count": 2,
+      "total_tracked": 45,
       "videos": [
+        {
+          "video_id": "-jXAxVCeN88",
+          "title": "RANKING THE BEST WATER POOL MOMENTS🏊#usa",
+          "url": "https://www.youtube.com/watch?v=-jXAxVCeN88",
+          "published_utc": "2026-12-23T23:30:03+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "05:00 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "06:30 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
+        },
+        {
+          "video_id": "8CVi2fy9ouI",
+          "title": "RANKING THE BEST FROZEN MOMENTS🧊😱#usa",
+          "url": "https://www.youtube.com/watch?v=8CVi2fy9ouI",
+          "published_utc": "2026-12-23T21:08:39+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "02:38 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "04:08 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "frozen fail, frozen prank, frozen reaction, couple prank, mom prank"
+        },
         {
           "video_id": "mAixR8tJc8I",
           "title": "RANKING FUNNIEST AMUSEMENT PARK🎢😂#usa",
