@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-24",
   "usa_today_date": "2026-12-24",
-  "scanned_at_ist": "2026-12-24 03:15 PM IST",
-  "scanned_at_usa": "2026-12-24 04:45 AM EST",
-  "scanned_at_utc": "2026-12-24T09:45:45.094802+00:00",
+  "scanned_at_ist": "2026-12-24 11:42 PM IST",
+  "scanned_at_usa": "2026-12-24 01:12 PM EST",
+  "scanned_at_utc": "2026-12-24T18:12:49.850717+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -25,11 +25,11 @@
       "1",
       "0",
       "0",
-      "2",
+      "5",
       "0",
       "0",
-      "3",
-      "6"
+      "5",
+      "11"
     ],
     [
       "2026-12-23",
@@ -1096,7 +1096,7 @@
       "subscribers_text": "1.68 million subscribers",
       "subscribers_count": 1680000,
       "today_uploads_count": 0,
-      "total_tracked": 28,
+      "total_tracked": 29,
       "videos": [
         {
           "video_id": "eorhf3EYpRA",
@@ -1433,6 +1433,18 @@
           "usa_time": "05:36 PM EDT",
           "topic": "Viral Moments & Fails",
           "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, funny fail"
+        },
+        {
+          "video_id": "eTEiTPK_G70",
+          "title": "Ranking Funniest Trampoline Park Fails! 😩😅 #usa",
+          "url": "https://www.youtube.com/watch?v=eTEiTPK_G70",
+          "published_utc": "2026-08-06T12:08:31-07:00",
+          "upload_date": "2026-08-07",
+          "upload_time": "12:38 AM IST",
+          "usa_date": "2026-08-06",
+          "usa_time": "03:08 PM EDT",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "trampoline park, park fails, trampoline fail, trampoline prank, trampoline reaction"
         }
       ]
     },
@@ -1727,11 +1739,47 @@
       "channel_id": "UCs3WjlPBcUb0MFDLXmNKX7A",
       "handle": "@Rankexa123",
       "title": "Rankexa",
-      "subscribers_text": "950 thousand subscribers",
-      "subscribers_count": 950000,
-      "today_uploads_count": 2,
-      "total_tracked": 63,
+      "subscribers_text": "951 thousand subscribers",
+      "subscribers_count": 951000,
+      "today_uploads_count": 5,
+      "total_tracked": 66,
       "videos": [
+        {
+          "video_id": "wxiE-KTrs8Q",
+          "title": "That playground excavator unlocked a core memory 🚜",
+          "url": "https://www.youtube.com/watch?v=wxiE-KTrs8Q",
+          "published_utc": "2026-12-24T18:00:12+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-24",
+          "usa_time": "01:00 PM EST",
+          "topic": "Construction & Tools",
+          "search_keywords": "excavator, crane fail, demolition, heavy machine, worker fail"
+        },
+        {
+          "video_id": "zJPzcT0wOHc",
+          "title": "Bro turned his heartbreak into gym motivation 💪",
+          "url": "https://www.youtube.com/watch?v=zJPzcT0wOHc",
+          "published_utc": "2026-12-24T16:00:21+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-24",
+          "usa_time": "11:00 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "QruLEMLvjaA",
+          "title": "Parents treat phone passwords like classified information 🔒",
+          "url": "https://www.youtube.com/watch?v=QruLEMLvjaA",
+          "published_utc": "2026-12-24T14:00:15+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-24",
+          "usa_time": "09:00 AM EST",
+          "topic": "Food & Cooking",
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+        },
         {
           "video_id": "ksR2QI65iwA",
           "title": "Petting another animal feels like cheating 🐈",
@@ -2494,8 +2542,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "40.7K subscribers",
-      "subscribers_count": 40700,
+      "subscribers_text": "40.8K subscribers",
+      "subscribers_count": 40800,
       "today_uploads_count": 0,
       "total_tracked": 31,
       "videos": [
@@ -3164,11 +3212,35 @@
       "channel_id": "UCoUDBpfO9OdQA6GaFq2ozfw",
       "handle": "@Rankedflow-z4g",
       "title": "Ranked Flow",
-      "subscribers_text": "2.92M subscribers",
-      "subscribers_count": 2920000,
-      "today_uploads_count": 3,
-      "total_tracked": 46,
+      "subscribers_text": "2.93M subscribers",
+      "subscribers_count": 2930000,
+      "today_uploads_count": 5,
+      "total_tracked": 48,
       "videos": [
+        {
+          "video_id": "9dwHkZMnRGs",
+          "title": "RANKING THE FUNNIEST PLAYGROUND MOMENTS🛝😂#usa",
+          "url": "https://www.youtube.com/watch?v=9dwHkZMnRGs",
+          "published_utc": "2026-12-24T15:17:25+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "08:47 PM IST",
+          "usa_date": "2026-12-24",
+          "usa_time": "10:17 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "playground fail, playground prank, playground reaction, couple prank, mom prank"
+        },
+        {
+          "video_id": "VVnX5sCioMI",
+          "title": "RANKING THE BEST ICE MOMENTS🧊😱#usa",
+          "url": "https://www.youtube.com/watch?v=VVnX5sCioMI",
+          "published_utc": "2026-12-24T13:22:33+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "06:52 PM IST",
+          "usa_date": "2026-12-24",
+          "usa_time": "08:22 AM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+        },
         {
           "video_id": "hAoWxGJZ1Zo",
           "title": "RANKING THE BEST PARKOUR🏃‍♂️😱#usa",
