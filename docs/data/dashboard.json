@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-24",
-  "usa_today_date": "2026-12-23",
-  "scanned_at_ist": "2026-12-24 06:34 AM IST",
-  "scanned_at_usa": "2026-12-23 08:04 PM EST",
-  "scanned_at_utc": "2026-12-24T01:05:05.119581+00:00",
+  "usa_today_date": "2026-12-24",
+  "scanned_at_ist": "2026-12-24 03:15 PM IST",
+  "scanned_at_usa": "2026-12-24 04:45 AM EST",
+  "scanned_at_utc": "2026-12-24T09:45:45.094802+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -28,8 +28,8 @@
       "2",
       "0",
       "0",
-      "2",
-      "5"
+      "3",
+      "6"
     ],
     [
       "2026-12-23",
@@ -3166,9 +3166,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.92M subscribers",
       "subscribers_count": 2920000,
-      "today_uploads_count": 2,
-      "total_tracked": 45,
+      "today_uploads_count": 3,
+      "total_tracked": 46,
       "videos": [
+        {
+          "video_id": "hAoWxGJZ1Zo",
+          "title": "RANKING THE BEST PARKOUR🏃‍♂️😱#usa",
+          "url": "https://www.youtube.com/watch?v=hAoWxGJZ1Zo",
+          "published_utc": "2026-12-24T02:30:09+00:00",
+          "upload_date": "2026-12-24",
+          "upload_time": "08:00 AM IST",
+          "usa_date": "2026-12-23",
+          "usa_time": "09:30 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, funny fail, instant karma"
+        },
         {
           "video_id": "-jXAxVCeN88",
           "title": "RANKING THE BEST WATER POOL MOMENTS🏊#usa",
