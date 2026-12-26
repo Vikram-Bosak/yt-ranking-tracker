@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-26",
   "usa_today_date": "2026-12-26",
-  "scanned_at_ist": "2026-12-26 02:50 PM IST",
-  "scanned_at_usa": "2026-12-26 04:20 AM EST",
-  "scanned_at_utc": "2026-12-26T09:20:25.366802+00:00",
+  "scanned_at_ist": "2026-12-26 10:44 PM IST",
+  "scanned_at_usa": "2026-12-26 12:14 PM EST",
+  "scanned_at_utc": "2026-12-26T17:14:39.364744+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -25,11 +25,11 @@
       "2",
       "0",
       "1",
-      "2",
-      "1",
-      "0",
       "4",
-      "10"
+      "2",
+      "0",
+      "6",
+      "15"
     ],
     [
       "2026-12-25",
@@ -1801,9 +1801,33 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 2,
-      "total_tracked": 73,
+      "today_uploads_count": 4,
+      "total_tracked": 75,
       "videos": [
+        {
+          "video_id": "MlIRs-7zR4M",
+          "title": "Winter makes everything unnecessarily difficult 🥶",
+          "url": "https://www.youtube.com/watch?v=MlIRs-7zR4M",
+          "published_utc": "2026-12-26T16:00:09+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "11:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "winter makes, unnecessarily difficult, winter fail, winter prank, winter reaction"
+        },
+        {
+          "video_id": "HoqXnlHB8_8",
+          "title": "Christmas morning never goes as planned 🎅",
+          "url": "https://www.youtube.com/watch?v=HoqXnlHB8_8",
+          "published_utc": "2026-12-26T14:00:36+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "09:00 AM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+        },
         {
           "video_id": "zEHW9a7dn4A",
           "title": "Broccoli kids are taking over the gym 🥦",
@@ -2688,9 +2712,21 @@
       "title": "Ryth",
       "subscribers_text": "6.95M subscribers",
       "subscribers_count": 6950000,
-      "today_uploads_count": 1,
-      "total_tracked": 33,
+      "today_uploads_count": 2,
+      "total_tracked": 34,
       "videos": [
+        {
+          "video_id": "TeRuEaQKxPw",
+          "title": "ranking stunt training moments #usa",
+          "url": "https://www.youtube.com/watch?v=TeRuEaQKxPw",
+          "published_utc": "2026-12-26T15:37:07+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "09:07 PM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "10:37 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "stunt training, stunt fail, stunt prank, stunt reaction, couple prank"
+        },
         {
           "video_id": "R0Cx4GlSSWE",
           "title": "ranking funniest cat moments #usa",
@@ -3394,9 +3430,33 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 4,
-      "total_tracked": 56,
+      "today_uploads_count": 6,
+      "total_tracked": 58,
       "videos": [
+        {
+          "video_id": "ArdPzL_TAuM",
+          "title": "RANKING THE BEST WATER SLIDE MOMENTS 🛝💦#usa",
+          "url": "https://www.youtube.com/watch?v=ArdPzL_TAuM",
+          "published_utc": "2026-12-26T16:37:34+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "10:07 PM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "11:37 AM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "water slide, big slide, playground slide, slide fail, snow slide"
+        },
+        {
+          "video_id": "OeQdOo7zz7k",
+          "title": "RANKING THE BEST POOL MOMENTS 🏊💦#usa",
+          "url": "https://www.youtube.com/watch?v=OeQdOo7zz7k",
+          "published_utc": "2026-12-26T14:01:20+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "07:31 PM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "09:01 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "pool fail, pool prank, pool reaction, couple prank, mom prank"
+        },
         {
           "video_id": "4YYegIiOoac",
           "title": "Ranking Fishing On Easy Mode🎣😂#usa",
