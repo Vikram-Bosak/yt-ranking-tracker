@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-25",
+  "today_date": "2026-12-26",
   "usa_today_date": "2026-12-25",
-  "scanned_at_ist": "2026-12-25 11:43 PM IST",
-  "scanned_at_usa": "2026-12-25 01:13 PM EST",
-  "scanned_at_utc": "2026-12-25T18:14:16.996257+00:00",
+  "scanned_at_ist": "2026-12-26 06:19 AM IST",
+  "scanned_at_usa": "2026-12-25 07:49 PM EST",
+  "scanned_at_utc": "2026-12-26T00:50:05.167420+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -19,6 +19,17 @@
       "@RankZilla23",
       "@Rankedflow-z4g",
       "Total Uploads"
+    ],
+    [
+      "2026-12-26",
+      "1",
+      "0",
+      "0",
+      "2",
+      "1",
+      "0",
+      "3",
+      "7"
     ],
     [
       "2026-12-25",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-23",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -689,8 +689,20 @@
       "subscribers_text": "3.15 million subscribers",
       "subscribers_count": 3150000,
       "today_uploads_count": 1,
-      "total_tracked": 34,
+      "total_tracked": 35,
       "videos": [
+        {
+          "video_id": "PcyblBRqX6Q",
+          "title": "Ranking The Best Christmas Party Game Moments 🎅✨",
+          "url": "https://www.youtube.com/watch?v=PcyblBRqX6Q",
+          "published_utc": "2026-12-25T21:39:29+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "03:09 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "04:39 PM EST",
+          "topic": "Tech & Gaming",
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+        },
         {
           "video_id": "nUtBJMzTsIg",
           "title": "Ranking Weird Bird Sounds",
@@ -1765,9 +1777,33 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 5,
-      "total_tracked": 71,
+      "today_uploads_count": 2,
+      "total_tracked": 73,
       "videos": [
+        {
+          "video_id": "zEHW9a7dn4A",
+          "title": "Broccoli kids are taking over the gym 🥦",
+          "url": "https://www.youtube.com/watch?v=zEHW9a7dn4A",
+          "published_utc": "2026-12-25T22:00:28+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "05:00 PM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
+        {
+          "video_id": "yjzELLoVUrs",
+          "title": "School feels like a survival game sometimes 🎒",
+          "url": "https://www.youtube.com/watch?v=yjzELLoVUrs",
+          "published_utc": "2026-12-25T20:00:00+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "03:00 PM EST",
+          "topic": "School & Classroom",
+          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+        },
         {
           "video_id": "mZudNExnGKc",
           "title": "Christmas gift openings went off the rails 🎁",
@@ -2629,8 +2665,20 @@
       "subscribers_text": "6.95M subscribers",
       "subscribers_count": 6950000,
       "today_uploads_count": 1,
-      "total_tracked": 32,
+      "total_tracked": 33,
       "videos": [
+        {
+          "video_id": "R0Cx4GlSSWE",
+          "title": "ranking funniest cat moments #usa",
+          "url": "https://www.youtube.com/watch?v=R0Cx4GlSSWE",
+          "published_utc": "2026-12-25T21:05:17+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "02:35 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "04:05 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+        },
         {
           "video_id": "wXqcrhhs22A",
           "title": "ranking funniest pet moments #usa",
@@ -3023,7 +3071,7 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 24,
       "videos": [
         {
@@ -3322,9 +3370,45 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 4,
-      "total_tracked": 52,
+      "today_uploads_count": 3,
+      "total_tracked": 55,
       "videos": [
+        {
+          "video_id": "qnYH51uc06k",
+          "title": "RANKING UNEXPECTED BEACH FIND MOMENTS 🏖️#usa",
+          "url": "https://www.youtube.com/watch?v=qnYH51uc06k",
+          "published_utc": "2026-12-25T23:00:12+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "04:30 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "06:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "unexpected beach, beach find, unexpected fail, unexpected prank, unexpected reaction"
+        },
+        {
+          "video_id": "ZljO0-ujkKo",
+          "title": "RANKING THE FUNNIEST WET ANIMALS💦🐾#usa",
+          "url": "https://www.youtube.com/watch?v=ZljO0-ujkKo",
+          "published_utc": "2026-12-25T21:00:06+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "02:30 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "04:00 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "wet animals, wet fail, wet prank, wet reaction, funny dog"
+        },
+        {
+          "video_id": "eRyGTlhVI4E",
+          "title": "RANKING THE BEST SNOWBALL MOMENTS⚪#usa",
+          "url": "https://www.youtube.com/watch?v=eRyGTlhVI4E",
+          "published_utc": "2026-12-25T18:53:23+00:00",
+          "upload_date": "2026-12-26",
+          "upload_time": "12:23 AM IST",
+          "usa_date": "2026-12-25",
+          "usa_time": "01:53 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "snowball fail, snowball prank, snowball reaction, slipping ice, storm wind"
+        },
         {
           "video_id": "gvuP9ba-8Mg",
           "title": "RANKING THE BEST FISH MOMENTS🎣#usa",
