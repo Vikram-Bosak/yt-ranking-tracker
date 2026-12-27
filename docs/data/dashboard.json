@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-27",
-  "usa_today_date": "2026-12-26",
-  "scanned_at_ist": "2026-12-27 02:47 AM IST",
-  "scanned_at_usa": "2026-12-26 04:17 PM EST",
-  "scanned_at_utc": "2026-12-26T21:18:07.578672+00:00",
+  "usa_today_date": "2026-12-27",
+  "scanned_at_ist": "2026-12-27 06:02 PM IST",
+  "scanned_at_usa": "2026-12-27 07:32 AM EST",
+  "scanned_at_utc": "2026-12-27T12:32:23.530258+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -22,14 +22,14 @@
     ],
     [
       "2026-12-27",
-      "0",
-      "0",
-      "0",
       "1",
       "0",
-      "0",
       "1",
-      "2"
+      "2",
+      "1",
+      "0",
+      "4",
+      "9"
     ],
     [
       "2026-12-26",
@@ -686,11 +686,23 @@
       "channel_id": "UCUnbOxUiYjzRQpwMV6SAZLg",
       "handle": "@AuraShorts67",
       "title": "AuraShorts",
-      "subscribers_text": "3.15 million subscribers",
-      "subscribers_count": 3150000,
-      "today_uploads_count": 0,
-      "total_tracked": 36,
+      "subscribers_text": "3.16 million subscribers",
+      "subscribers_count": 3160000,
+      "today_uploads_count": 1,
+      "total_tracked": 37,
       "videos": [
+        {
+          "video_id": "byDzSwhivUU",
+          "title": "Ranking Best Tiktok Filter Moments",
+          "url": "https://www.youtube.com/watch?v=byDzSwhivUU",
+          "published_utc": "2026-12-26T22:24:29+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "03:54 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "05:24 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "tiktok filter, tiktok fail, tiktok prank, tiktok reaction, couple prank"
+        },
         {
           "video_id": "YxU-963on0Y",
           "title": "Ranking Best Bird Call Moments",
@@ -1512,11 +1524,23 @@
       "channel_id": "UCyP1Jqi_XBqHYUfOmaI14jw",
       "handle": "@mugiranks",
       "title": "Mugi Ranks",
-      "subscribers_text": "1.01 million subscribers",
-      "subscribers_count": 1010000,
-      "today_uploads_count": 0,
-      "total_tracked": 24,
+      "subscribers_text": "1 million subscribers",
+      "subscribers_count": 1000000,
+      "today_uploads_count": 1,
+      "total_tracked": 25,
       "videos": [
+        {
+          "video_id": "nzukfJ286Wo",
+          "title": "Ranking Best Animal Petting Moments",
+          "url": "https://www.youtube.com/watch?v=nzukfJ286Wo",
+          "published_utc": "2026-12-27T03:07:57+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "08:37 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "10:07 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "animal petting, animal fail, animal prank, animal reaction, funny dog"
+        },
         {
           "video_id": "BTGkYHT2QgQ",
           "title": "Ranking Best Dogs Chasing Moments",
@@ -1813,9 +1837,21 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 1,
-      "total_tracked": 77,
+      "today_uploads_count": 2,
+      "total_tracked": 78,
       "videos": [
+        {
+          "video_id": "4Ny7lIwsecU",
+          "title": "Classroom chaos deserves its own subject 📚",
+          "url": "https://www.youtube.com/watch?v=4Ny7lIwsecU",
+          "published_utc": "2026-12-26T22:00:11+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "05:00 PM EST",
+          "topic": "School & Classroom",
+          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+        },
         {
           "video_id": "cEbu5RbjArY",
           "title": "Some friends are terrible at comforting you 😂",
@@ -2748,9 +2784,21 @@
       "title": "Ryth",
       "subscribers_text": "6.95M subscribers",
       "subscribers_count": 6950000,
-      "today_uploads_count": 0,
-      "total_tracked": 34,
+      "today_uploads_count": 1,
+      "total_tracked": 35,
       "videos": [
+        {
+          "video_id": "k4qGZzjN1HM",
+          "title": "GRANDMA Secretly Trained Him for 10 YEARS…",
+          "url": "https://www.youtube.com/watch?v=k4qGZzjN1HM",
+          "published_utc": "2026-12-26T22:30:54+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "04:00 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "05:30 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "grandma secretly, 10 years, grandma fail, grandma prank, grandma reaction"
+        },
         {
           "video_id": "TeRuEaQKxPw",
           "title": "ranking stunt training moments #usa",
@@ -3478,9 +3526,45 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 1,
-      "total_tracked": 59,
+      "today_uploads_count": 4,
+      "total_tracked": 62,
       "videos": [
+        {
+          "video_id": "VTolBowRU8Y",
+          "title": "RANKING THE BEST ASMR MOMENTS 🎧😌#usa",
+          "url": "https://www.youtube.com/watch?v=VTolBowRU8Y",
+          "published_utc": "2026-12-27T12:00:02+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "05:30 PM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "07:00 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank"
+        },
+        {
+          "video_id": "tujKp2INhm8",
+          "title": "RANKING THE BEST PARACHUTE MOMENTS 🪂😱#usa",
+          "url": "https://www.youtube.com/watch?v=tujKp2INhm8",
+          "published_utc": "2026-12-27T01:00:24+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "06:30 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "08:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank"
+        },
+        {
+          "video_id": "m2QvzVQNo7s",
+          "title": "RANKING THE BEST TRICKSHOT 🎯🔥#usa",
+          "url": "https://www.youtube.com/watch?v=m2QvzVQNo7s",
+          "published_utc": "2026-12-26T23:00:09+00:00",
+          "upload_date": "2026-12-27",
+          "upload_time": "04:30 AM IST",
+          "usa_date": "2026-12-26",
+          "usa_time": "06:00 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "trickshot fail, trickshot prank, trickshot reaction, slipping ice, storm wind"
+        },
         {
           "video_id": "Pd4zHCVv6FI",
           "title": "RANKING FUNNIEST BEACH FIND MOMENTS 🏖️😂#usa",
