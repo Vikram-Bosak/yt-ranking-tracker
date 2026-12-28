@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-28",
+  "today_date": "2026-12-29",
   "usa_today_date": "2026-12-28",
-  "scanned_at_ist": "2026-12-28 04:15 PM IST",
-  "scanned_at_usa": "2026-12-28 05:45 AM EST",
-  "scanned_at_utc": "2026-12-28T10:45:16.751347+00:00",
+  "scanned_at_ist": "2026-12-29 03:24 AM IST",
+  "scanned_at_usa": "2026-12-28 04:54 PM EST",
+  "scanned_at_utc": "2026-12-28T21:55:08.227476+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-29",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "2"
+    ],
+    [
       "2026-12-28",
       "1",
       "0",
       "0",
-      "2",
+      "5",
       "0",
       "0",
-      "2",
-      "5"
+      "5",
+      "11"
     ],
     [
       "2026-12-27",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-26",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -689,8 +689,20 @@
       "subscribers_text": "3.16 million subscribers",
       "subscribers_count": 3160000,
       "today_uploads_count": 1,
-      "total_tracked": 38,
+      "total_tracked": 39,
       "videos": [
+        {
+          "video_id": "8AiUyHpEzlc",
+          "title": "Ranking Funniest Cat Prank Moments",
+          "url": "https://www.youtube.com/watch?v=8AiUyHpEzlc",
+          "published_utc": "2026-12-28T21:43:08+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "03:13 AM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "04:43 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+        },
         {
           "video_id": "Kioj0RsspKY",
           "title": "Ranking Funniest Spider Moments",
@@ -1849,9 +1861,45 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 2,
-      "total_tracked": 83,
+      "today_uploads_count": 0,
+      "total_tracked": 86,
       "videos": [
+        {
+          "video_id": "W_ioKzXAb-4",
+          "title": "Childhood playground memories hit different 🛝",
+          "url": "https://www.youtube.com/watch?v=W_ioKzXAb-4",
+          "published_utc": "2026-12-28T18:00:02+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "01:00 PM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "childhood playground, memories hit, childhood fail, childhood prank, childhood reaction"
+        },
+        {
+          "video_id": "tTnXnNIP6_4",
+          "title": "That relationship red flag is impossible to ignore 🚩",
+          "url": "https://www.youtube.com/watch?v=tTnXnNIP6_4",
+          "published_utc": "2026-12-28T16:00:37+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "11:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "that relationship, impossible ignore, that fail, that prank, that reaction"
+        },
+        {
+          "video_id": "nR58gEJfVnk",
+          "title": "New year, same questionable resolutions 🎆",
+          "url": "https://www.youtube.com/watch?v=nR58gEJfVnk",
+          "published_utc": "2026-12-28T14:00:08+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "new year, questionable resolutions, new fail, new prank, new reaction"
+        },
         {
           "video_id": "mmwsm_apW80",
           "title": "Dads have their own way of fixing things 🔧",
@@ -2854,8 +2902,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "6.95M subscribers",
-      "subscribers_count": 6950000,
+      "subscribers_text": "41.3K subscribers",
+      "subscribers_count": 41300,
       "today_uploads_count": 0,
       "total_tracked": 36,
       "videos": [
@@ -3610,9 +3658,57 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 2,
-      "total_tracked": 66,
+      "today_uploads_count": 1,
+      "total_tracked": 70,
       "videos": [
+        {
+          "video_id": "UcWEbMVWQxs",
+          "title": "RANKING THE BEST SUMMER SURF MOMENTS 🏄🌊#usa",
+          "url": "https://www.youtube.com/watch?v=UcWEbMVWQxs",
+          "published_utc": "2026-12-28T21:31:24+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "03:01 AM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "04:31 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "summer surf, summer fail, summer prank, summer reaction, couple prank"
+        },
+        {
+          "video_id": "5daItvR1ZiA",
+          "title": "RANKING LEGO FAILS 🧱😂#usa",
+          "url": "https://www.youtube.com/watch?v=5daItvR1ZiA",
+          "published_utc": "2026-12-28T18:15:22+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "11:45 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "01:15 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "lego fails, lego fail, lego prank, lego reaction, funny fail"
+        },
+        {
+          "video_id": "MgKbNr702zQ",
+          "title": "RANKING THE FUNNIEST CHRISTMAS TREE MOMENTS 🎄😂#usa",
+          "url": "https://www.youtube.com/watch?v=MgKbNr702zQ",
+          "published_utc": "2026-12-28T15:38:54+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "09:08 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "10:38 AM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+        },
+        {
+          "video_id": "0PA-_iKHOy0",
+          "title": "RANKING BEST OF UNCANNY STRENGTH 💪🔥#usa",
+          "url": "https://www.youtube.com/watch?v=0PA-_iKHOy0",
+          "published_utc": "2026-12-28T12:00:21+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "05:30 PM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "07:00 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+        },
         {
           "video_id": "8RSxQWaVzNc",
           "title": "RANKING THE FUNNIEST ICE MOMENTS ❄️😂#usa",
