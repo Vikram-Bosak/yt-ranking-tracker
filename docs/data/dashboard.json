@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-28",
   "usa_today_date": "2026-12-27",
-  "scanned_at_ist": "2026-12-28 12:52 AM IST",
-  "scanned_at_usa": "2026-12-27 02:22 PM EST",
-  "scanned_at_utc": "2026-12-27T19:22:51.197685+00:00",
+  "scanned_at_ist": "2026-12-28 06:00 AM IST",
+  "scanned_at_usa": "2026-12-27 07:30 PM EST",
+  "scanned_at_utc": "2026-12-28T00:30:42.108154+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -19,6 +19,17 @@
       "@RankZilla23",
       "@Rankedflow-z4g",
       "Total Uploads"
+    ],
+    [
+      "2026-12-28",
+      "1",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "1",
+      "4"
     ],
     [
       "2026-12-27",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-25",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -688,9 +688,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.16 million subscribers",
       "subscribers_count": 3160000,
-      "today_uploads_count": 0,
-      "total_tracked": 37,
+      "today_uploads_count": 1,
+      "total_tracked": 38,
       "videos": [
+        {
+          "video_id": "Kioj0RsspKY",
+          "title": "Ranking Funniest Spider Moments",
+          "url": "https://www.youtube.com/watch?v=Kioj0RsspKY",
+          "published_utc": "2026-12-27T20:58:22+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "02:28 AM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "03:58 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "spider fail, spider prank, spider reaction, couple prank, mom prank"
+        },
         {
           "video_id": "byDzSwhivUU",
           "title": "Ranking Best Tiktok Filter Moments",
@@ -1837,9 +1849,33 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 0,
-      "total_tracked": 81,
+      "today_uploads_count": 2,
+      "total_tracked": 83,
       "videos": [
+        {
+          "video_id": "mmwsm_apW80",
+          "title": "Dads have their own way of fixing things 🔧",
+          "url": "https://www.youtube.com/watch?v=mmwsm_apW80",
+          "published_utc": "2026-12-27T22:00:39+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "05:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "dads have, fixing things, dads fail, dads prank, dads reaction"
+        },
+        {
+          "video_id": "S8U-MQi6VcA",
+          "title": "The fridge hits different when you're hungry 🍔",
+          "url": "https://www.youtube.com/watch?v=S8U-MQi6VcA",
+          "published_utc": "2026-12-27T20:00:38+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "01:30 AM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "03:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "fridge when, you're hungry, fridge fail, fridge prank, fridge reaction"
+        },
         {
           "video_id": "mbbPiu6GgOg",
           "title": "Why is falling asleep so complicated? 💤",
@@ -3574,9 +3610,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 0,
-      "total_tracked": 64,
+      "today_uploads_count": 1,
+      "total_tracked": 65,
       "videos": [
+        {
+          "video_id": "52Ycuv8ePYA",
+          "title": "RANKING THE FUNNIEST COKE VS MENTOS MOMENTS 🥤💥#usa",
+          "url": "https://www.youtube.com/watch?v=52Ycuv8ePYA",
+          "published_utc": "2026-12-27T21:00:27+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "02:30 AM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "04:00 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "coke vs, vs mentos, coke fail, coke prank, coke reaction"
+        },
         {
           "video_id": "AjEjDq-13og",
           "title": "RANKING THE FUNNIEST TRAMPOLINE MOMENTS 🤸😂#usa",
