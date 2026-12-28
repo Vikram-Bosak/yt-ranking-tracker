@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-28",
-  "usa_today_date": "2026-12-27",
-  "scanned_at_ist": "2026-12-28 06:00 AM IST",
-  "scanned_at_usa": "2026-12-27 07:30 PM EST",
-  "scanned_at_utc": "2026-12-28T00:30:42.108154+00:00",
+  "usa_today_date": "2026-12-28",
+  "scanned_at_ist": "2026-12-28 04:15 PM IST",
+  "scanned_at_usa": "2026-12-28 05:45 AM EST",
+  "scanned_at_utc": "2026-12-28T10:45:16.751347+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -28,8 +28,8 @@
       "2",
       "0",
       "0",
-      "1",
-      "4"
+      "2",
+      "5"
     ],
     [
       "2026-12-27",
@@ -3610,9 +3610,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 1,
-      "total_tracked": 65,
+      "today_uploads_count": 2,
+      "total_tracked": 66,
       "videos": [
+        {
+          "video_id": "8RSxQWaVzNc",
+          "title": "RANKING THE FUNNIEST ICE MOMENTS ❄️😂#usa",
+          "url": "https://www.youtube.com/watch?v=8RSxQWaVzNc",
+          "published_utc": "2026-12-28T02:44:52+00:00",
+          "upload_date": "2026-12-28",
+          "upload_time": "08:14 AM IST",
+          "usa_date": "2026-12-27",
+          "usa_time": "09:44 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+        },
         {
           "video_id": "52Ycuv8ePYA",
           "title": "RANKING THE FUNNIEST COKE VS MENTOS MOMENTS 🥤💥#usa",
