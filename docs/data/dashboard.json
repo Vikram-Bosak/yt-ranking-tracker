@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-29",
-  "usa_today_date": "2026-12-28",
-  "scanned_at_ist": "2026-12-29 03:24 AM IST",
-  "scanned_at_usa": "2026-12-28 04:54 PM EST",
-  "scanned_at_utc": "2026-12-28T21:55:08.227476+00:00",
+  "usa_today_date": "2026-12-29",
+  "scanned_at_ist": "2026-12-29 07:55 PM IST",
+  "scanned_at_usa": "2026-12-29 09:25 AM EST",
+  "scanned_at_utc": "2026-12-29T14:26:12.361918+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -25,11 +25,11 @@
       "1",
       "0",
       "0",
-      "0",
-      "0",
-      "0",
       "1",
-      "2"
+      "1",
+      "1",
+      "3",
+      "7"
     ],
     [
       "2026-12-28",
@@ -1861,9 +1861,21 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 0,
-      "total_tracked": 86,
+      "today_uploads_count": 1,
+      "total_tracked": 87,
       "videos": [
+        {
+          "video_id": "0Q8Nj74K2Lk",
+          "title": "Privacy doesn't exist with parents 🚪",
+          "url": "https://www.youtube.com/watch?v=0Q8Nj74K2Lk",
+          "published_utc": "2026-12-29T14:00:18+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "privacy doesn't, exist parents, privacy fail, privacy prank, privacy reaction"
+        },
         {
           "video_id": "W_ioKzXAb-4",
           "title": "Childhood playground memories hit different 🛝",
@@ -2902,11 +2914,23 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "41.3K subscribers",
-      "subscribers_count": 41300,
-      "today_uploads_count": 0,
-      "total_tracked": 36,
+      "subscribers_text": "6.95M subscribers",
+      "subscribers_count": 6950000,
+      "today_uploads_count": 1,
+      "total_tracked": 37,
       "videos": [
+        {
+          "video_id": "xbfvldXuIQY",
+          "title": "Only HE Can Understand BABIES’ SECRETS!",
+          "url": "https://www.youtube.com/watch?v=xbfvldXuIQY",
+          "published_utc": "2026-12-29T00:14:56+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "05:44 AM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "07:14 PM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+        },
         {
           "video_id": "rXnDKxCjfeg",
           "title": "ranking car revving moments #usa",
@@ -3347,9 +3371,21 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 0,
-      "total_tracked": 25,
+      "today_uploads_count": 1,
+      "total_tracked": 26,
       "videos": [
+        {
+          "video_id": "8sW_ElSagVs",
+          "title": "DON'T CHECK THE SOUND 😭😭",
+          "url": "https://www.youtube.com/watch?v=8sW_ElSagVs",
+          "published_utc": "2026-12-29T06:45:29+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "12:15 PM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "01:45 AM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+        },
         {
           "video_id": "GpWkLjLE4rs",
           "title": "DON'T CHECK THE SOUND 😭😭",
@@ -3658,9 +3694,33 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 1,
-      "total_tracked": 70,
+      "today_uploads_count": 3,
+      "total_tracked": 72,
       "videos": [
+        {
+          "video_id": "sUPShSFd2H8",
+          "title": "RANKING INSANE SHARPNESS CUT MOMENTS 🔪😱#usa",
+          "url": "https://www.youtube.com/watch?v=sUPShSFd2H8",
+          "published_utc": "2026-12-29T12:00:22+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "05:30 PM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "07:00 AM EST",
+          "topic": "Construction & Tools",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+        },
+        {
+          "video_id": "J5V5vGDlzM4",
+          "title": "RANKING THE BEST SNOWBALL MOMENTS ❄️⚪#usa",
+          "url": "https://www.youtube.com/watch?v=J5V5vGDlzM4",
+          "published_utc": "2026-12-29T00:00:38+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "05:30 AM IST",
+          "usa_date": "2026-12-28",
+          "usa_time": "07:00 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "snowball fail, snowball prank, snowball reaction, slipping ice, storm wind"
+        },
         {
           "video_id": "UcWEbMVWQxs",
           "title": "RANKING THE BEST SUMMER SURF MOMENTS 🏄🌊#usa",
