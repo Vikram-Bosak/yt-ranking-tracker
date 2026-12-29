@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "lookback_days": 30,
+  "max_results_per_query": 8,
+  "max_items_per_niche": 16,
+  "include_reddit": true,
+  "timezone": "Asia/Kolkata",
+  "niches": [
+    {
+      "id": "animals",
+      "name": "Animals & Pets",
+      "emoji": "🐾",
+      "queries": ["funny cat prank", "funny dog reaction", "silly pet fail"],
+      "subreddits": ["StartledCats", "WhatsWrongWithYourDog", "AnimalsBeingDerps"]
+    },
+    {
+      "id": "fails",
+      "name": "Fails & Stunts",
+      "emoji": "😬",
+      "queries": ["zipline fail funny", "roller skate fail", "funny stunt fail"],
+      "subreddits": ["Whatcouldgowrong", "yesyesyesno", "WinStupidPrizes"]
+    },
+    {
+      "id": "pranks",
+      "name": "Pranks & Comedy",
+      "emoji": "😂",
+      "queries": ["funny prank reaction", "guys being dudes funny", "instant karma funny"],
+      "subreddits": ["ContagiousLaughter", "JustGuysBeingDudes", "FunnyVideos"]
+    },
+    {
+      "id": "cars",
+      "name": "Cars & Dashcam",
+      "emoji": "🚗",
+      "queries": ["dashcam near miss", "car drift fail", "funny parking fail"],
+      "subreddits": ["IdiotsInCars", "Dashcam"]
+    },
+    {
+      "id": "family",
+      "name": "Family & Kids",
+      "emoji": "👶",
+      "queries": ["funny baby laughing reaction", "dad joke prank family", "couple prank funny"],
+      "subreddits": ["MadeMeSmile", "ChildrenFallingOver"]
+    },
+    {
+      "id": "viral_misc",
+      "name": "Food, Tech & Nature",
+      "emoji": "🔥",
+      "queries": ["cooking fail funny", "slipping on ice fail", "cool 3d print gadget"],
+      "subreddits": ["Unexpected", "nonononoyes"]
+    }
+  ]
+}

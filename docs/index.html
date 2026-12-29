@@ -56,6 +56,19 @@
 
     <div id="scanBanner" class="card scan-banner hidden"></div>
 
+    <!-- Main Section Switcher (Keeps Tracker & Last 30 Days Radar 100% separate) -->
+    <nav class="mode-tabs" role="tablist" aria-label="Dashboard Sections">
+      <button id="tabTracker" class="mode-tab active" type="button" role="tab" aria-selected="true" data-view="tracker">
+        <span>📊 Channel Tracker</span>
+        <span class="tab-pill">7 Channels</span>
+      </button>
+      <button id="tabRadar" class="mode-tab mode-tab-radar" type="button" role="tab" aria-selected="false" data-view="radar">
+        <span>🔥 Last 30 Days Viral Radar</span>
+        <span class="tab-pill new">NEW</span>
+      </button>
+    </nav>
+
+    <div id="viewTracker" class="view-pane">
     <!-- Top KPI Cards -->
     <section class="kpi-grid">
       <div class="kpi-card">
@@ -152,9 +165,110 @@
         </table>
       </div>
     </section>
+    </div><!-- /#viewTracker -->
+
+    <!-- Separate Advanced Section: Last 30 Days Viral Radar -->
+    <div id="viewRadar" class="view-pane hidden">
+      <section class="card l30d-hero">
+        <div class="l30d-hero-left">
+          <div class="l30d-badge-row">
+            <span class="l30d-badge">ADVANCED · LAST 30 DAYS</span>
+            <span id="l30dSourceYt" class="l30d-source-pill">YouTube 30d: Loading...</span>
+            <span id="l30dSourceRd" class="l30d-source-pill">Reddit 30d: Checking...</span>
+            <span class="l30d-source-pill ok">TikTok / X: 1-Click Links</span>
+          </div>
+          <h2>🔥 Last 30 Days Viral Radar (अलग सेक्शन — कॉम्पिटिटर्स से पहले नए वायरल क्लिप्स)</h2>
+          <p class="subtitle">
+            यह सेक्शन आपके 7-चैनल ट्रैकर से बिल्कुल <strong>अलग</strong> है। यहाँ पिछले 30 दिन में सबसे तेज़ी से वायरल हो रहे वीडियो व क्लिप्स (Views/Day Velocity + Recency Score) दिखते हैं।
+          </p>
+        </div>
+        <div class="l30d-hero-actions">
+          <button id="l30dBtnRefresh" class="btn btn-secondary btn-sm" type="button">↻ Refresh Radar</button>
+          <button id="l30dBtnExport" class="btn btn-secondary btn-sm" type="button">⬇️ Export Radar (.csv)</button>
+        </div>
+      </section>
+
+      <!-- Radar KPI Strip -->
+      <section class="l30d-kpi-grid">
+        <div class="l30d-kpi">
+          <span class="kpi-label">Viral Finds (30d)</span>
+          <strong id="l30dKpiTotal" class="kpi-val">-</strong>
+          <span class="kpi-sub">Total ranked items</span>
+        </div>
+        <div class="l30d-kpi accent">
+          <span class="kpi-label">Short &amp; Mini Clips (≤4m)</span>
+          <strong id="l30dKpiClips" class="kpi-val">-</strong>
+          <span class="kpi-sub">Raw clip candidates</span>
+        </div>
+        <div class="l30d-kpi">
+          <span class="kpi-label">Ranking References</span>
+          <strong id="l30dKpiRefs" class="kpi-val">-</strong>
+          <span class="kpi-sub">Title &amp; format ideas</span>
+        </div>
+        <div class="l30d-kpi">
+          <span class="kpi-label">Top 30d Views</span>
+          <strong id="l30dKpiTopViews" class="kpi-val">-</strong>
+          <span class="kpi-sub">Highest viral peak</span>
+        </div>
+        <div class="l30d-kpi">
+          <span class="kpi-label">Last Radar Scan</span>
+          <strong id="l30dKpiScan" class="kpi-val small">-</strong>
+          <span id="l30dKpiSaved" class="kpi-sub">0 saved items</span>
+        </div>
+      </section>
+
+      <!-- Niche Watchlist Selector -->
+      <section class="card l30d-card">
+        <div class="card-head">
+          <h2>1. Niche Watchlist (अलग-अलग कैटेगरी चुनें)</h2>
+          <span class="hint">किसी भी कैटेगरी पर क्लिक करें या सीधे Reddit / TikTok / X में पिछले 30 दिन खोलें</span>
+        </div>
+        <div id="l30dNicheCards" class="l30d-niche-grid"></div>
+      </section>
+
+      <!-- Viral Results Feed -->
+      <section class="card l30d-card">
+        <div class="card-head">
+          <h2>2. Trending Clips &amp; Ideas (<span id="l30dActiveNiche">All Niches</span>)</h2>
+          <span id="l30dCount" class="hint">0 items</span>
+        </div>
+
+        <div class="l30d-filters">
+          <input id="l30dSearch" type="text" placeholder="🔍 टाइटल, चैनल, टॉपिक या कीवर्ड सर्च करें..." />
+          <select id="l30dTypeFilter">
+            <option value="all">All Clip Types</option>
+            <option value="short_clip">⚡ Short Raw (≤90s)</option>
+            <option value="mini_clip">🎬 Mini Clips (≤4m)</option>
+            <option value="ranking_ref">🏆 Ranking Refs</option>
+            <option value="long_video">📺 Longer Videos</option>
+            <option value="reddit_video">🟠 Reddit Videos</option>
+          </select>
+          <select id="l30dSourceFilter">
+            <option value="all">All Sources</option>
+            <option value="youtube">YouTube 30d</option>
+            <option value="reddit">Reddit 30d</option>
+          </select>
+          <select id="l30dSavedFilter">
+            <option value="all">All Status</option>
+            <option value="saved">★ Saved Only</option>
+            <option value="unsaved">Unsaved Only</option>
+          </select>
+          <select id="l30dSort">
+            <option value="score">Sort: Viral Score</option>
+            <option value="velocity">Sort: Views / Day</option>
+            <option value="views">Sort: Most Views</option>
+            <option value="newest">Sort: Newest</option>
+          </select>
+          <button id="l30dBtnReset" class="btn btn-secondary btn-sm" type="button">Reset</button>
+        </div>
+
+        <div id="l30dGrid" class="l30d-grid"></div>
+      </section>
+    </div><!-- /#viewRadar -->
   </div>
 
   <div id="toast" class="toast hidden">Copied!</div>
   <script src="app.js"></script>
+  <script src="last30days.js"></script>
 </body>
 </html>
