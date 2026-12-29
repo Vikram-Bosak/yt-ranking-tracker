@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-29",
+  "today_date": "2026-12-30",
   "usa_today_date": "2026-12-29",
-  "scanned_at_ist": "2026-12-29 07:55 PM IST",
-  "scanned_at_usa": "2026-12-29 09:25 AM EST",
-  "scanned_at_utc": "2026-12-29T14:26:12.361918+00:00",
+  "scanned_at_ist": "2026-12-30 03:11 AM IST",
+  "scanned_at_usa": "2026-12-29 04:41 PM EST",
+  "scanned_at_utc": "2026-12-29T21:41:42.712242+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -21,15 +21,26 @@
       "Total Uploads"
     ],
     [
+      "2026-12-30",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    [
       "2026-12-29",
       "1",
       "0",
       "0",
-      "1",
+      "3",
       "1",
       "1",
       "3",
-      "7"
+      "9"
     ],
     [
       "2026-12-28",
@@ -668,17 +679,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-08-27",
-      "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1"
     ]
   ],
   "channels": [
@@ -688,7 +688,7 @@
       "title": "AuraShorts",
       "subscribers_text": "3.16 million subscribers",
       "subscribers_count": 3160000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 39,
       "videos": [
         {
@@ -1861,9 +1861,33 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 1,
-      "total_tracked": 87,
+      "today_uploads_count": 0,
+      "total_tracked": 89,
       "videos": [
+        {
+          "video_id": "NWDi9NepYzY",
+          "title": "When selfies go horribly wrong 📸",
+          "url": "https://www.youtube.com/watch?v=NWDi9NepYzY",
+          "published_utc": "2026-12-29T18:00:26+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "01:00 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "when selfies, horribly wrong, when fail, when prank, when reaction"
+        },
+        {
+          "video_id": "y9hE5vzPwus",
+          "title": "These students are speedrunning detention 🏫",
+          "url": "https://www.youtube.com/watch?v=y9hE5vzPwus",
+          "published_utc": "2026-12-29T16:00:19+00:00",
+          "upload_date": "2026-12-29",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "11:00 AM EST",
+          "topic": "School & Classroom",
+          "search_keywords": "these students, speedrunning detention, these fail, these prank, these reaction"
+        },
         {
           "video_id": "0Q8Nj74K2Lk",
           "title": "Privacy doesn't exist with parents 🚪",
@@ -2916,7 +2940,7 @@
       "title": "Ryth",
       "subscribers_text": "6.95M subscribers",
       "subscribers_count": 6950000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 37,
       "videos": [
         {
@@ -3371,7 +3395,7 @@
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 26,
       "videos": [
         {
@@ -3694,9 +3718,21 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 3,
-      "total_tracked": 72,
+      "today_uploads_count": 1,
+      "total_tracked": 73,
       "videos": [
+        {
+          "video_id": "y7BrrcjRzfQ",
+          "title": "RANKING BEST CATS VS. FAKE KNIFE🐈#usa",
+          "url": "https://www.youtube.com/watch?v=y7BrrcjRzfQ",
+          "published_utc": "2026-12-29T18:58:58+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "12:28 AM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "01:58 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+        },
         {
           "video_id": "sUPShSFd2H8",
           "title": "RANKING INSANE SHARPNESS CUT MOMENTS 🔪😱#usa",
