@@ -45,6 +45,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Scan YouTube channels and sync to Google Sheets
+        continue-on-error: true
         env:
           APPS_SCRIPT_WEBHOOK_URL: ${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}

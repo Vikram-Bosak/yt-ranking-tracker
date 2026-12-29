@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass
@@ -40,7 +42,7 @@ class VideoEntry:
     search_keywords: str
 
 
-def _fetch_text(url: str, timeout: int = 20) -> str:
+def _fetch_text(url: str, timeout: int = 20, retries: int = 3) -> str:
     req = urllib.request.Request(
         url,
         headers={
@@ -48,8 +50,26 @@ def _fetch_text(url: str, timeout: int = 20) -> str:
             "Accept-Language": "en-US,en;q=0.9",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            last_err = exc
+            if exc.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise
+        except Exception as exc:
+            last_err = exc
+            if attempt < retries - 1:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise
+    if last_err:
+        raise last_err
+    return ""
 
 
 def parse_subscriber_number(text: str) -> int:
