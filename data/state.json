@@ -12,7 +12,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "10:43 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "deep voice, voice prank, voice changer, funny voice, mic drop"
+          "search_keywords": "deep voice, voice prank, voice changer, funny voice, mic drop",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "e2gn2S1Vby4": {
           "video_id": "e2gn2S1Vby4",
@@ -24,7 +26,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "06:02 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "xyjlmwtp3us": {
           "video_id": "xyjlmwtp3us",
@@ -36,7 +40,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "05:08 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "v5s87w5Z6Ts": {
           "video_id": "v5s87w5Z6Ts",
@@ -48,7 +54,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "08:31 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "eLTqpUubVE8": {
           "video_id": "eLTqpUubVE8",
@@ -60,7 +68,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "11:27 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny pug, pug puppy, grumpy pug, pug tantrum, pug snort"
+          "search_keywords": "funny pug, pug puppy, grumpy pug, pug tantrum, pug snort",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Wjk4ce73AmQ": {
           "video_id": "Wjk4ce73AmQ",
@@ -72,7 +82,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "06:45 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "R7rCBU5bx8I": {
           "video_id": "R7rCBU5bx8I",
@@ -84,7 +96,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "04:41 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "zap fail, zap prank, zap reaction, couple prank, mom prank"
+          "search_keywords": "zap fail, zap prank, zap reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "HhxZoTfUcbQ": {
           "video_id": "HhxZoTfUcbQ",
@@ -96,7 +110,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "12:51 AM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cNM1NxFoyYc": {
           "video_id": "cNM1NxFoyYc",
@@ -108,7 +124,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "08:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank"
+          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hpN7O0KQgIA": {
           "video_id": "hpN7O0KQgIA",
@@ -120,7 +138,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "05:54 PM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "birthday cake, cake fails, birthday fail, birthday prank, birthday reaction"
+          "search_keywords": "birthday cake, cake fails, birthday fail, birthday prank, birthday reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "soD94EFJfXs": {
           "video_id": "soD94EFJfXs",
@@ -132,7 +152,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "05:37 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lf_7BhW79bc": {
           "video_id": "lf_7BhW79bc",
@@ -144,7 +166,9 @@
           "usa_date": "2026-12-07",
           "usa_time": "08:15 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "glass breaking, glass fail, glass prank, glass reaction, couple prank"
+          "search_keywords": "glass breaking, glass fail, glass prank, glass reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Fu8rzIN1GbY": {
           "video_id": "Fu8rzIN1GbY",
@@ -156,7 +180,9 @@
           "usa_date": "2026-12-07",
           "usa_time": "05:17 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "pet glow, glow up, pet fail, pet prank, pet reaction"
+          "search_keywords": "pet glow, glow up, pet fail, pet prank, pet reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "u78t2-ewuiw": {
           "video_id": "u78t2-ewuiw",
@@ -168,7 +194,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "06:50 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "random sound, random fail, random prank, random reaction, mic prank"
+          "search_keywords": "random sound, random fail, random prank, random reaction, mic prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wa2y8N1AJ_A": {
           "video_id": "wa2y8N1AJ_A",
@@ -180,7 +208,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "04:41 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "underwater fail, underwater prank, underwater reaction, slipping ice, storm wind"
+          "search_keywords": "underwater fail, underwater prank, underwater reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "sb60h9ae9cQ": {
           "video_id": "sb60h9ae9cQ",
@@ -192,7 +222,9 @@
           "usa_date": "2026-12-05",
           "usa_time": "06:06 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nS1DoDLJa1g": {
           "video_id": "nS1DoDLJa1g",
@@ -204,7 +236,9 @@
           "usa_date": "2026-12-04",
           "usa_time": "07:20 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "5eSlcASLlts": {
           "video_id": "5eSlcASLlts",
@@ -216,7 +250,9 @@
           "usa_date": "2026-12-04",
           "usa_time": "05:12 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "mascot fail, mascot prank, mascot reaction, couple prank, mom prank"
+          "search_keywords": "mascot fail, mascot prank, mascot reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "k710V-2ypQ8": {
           "video_id": "k710V-2ypQ8",
@@ -228,7 +264,9 @@
           "usa_date": "2026-12-03",
           "usa_time": "08:01 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank"
+          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "CUNZ974lQmY": {
           "video_id": "CUNZ974lQmY",
@@ -240,7 +278,9 @@
           "usa_date": "2026-12-03",
           "usa_time": "05:46 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "rFw6LKAu1m4": {
           "video_id": "rFw6LKAu1m4",
@@ -252,7 +292,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "09:01 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank"
+          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "O1N81P4WFYo": {
           "video_id": "O1N81P4WFYo",
@@ -264,7 +306,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "03:42 AM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "S4nEsoncIiY": {
           "video_id": "S4nEsoncIiY",
@@ -276,7 +320,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "11:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "street fail, street prank, street reaction, couple prank, mom prank"
+          "search_keywords": "street fail, street prank, street reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "4cwv7wkTF4A": {
           "video_id": "4cwv7wkTF4A",
@@ -288,7 +334,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "06:44 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "elevator fail, elevator prank, elevator reaction, couple prank, mom prank"
+          "search_keywords": "elevator fail, elevator prank, elevator reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ScXj5qrri9Y": {
           "video_id": "ScXj5qrri9Y",
@@ -300,7 +348,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "05:38 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "kids painting, kids fail, kids prank, kids reaction, baby laughing"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "__i9sLKn3e0": {
           "video_id": "__i9sLKn3e0",
@@ -312,7 +362,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "04:35 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ni6gNwa9izo": {
           "video_id": "ni6gNwa9izo",
@@ -324,7 +376,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "09:41 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank"
+          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "X1KSD9hm1a0": {
           "video_id": "X1KSD9hm1a0",
@@ -336,7 +390,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "06:07 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "j0aEX12yjmE": {
           "video_id": "j0aEX12yjmE",
@@ -348,7 +404,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "06:18 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "kids drawing, kids fail, kids prank, kids reaction, baby laughing"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "PwdUz7Hqzes": {
           "video_id": "PwdUz7Hqzes",
@@ -360,7 +418,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "05:20 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "taekwondo kid, taekwondo fail, taekwondo prank, taekwondo reaction, baby laughing"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "cc92wE-ecPc": {
           "video_id": "cc92wE-ecPc",
@@ -372,7 +432,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "04:10 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "snowball fight, snowball fail, snowball prank, snowball reaction, slipping ice"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:fight)",
+          "policy_safe": false,
+          "policy_flag": "keyword:fight"
         },
         "qz8SFSmHAaQ": {
           "video_id": "qz8SFSmHAaQ",
@@ -384,7 +446,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "05:25 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "mentos cola, mentos fail, mentos prank, mentos reaction, couple prank"
+          "search_keywords": "mentos cola, mentos fail, mentos prank, mentos reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "RHPlJST3uw4": {
           "video_id": "RHPlJST3uw4",
@@ -396,7 +460,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "06:35 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny horse, horse fail, horse jump, wild horse, horse riding"
+          "search_keywords": "funny horse, horse fail, horse jump, wild horse, horse riding",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nUtBJMzTsIg": {
           "video_id": "nUtBJMzTsIg",
@@ -408,7 +474,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "03:38 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "weird bird, bird sounds, weird fail, weird prank, weird reaction"
+          "search_keywords": "weird bird, bird sounds, weird fail, weird prank, weird reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "PcyblBRqX6Q": {
           "video_id": "PcyblBRqX6Q",
@@ -420,7 +488,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "04:39 PM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "YxU-963on0Y": {
           "video_id": "YxU-963on0Y",
@@ -432,7 +502,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "09:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "bird call, bird fail, bird prank, bird reaction, funny dog"
+          "search_keywords": "bird call, bird fail, bird prank, bird reaction, funny dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "byDzSwhivUU": {
           "video_id": "byDzSwhivUU",
@@ -444,7 +516,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "05:24 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "tiktok filter, tiktok fail, tiktok prank, tiktok reaction, couple prank"
+          "search_keywords": "tiktok filter, tiktok fail, tiktok prank, tiktok reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Kioj0RsspKY": {
           "video_id": "Kioj0RsspKY",
@@ -456,7 +530,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "03:58 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "spider fail, spider prank, spider reaction, couple prank, mom prank"
+          "search_keywords": "spider fail, spider prank, spider reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8AiUyHpEzlc": {
           "video_id": "8AiUyHpEzlc",
@@ -468,7 +544,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "04:43 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ECKNEaoH4iI": {
           "video_id": "ECKNEaoH4iI",
@@ -480,14 +558,16 @@
           "usa_date": "2026-12-29",
           "usa_time": "07:04 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "satisfying friction, satisfying fail, satisfying prank, satisfying reaction, couple prank"
+          "search_keywords": "satisfying friction, satisfying fail, satisfying prank, satisfying reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@AuraShorts67",
       "title": "AuraShorts",
       "subscribers_text": "3.16 million subscribers",
       "subscribers_count": 3160000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UC3Q8cQ3oCGIqb0LDnTgdHoQ": {
       "videos": {
@@ -501,7 +581,9 @@
           "usa_date": "2026-09-09",
           "usa_time": "08:54 AM EDT",
           "topic": "Pranks & Comedy",
-          "search_keywords": "bros funny, guys prank, backyard stunt, funny boys, dumb stunt"
+          "search_keywords": "bros funny, guys prank, trick shot, funny fail, guys dudes",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "vAgfr8_xT9Y": {
           "video_id": "vAgfr8_xT9Y",
@@ -513,7 +595,9 @@
           "usa_date": "2026-09-08",
           "usa_time": "09:42 AM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "roller skate, skate fall, skating rink, rollerblade, skate fail"
+          "search_keywords": "roller skate, skate fall, skating rink, rollerblade, skate fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ZMmmRKSP_QA": {
           "video_id": "ZMmmRKSP_QA",
@@ -525,7 +609,9 @@
           "usa_date": "2026-09-07",
           "usa_time": "11:01 AM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "zipline fail, zipline fall, rope swing, zip line, water jump"
+          "search_keywords": "zipline fail, zipline fall, zip line, water jump, zipline fails",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "-mjkjp1w8_4": {
           "video_id": "-mjkjp1w8_4",
@@ -537,7 +623,9 @@
           "usa_date": "2026-09-05",
           "usa_time": "11:19 PM EDT",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "3PfKhD8jLJM": {
           "video_id": "3PfKhD8jLJM",
@@ -549,7 +637,9 @@
           "usa_date": "2026-09-04",
           "usa_time": "11:54 PM EDT",
           "topic": "Nature & Weather",
-          "search_keywords": "water slide, big slide, playground slide, slide fail, snow slide"
+          "search_keywords": "water slide, big slide, slide fail, snow slide, slide prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "xh452Tp2aJE": {
           "video_id": "xh452Tp2aJE",
@@ -561,7 +651,9 @@
           "usa_date": "2026-09-03",
           "usa_time": "11:49 PM EDT",
           "topic": "Pranks & Comedy",
-          "search_keywords": "broken toy, cursed object, weird gadget, funny face, optical illusion"
+          "search_keywords": "broken toy, cursed object, weird gadget, funny face, optical illusion",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "df55Y5PLyV4": {
           "video_id": "df55Y5PLyV4",
@@ -573,7 +665,9 @@
           "usa_date": "2026-09-02",
           "usa_time": "07:47 PM EDT",
           "topic": "Nature & Weather",
-          "search_keywords": "water parkour, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water parkour, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "t7ULtw__ryg": {
           "video_id": "t7ULtw__ryg",
@@ -585,7 +679,9 @@
           "usa_date": "2026-09-01",
           "usa_time": "08:30 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "bread fails, bread fail, bread prank, bread reaction, funny fail"
+          "search_keywords": "bread fails, bread fail, bread prank, bread reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gFis7zxHMLY": {
           "video_id": "gFis7zxHMLY",
@@ -597,7 +693,9 @@
           "usa_date": "2026-08-29",
           "usa_time": "07:41 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "backrooms fail, backrooms prank, backrooms reaction, funny fail, instant karma"
+          "search_keywords": "backrooms fail, backrooms prank, backrooms reaction, funny fail, instant karma",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nP4xC7_wTbU": {
           "video_id": "nP4xC7_wTbU",
@@ -609,7 +707,9 @@
           "usa_date": "2026-08-28",
           "usa_time": "08:07 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "random things, from heights, random fail, random prank, random reaction"
+          "search_keywords": "random things, from heights, random fail, random prank, random reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "fEuNVZiLaaQ": {
           "video_id": "fEuNVZiLaaQ",
@@ -621,7 +721,9 @@
           "usa_date": "2026-08-27",
           "usa_time": "10:22 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "billiard fail, billiard prank, billiard reaction, couple prank, mom prank"
+          "search_keywords": "billiard fail, billiard prank, billiard reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "qm-3-Epd_58": {
           "video_id": "qm-3-Epd_58",
@@ -633,7 +735,9 @@
           "usa_date": "2026-08-26",
           "usa_time": "08:06 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "fast reflex, fast fail, fast prank, fast reaction, couple prank"
+          "search_keywords": "fast reflex, fast fail, fast prank, fast reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Czh9fsJJqlw": {
           "video_id": "Czh9fsJJqlw",
@@ -645,7 +749,9 @@
           "usa_date": "2026-08-25",
           "usa_time": "08:48 PM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow"
+          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cS-Wgx6dMsM": {
           "video_id": "cS-Wgx6dMsM",
@@ -657,7 +763,9 @@
           "usa_date": "2026-08-24",
           "usa_time": "05:37 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "claw machine, claw fail, claw prank, claw reaction, funny fail"
+          "search_keywords": "claw machine, claw fail, claw prank, claw reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "mfSrLvjFFRw": {
           "video_id": "mfSrLvjFFRw",
@@ -669,7 +777,9 @@
           "usa_date": "2026-08-23",
           "usa_time": "02:51 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "mochie making, mochie fail, mochie prank, mochie reaction, couple prank"
+          "search_keywords": "mochie making, mochie fail, mochie prank, mochie reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lc06toJmjts": {
           "video_id": "lc06toJmjts",
@@ -681,7 +791,9 @@
           "usa_date": "2026-08-21",
           "usa_time": "05:00 PM EDT",
           "topic": "Voice & Sound",
-          "search_keywords": "random sounds, random fail, random prank, random reaction, mic prank"
+          "search_keywords": "random sounds, random fail, random prank, random reaction, mic prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "t1VJYWMTLM8": {
           "video_id": "t1VJYWMTLM8",
@@ -693,7 +805,9 @@
           "usa_date": "2026-08-20",
           "usa_time": "05:26 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "miles morales, miles fail, miles prank, miles reaction, funny fail"
+          "search_keywords": "miles morales, miles fail, miles prank, miles reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "OIaw26bp9VM": {
           "video_id": "OIaw26bp9VM",
@@ -705,7 +819,9 @@
           "usa_date": "2026-08-19",
           "usa_time": "03:39 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, couple prank"
+          "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "7VK5GgN7msc": {
           "video_id": "7VK5GgN7msc",
@@ -717,7 +833,9 @@
           "usa_date": "2026-08-22",
           "usa_time": "03:08 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "fast drinks, fast fail, fast prank, fast reaction, couple prank"
+          "search_keywords": "fast drinks, fast fail, fast prank, fast reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "FY9wc1-XNu8": {
           "video_id": "FY9wc1-XNu8",
@@ -729,7 +847,9 @@
           "usa_date": "2026-08-18",
           "usa_time": "03:44 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "wasp nest, nest removals, wasp fail, wasp prank, wasp reaction"
+          "search_keywords": "wasp nest, nest removals, wasp fail, wasp prank, wasp reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "UPb_bfp7yDg": {
           "video_id": "UPb_bfp7yDg",
@@ -741,7 +861,9 @@
           "usa_date": "2026-08-17",
           "usa_time": "10:03 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "stranger things, stranger fail, stranger prank, stranger reaction, funny fail"
+          "search_keywords": "stranger things, stranger fail, stranger prank, stranger reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wXLx5WzgXKw": {
           "video_id": "wXLx5WzgXKw",
@@ -753,7 +875,9 @@
           "usa_date": "2026-08-17",
           "usa_time": "04:32 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "perfect fit, perfect fail, perfect prank, perfect reaction, couple prank"
+          "search_keywords": "perfect fit, perfect fail, perfect prank, perfect reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "diSw8oq6hbU": {
           "video_id": "diSw8oq6hbU",
@@ -765,7 +889,9 @@
           "usa_date": "2026-08-16",
           "usa_time": "05:49 PM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "exploding basketball, exploding fail, exploding prank, exploding reaction, trick shot"
+          "search_keywords": "exploding basketball, exploding fail, exploding prank, exploding reaction, trick shot",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "CuLb2qXruPI": {
           "video_id": "CuLb2qXruPI",
@@ -777,7 +903,9 @@
           "usa_date": "2026-08-15",
           "usa_time": "05:59 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "asmr fails, asmr fail, asmr prank, asmr reaction, funny fail"
+          "search_keywords": "asmr fails, asmr fail, asmr prank, asmr reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hFIYLqecQus": {
           "video_id": "hFIYLqecQus",
@@ -789,7 +917,9 @@
           "usa_date": "2026-08-11",
           "usa_time": "02:06 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "swing fails, swing fail, swing prank, swing reaction, funny fail"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:swing)",
+          "policy_safe": false,
+          "policy_flag": "keyword:swing"
         },
         "0jHE6f7Xnf0": {
           "video_id": "0jHE6f7Xnf0",
@@ -801,7 +931,9 @@
           "usa_date": "2026-08-10",
           "usa_time": "07:41 PM EDT",
           "topic": "Nature & Weather",
-          "search_keywords": "snow fail, snow prank, snow reaction, slipping ice, storm wind"
+          "search_keywords": "snow fail, snow prank, snow reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "eziKyMf6bjc": {
           "video_id": "eziKyMf6bjc",
@@ -813,7 +945,9 @@
           "usa_date": "2026-08-10",
           "usa_time": "08:28 AM EDT",
           "topic": "Construction & Tools",
-          "search_keywords": "excavator, crane fail, demolition, heavy machine, worker fail"
+          "search_keywords": "excavator, heavy machine, demolition, machine fail, demolition fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "3bHHmUPPeoU": {
           "video_id": "3bHHmUPPeoU",
@@ -825,7 +959,9 @@
           "usa_date": "2026-08-09",
           "usa_time": "05:36 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, funny fail"
+          "search_keywords": "fastest drinks, fastest fail, fastest prank, fastest reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "eTEiTPK_G70": {
           "video_id": "eTEiTPK_G70",
@@ -837,7 +973,9 @@
           "usa_date": "2026-08-06",
           "usa_time": "03:08 PM EDT",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "trampoline park, park fails, trampoline fail, trampoline prank, trampoline reaction"
+          "search_keywords": "trampoline park, park fails, trampoline fail, trampoline prank, trampoline reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "-zjicEbyurY": {
           "video_id": "-zjicEbyurY",
@@ -849,7 +987,9 @@
           "usa_date": "2026-08-08",
           "usa_time": "10:35 PM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "quiet place, quiet fail, quiet prank, quiet reaction, couple prank"
+          "search_keywords": "quiet place, quiet fail, quiet prank, quiet reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "l9jb0rL32U0": {
           "video_id": "l9jb0rL32U0",
@@ -861,14 +1001,16 @@
           "usa_date": "2026-08-06",
           "usa_time": "10:18 AM EDT",
           "topic": "Relationship & Family",
-          "search_keywords": "elevator fail, elevator prank, elevator reaction, couple prank, mom prank"
+          "search_keywords": "elevator fail, elevator prank, elevator reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@CallMeRanks",
       "title": "CallMeRanks",
       "subscribers_text": "1.68 million subscribers",
       "subscribers_count": 1680000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UCyP1Jqi_XBqHYUfOmaI14jw": {
       "videos": {
@@ -882,7 +1024,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "06:49 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "fat cat, chonky cat, big cat, lazy cat, cat loaf"
+          "search_keywords": "fat cat, chonky cat, big cat, lazy cat, cat loaf",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "XglytUbNbBE": {
           "video_id": "XglytUbNbBE",
@@ -894,7 +1038,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "08:45 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny horse, horse fail, horse jump, wild horse, horse riding"
+          "search_keywords": "funny horse, horse fail, horse jump, wild horse, horse riding",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "92ydHyP5Lmk": {
           "video_id": "92ydHyP5Lmk",
@@ -906,7 +1052,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "10:30 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "dog paw, dog trick, smart dog, golden retriever, puppy training"
+          "search_keywords": "dog paw, dog trick, smart dog, golden retriever, puppy training",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "H9Bm_aZATJg": {
           "video_id": "H9Bm_aZATJg",
@@ -918,7 +1066,9 @@
           "usa_date": "2026-12-07",
           "usa_time": "10:21 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "red panda, baby panda, panda play, cute panda, zoo animal"
+          "search_keywords": "red panda, giant panda, panda play, cute panda, zoo animal",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "3b0zYNCRfOs": {
           "video_id": "3b0zYNCRfOs",
@@ -930,7 +1080,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "10:28 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "pet snake, snake strike, python, snake fail, wild snake"
+          "search_keywords": "pet snake, snake strike, python, snake fail, wild snake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "BxV0YKGf950": {
           "video_id": "BxV0YKGf950",
@@ -942,7 +1094,9 @@
           "usa_date": "2026-12-05",
           "usa_time": "09:40 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "guard dog, k9 dog, dog bark, german shepherd, malinois"
+          "search_keywords": "guard dog, k9 dog, dog bark, german shepherd, malinois",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "pHV3wWY2BYU": {
           "video_id": "pHV3wWY2BYU",
@@ -954,7 +1108,9 @@
           "usa_date": "2026-12-04",
           "usa_time": "09:50 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "pig fail, pig prank, pig reaction, couple prank, mom prank"
+          "search_keywords": "pig fail, pig prank, pig reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "V2o-2TwSstk": {
           "video_id": "V2o-2TwSstk",
@@ -966,7 +1122,9 @@
           "usa_date": "2026-12-03",
           "usa_time": "11:05 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "dachshund fail, dachshund prank, dachshund reaction, couple prank, mom prank"
+          "search_keywords": "dachshund fail, dachshund prank, dachshund reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "TcHF0GZFDZA": {
           "video_id": "TcHF0GZFDZA",
@@ -978,7 +1136,9 @@
           "usa_date": "2026-12-02",
           "usa_time": "10:43 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "how animals, when wet, how fail, how prank, how reaction"
+          "search_keywords": "how animals, when wet, how fail, how prank, how reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nzc5uvi3QDw": {
           "video_id": "nzc5uvi3QDw",
@@ -990,7 +1150,9 @@
           "usa_date": "2026-12-01",
           "usa_time": "05:26 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "o_TzGMAdd7A": {
           "video_id": "o_TzGMAdd7A",
@@ -1002,7 +1164,9 @@
           "usa_date": "2026-11-30",
           "usa_time": "10:32 PM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "weirdest sea, sea creature, weirdest fail, weirdest prank, weirdest reaction"
+          "search_keywords": "weirdest sea, sea creature, weirdest fail, weirdest prank, weirdest reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "9EKsKEOfGhU": {
           "video_id": "9EKsKEOfGhU",
@@ -1014,7 +1178,9 @@
           "usa_date": "2026-11-29",
           "usa_time": "09:21 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "hamster fail, hamster prank, hamster reaction, couple prank, mom prank"
+          "search_keywords": "hamster fail, hamster prank, hamster reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "5vZ7KLne5dA": {
           "video_id": "5vZ7KLne5dA",
@@ -1026,7 +1192,9 @@
           "usa_date": "2026-11-28",
           "usa_time": "05:30 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "ball python, ball fail, ball prank, ball reaction, couple prank"
+          "search_keywords": "ball python, ball fail, ball prank, ball reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1FhXmRUOm1I": {
           "video_id": "1FhXmRUOm1I",
@@ -1038,7 +1206,9 @@
           "usa_date": "2026-11-28",
           "usa_time": "09:11 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "bug fail, bug prank, bug reaction, couple prank, mom prank"
+          "search_keywords": "bug fail, bug prank, bug reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "_9eiFhMqDJM": {
           "video_id": "_9eiFhMqDJM",
@@ -1050,7 +1220,9 @@
           "usa_date": "2026-11-23",
           "usa_time": "09:32 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "lion fail, lion prank, lion reaction, funny dog, funny cat"
+          "search_keywords": "lion fail, lion prank, lion reaction, funny dog, funny cat",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Kd7oWf7GfH0": {
           "video_id": "Kd7oWf7GfH0",
@@ -1062,7 +1234,9 @@
           "usa_date": "2026-11-22",
           "usa_time": "09:44 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "N38gewXyogU": {
           "video_id": "N38gewXyogU",
@@ -1074,7 +1248,9 @@
           "usa_date": "2026-11-18",
           "usa_time": "09:00 AM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cSzGYGC6op4": {
           "video_id": "cSzGYGC6op4",
@@ -1086,7 +1262,9 @@
           "usa_date": "2026-11-19",
           "usa_time": "04:34 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "sheep fail, sheep prank, sheep reaction, couple prank, mom prank"
+          "search_keywords": "sheep fail, sheep prank, sheep reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ECM2gKK2Y3g": {
           "video_id": "ECM2gKK2Y3g",
@@ -1098,7 +1276,9 @@
           "usa_date": "2026-11-21",
           "usa_time": "08:15 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "shark fail, shark prank, shark reaction, funny dog, funny cat"
+          "search_keywords": "shark fail, shark prank, shark reaction, funny dog, funny cat",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "QLGJdoLGO-w": {
           "video_id": "QLGJdoLGO-w",
@@ -1110,7 +1290,9 @@
           "usa_date": "2026-11-20",
           "usa_time": "06:52 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "_zBHYQmiVL4": {
           "video_id": "_zBHYQmiVL4",
@@ -1122,7 +1304,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "02:25 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "underwater fail, underwater prank, underwater reaction, slipping ice, storm wind"
+          "search_keywords": "underwater fail, underwater prank, underwater reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "skNC3Fe8_xU": {
           "video_id": "skNC3Fe8_xU",
@@ -1134,7 +1318,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "06:43 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "GL3kWjDlGzY": {
           "video_id": "GL3kWjDlGzY",
@@ -1146,7 +1332,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "08:27 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "animals when, when wet, animals fail, animals prank, animals reaction"
+          "search_keywords": "animals when, when wet, animals fail, animals prank, animals reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "BTGkYHT2QgQ": {
           "video_id": "BTGkYHT2QgQ",
@@ -1158,7 +1346,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "09:32 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nzukfJ286Wo": {
           "video_id": "nzukfJ286Wo",
@@ -1170,14 +1360,16 @@
           "usa_date": "2026-12-26",
           "usa_time": "10:07 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "animal petting, animal fail, animal prank, animal reaction, funny dog"
+          "search_keywords": "animal petting, animal fail, animal prank, animal reaction, funny dog",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@mugiranks",
       "title": "Mugi Ranks",
       "subscribers_text": "1 million subscribers",
       "subscribers_count": 1000000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UCs3WjlPBcUb0MFDLXmNKX7A": {
       "videos": {
@@ -1191,7 +1383,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "05:00 PM EST",
           "topic": "Pranks & Comedy",
-          "search_keywords": "sleeping funny, waking up, tired fail, sleep prank, morning alarm"
+          "search_keywords": "sleeping funny, waking up, tired fail, sleep prank, morning alarm",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "k4F5fjqrksc": {
           "video_id": "k4F5fjqrksc",
@@ -1203,7 +1397,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "03:00 PM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "RD1nyClS23I": {
           "video_id": "RD1nyClS23I",
@@ -1215,7 +1411,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "01:00 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "sword stick, cool stick, boys funny, stick fight, woods find"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "yfKQ8npDf6Q": {
           "video_id": "yfKQ8npDf6Q",
@@ -1227,7 +1425,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "11:00 AM EST",
           "topic": "School & Classroom",
-          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         },
         "Yxn2stX9fc4": {
           "video_id": "Yxn2stX9fc4",
@@ -1239,7 +1439,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "09:00 AM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "crispy chicken, crunchy food, mukbang, fried chicken, food reaction"
+          "search_keywords": "crispy chicken, crunchy food, mukbang, fried chicken, food reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1nsqoanl9SA": {
           "video_id": "1nsqoanl9SA",
@@ -1251,7 +1453,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "05:00 PM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "gta 6, gamer rage, gaming fail, controller throw, setup tour"
+          "search_keywords": "gta 6, gamer rage, gaming fail, controller throw, setup tour",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "XHXc30JDFBk": {
           "video_id": "XHXc30JDFBk",
@@ -1263,7 +1467,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "03:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "rOEIaalTxQQ": {
           "video_id": "rOEIaalTxQQ",
@@ -1275,7 +1481,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "dating someone, is dangerous, dating fail, dating prank, dating reaction"
+          "search_keywords": "dating someone, is dangerous, dating fail, dating prank, dating reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ionFhf4bPtw": {
           "video_id": "ionFhf4bPtw",
@@ -1287,7 +1495,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "11:00 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "bad ping, gamer's enemy, bad fail, bad prank, bad reaction"
+          "search_keywords": "bad ping, gamer's enemy, bad fail, bad prank, bad reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "--z3JBgWApg": {
           "video_id": "--z3JBgWApg",
@@ -1299,7 +1509,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "real friends, pain worse, real fail, real prank, real reaction"
+          "search_keywords": "real friends, pain worse, real fail, real prank, real reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "s3KilPUyX9U": {
           "video_id": "s3KilPUyX9U",
@@ -1311,7 +1523,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "05:00 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "drinking from, peak childhood, drinking fail, drinking prank, drinking reaction"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "8yiAK3pNrrE": {
           "video_id": "8yiAK3pNrrE",
@@ -1323,7 +1537,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "03:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "pets have, no chill, pets fail, pets prank, pets reaction"
+          "search_keywords": "pets have, no chill, pets fail, pets prank, pets reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ojDkS31Dx3U": {
           "video_id": "ojDkS31Dx3U",
@@ -1335,7 +1551,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "siblings are, rage baiters, siblings fail, siblings prank, siblings reaction"
+          "search_keywords": "siblings are, rage baiters, siblings fail, siblings prank, siblings reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ccyRzM8Dejs": {
           "video_id": "ccyRzM8Dejs",
@@ -1347,7 +1565,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "11:00 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cPOtuC2x8u8": {
           "video_id": "cPOtuC2x8u8",
@@ -1359,7 +1579,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "09:00 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "dC6YdW1LhgU": {
           "video_id": "dC6YdW1LhgU",
@@ -1371,7 +1593,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "parents never, rest peace, parents fail, parents prank, parents reaction"
+          "search_keywords": "parents never, rest peace, parents fail, parents prank, parents reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "2i10ohDKTok": {
           "video_id": "2i10ohDKTok",
@@ -1383,7 +1607,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "01:00 PM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "BR79LrbWCSY": {
           "video_id": "BR79LrbWCSY",
@@ -1395,7 +1621,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "11:00 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "horror games, into cowards, horror fail, horror prank, horror reaction"
+          "search_keywords": "horror games, into cowards, horror fail, horror prank, horror reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "FWFJccIAs1k": {
           "video_id": "FWFJccIAs1k",
@@ -1407,7 +1635,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "05:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:fighting)",
+          "policy_safe": false,
+          "policy_flag": "keyword:fighting"
         },
         "gkqwy6lnOek": {
           "video_id": "gkqwy6lnOek",
@@ -1419,7 +1649,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "03:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "growing up, basically ufc, growing fail, growing prank, growing reaction"
+          "search_keywords": "growing up, basically ufc, growing fail, growing prank, growing reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "aZmAe6PBxZU": {
           "video_id": "aZmAe6PBxZU",
@@ -1431,7 +1663,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "take me, ps2 days, take fail, take prank, take reaction"
+          "search_keywords": "take me, ps2 days, take fail, take prank, take reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "O2LX6kgjo1c": {
           "video_id": "O2LX6kgjo1c",
@@ -1443,7 +1677,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "11:00 AM EST",
           "topic": "Cars & Driving",
-          "search_keywords": "mom's midnight, are undefeated, mom's fail, mom's prank, mom's reaction"
+          "search_keywords": "mom's midnight, are undefeated, mom's fail, mom's prank, mom's reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "7jPuHW6AhcU": {
           "video_id": "7jPuHW6AhcU",
@@ -1455,7 +1691,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "09:00 AM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "eating croissant, is impossible, eating fail, eating prank, eating reaction"
+          "search_keywords": "eating croissant, is impossible, eating fail, eating prank, eating reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "oJdpcDhkek0": {
           "video_id": "oJdpcDhkek0",
@@ -1467,7 +1705,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "11:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "trying not, is impossible, trying fail, trying prank, trying reaction"
+          "search_keywords": "trying not, is impossible, trying fail, trying prank, trying reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "oQM56gaCwcc": {
           "video_id": "oQM56gaCwcc",
@@ -1479,7 +1719,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "09:00 AM EST",
           "topic": "Pranks & Comedy",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "7LPCRpPyU5w": {
           "video_id": "7LPCRpPyU5w",
@@ -1491,7 +1733,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "05:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "washing dishes, starts war, washing fail, washing prank, washing reaction"
+          "search_keywords": "washing dishes, starts war, washing fail, washing prank, washing reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "vrYDOC96dzU": {
           "video_id": "vrYDOC96dzU",
@@ -1503,7 +1747,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "03:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "jTuclQJj6pg": {
           "video_id": "jTuclQJj6pg",
@@ -1515,7 +1761,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "01:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "true love, popping pimples, true fail, true prank, true reaction"
+          "search_keywords": "true love, popping pimples, true fail, true prank, true reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "SOK3IhIT9dk": {
           "video_id": "SOK3IhIT9dk",
@@ -1527,7 +1775,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "01:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "helping dad, survival test, helping fail, helping prank, helping reaction"
+          "search_keywords": "helping dad, survival test, helping fail, helping prank, helping reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "xW0RIF5_Ez0": {
           "video_id": "xW0RIF5_Ez0",
@@ -1539,7 +1789,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "11:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "one bad, entire day, one fail, one prank, one reaction"
+          "search_keywords": "one bad, entire day, one fail, one prank, one reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "IwnxjxizJOU": {
           "video_id": "IwnxjxizJOU",
@@ -1551,7 +1803,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "five second, is sacred, five fail, five prank, five reaction"
+          "search_keywords": "five second, is sacred, five fail, five prank, five reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "6w7DkhT-ywU": {
           "video_id": "6w7DkhT-ywU",
@@ -1563,7 +1817,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "05:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "iuqD6jMW5M8": {
           "video_id": "iuqD6jMW5M8",
@@ -1575,7 +1831,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "hearing strange, is terrifying, hearing fail, hearing prank, hearing reaction"
+          "search_keywords": "hearing strange, is terrifying, hearing fail, hearing prank, hearing reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "QlzU-150F3s": {
           "video_id": "QlzU-150F3s",
@@ -1587,7 +1845,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "11:00 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "6aauMKui5ew": {
           "video_id": "6aauMKui5ew",
@@ -1599,7 +1859,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "09:00 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1utuuhdneBo": {
           "video_id": "1utuuhdneBo",
@@ -1611,7 +1873,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "03:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "bPUR9_3-yKI": {
           "video_id": "bPUR9_3-yKI",
@@ -1623,7 +1887,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "parents always, win arguments, parents fail, parents prank, parents reaction"
+          "search_keywords": "parents always, win arguments, parents fail, parents prank, parents reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "5zXZAjsyKoo": {
           "video_id": "5zXZAjsyKoo",
@@ -1635,7 +1901,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "05:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "younger siblings, professional snitches, younger fail, younger prank, younger reaction"
+          "search_keywords": "younger siblings, professional snitches, younger fail, younger prank, younger reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "vUO2uqlCD8g": {
           "video_id": "vUO2uqlCD8g",
@@ -1647,7 +1915,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "11:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "light turns, you're late, light fail, light prank, light reaction"
+          "search_keywords": "light turns, you're late, light fail, light prank, light reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "JP3AUG-05fI": {
           "video_id": "JP3AUG-05fI",
@@ -1659,7 +1929,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "bathroom breaks, meditation sessions, bathroom fail, bathroom prank, bathroom reaction"
+          "search_keywords": "bathroom breaks, meditation sessions, bathroom fail, bathroom prank, bathroom reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "QzpjUmAOs24": {
           "video_id": "QzpjUmAOs24",
@@ -1671,7 +1943,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "bathroom privacy, apparently myth, bathroom fail, bathroom prank, bathroom reaction"
+          "search_keywords": "bathroom privacy, apparently myth, bathroom fail, bathroom prank, bathroom reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hDg-9NRGMRc": {
           "video_id": "hDg-9NRGMRc",
@@ -1683,7 +1957,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "01:00 PM EST",
           "topic": "Pranks & Comedy",
-          "search_keywords": "sleeping funny, waking up, tired fail, sleep prank, morning alarm"
+          "search_keywords": "sleeping funny, waking up, tired fail, sleep prank, morning alarm",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "T6AxKYRBEwc": {
           "video_id": "T6AxKYRBEwc",
@@ -1695,7 +1971,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "05:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "perfect dap, own celebration, perfect fail, perfect prank, perfect reaction"
+          "search_keywords": "perfect dap, own celebration, perfect fail, perfect prank, perfect reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "a1Gh2XFFZNs": {
           "video_id": "a1Gh2XFFZNs",
@@ -1707,7 +1985,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "11:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "using light, be illegal, using fail, using prank, using reaction"
+          "search_keywords": "using light, be illegal, using fail, using prank, using reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "CYlpm1hSnXI": {
           "video_id": "CYlpm1hSnXI",
@@ -1719,7 +1999,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "grandmas secretly, have superpowers, grandmas fail, grandmas prank, grandmas reaction"
+          "search_keywords": "grandmas secretly, have superpowers, grandmas fail, grandmas prank, grandmas reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "tG1hHIhfkRM": {
           "video_id": "tG1hHIhfkRM",
@@ -1731,7 +2013,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "sibling humor, no explanation, sibling fail, sibling prank, sibling reaction"
+          "search_keywords": "sibling humor, no explanation, sibling fail, sibling prank, sibling reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "OqCWw6gOYRE": {
           "video_id": "OqCWw6gOYRE",
@@ -1743,7 +2027,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "01:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog"
+          "search_keywords": "funny dog, dog fail, puppy play, dog reaction, silly dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "vP3TRHYri-w": {
           "video_id": "vP3TRHYri-w",
@@ -1755,7 +2041,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "05:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "dad delivers, too casually, dad fail, dad prank, dad reaction"
+          "search_keywords": "dad delivers, too casually, dad fail, dad prank, dad reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "boXJU4Vg8Dw": {
           "video_id": "boXJU4Vg8Dw",
@@ -1767,7 +2055,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "03:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "m0GW0KXeBdo": {
           "video_id": "m0GW0KXeBdo",
@@ -1779,7 +2069,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "leaving warm, be illegal, leaving fail, leaving prank, leaving reaction"
+          "search_keywords": "leaving warm, be illegal, leaving fail, leaving prank, leaving reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "R0fJFFzITS8": {
           "video_id": "R0fJFFzITS8",
@@ -1791,7 +2083,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "11:00 AM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "pretending drown, peak acting, pretending fail, pretending prank, pretending reaction"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "qFU_wUTAONk": {
           "video_id": "qFU_wUTAONk",
@@ -1803,7 +2097,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "showers turn, professional singers, showers fail, showers prank, showers reaction"
+          "search_keywords": "showers turn, professional singers, showers fail, showers prank, showers reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "VGfQ5aPk-ao": {
           "video_id": "VGfQ5aPk-ao",
@@ -1815,7 +2111,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "05:00 PM EST",
           "topic": "School & Classroom",
-          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         },
         "NWIJ90XXcpo": {
           "video_id": "NWIJ90XXcpo",
@@ -1827,7 +2125,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "01:00 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "UAUTpA-47vk": {
           "video_id": "UAUTpA-47vk",
@@ -1839,7 +2139,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "11:00 AM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "nothing beats, perfect goal, nothing fail, nothing prank, nothing reaction"
+          "search_keywords": "nothing beats, perfect goal, nothing fail, nothing prank, nothing reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "p7n0HZ4btIc": {
           "video_id": "p7n0HZ4btIc",
@@ -1851,7 +2153,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "09:00 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "gta 6, gamer rage, gaming fail, controller throw, setup tour"
+          "search_keywords": "gta 6, gamer rage, gaming fail, controller throw, setup tour",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "SFFZef_penE": {
           "video_id": "SFFZef_penE",
@@ -1863,7 +2167,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "05:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "sleeping positions, reveal personality, sleeping fail, sleeping prank, sleeping reaction"
+          "search_keywords": "sleeping positions, reveal personality, sleeping fail, sleeping prank, sleeping reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "18qzq7eTzo0": {
           "video_id": "18qzq7eTzo0",
@@ -1875,7 +2181,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "03:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "mom has, comeback everything, mom fail, mom prank, mom reaction"
+          "search_keywords": "mom has, comeback everything, mom fail, mom prank, mom reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "659yAYEBsME": {
           "video_id": "659yAYEBsME",
@@ -1887,7 +2195,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "there's always, too fast, there's fail, there's prank, there's reaction"
+          "search_keywords": "there's always, too fast, there's fail, there's prank, there's reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "48UjUu690pk": {
           "video_id": "48UjUu690pk",
@@ -1899,7 +2209,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "11:00 AM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "VuXgIZEIlfI": {
           "video_id": "VuXgIZEIlfI",
@@ -1911,7 +2223,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "finding charger, rescue mission, finding fail, finding prank, finding reaction"
+          "search_keywords": "finding charger, rescue mission, finding fail, finding prank, finding reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ksR2QI65iwA": {
           "video_id": "ksR2QI65iwA",
@@ -1923,7 +2237,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "05:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "petting another, like cheating, petting fail, petting prank, petting reaction"
+          "search_keywords": "petting another, like cheating, petting fail, petting prank, petting reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "VFggE5YcSn4": {
           "video_id": "VFggE5YcSn4",
@@ -1935,7 +2251,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "dreams feel, real sometimes, dreams fail, dreams prank, dreams reaction"
+          "search_keywords": "dreams feel, real sometimes, dreams fail, dreams prank, dreams reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wxiE-KTrs8Q": {
           "video_id": "wxiE-KTrs8Q",
@@ -1947,7 +2265,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "01:00 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "excavator, crane fail, demolition, heavy machine, worker fail"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:playground)",
+          "policy_safe": false,
+          "policy_flag": "keyword:playground"
         },
         "zJPzcT0wOHc": {
           "video_id": "zJPzcT0wOHc",
@@ -1959,7 +2279,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "11:00 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "QruLEMLvjaA": {
           "video_id": "QruLEMLvjaA",
@@ -1971,7 +2293,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "09:00 AM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "DJZ4aElMk9E": {
           "video_id": "DJZ4aElMk9E",
@@ -1983,7 +2307,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "05:00 PM EST",
           "topic": "Pranks & Comedy",
-          "search_keywords": "sibling prank, level chaos, sibling fail, sibling reaction, funny prank"
+          "search_keywords": "sibling prank, level chaos, sibling fail, sibling reaction, funny prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ozxl44FUscU": {
           "video_id": "ozxl44FUscU",
@@ -1995,7 +2321,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "when nobody, group presentation, when fail, when prank, when reaction"
+          "search_keywords": "when nobody, group presentation, when fail, when prank, when reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "mZudNExnGKc": {
           "video_id": "mZudNExnGKc",
@@ -2007,7 +2335,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "01:00 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hpMEwATQeu8": {
           "video_id": "hpMEwATQeu8",
@@ -2019,7 +2349,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "11:00 AM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "crispy chicken, crunchy food, mukbang, fried chicken, food reaction"
+          "search_keywords": "crispy chicken, crunchy food, mukbang, fried chicken, food reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "A3JFWPr9GZI": {
           "video_id": "A3JFWPr9GZI",
@@ -2031,7 +2363,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "gets greedy, december 25th, gets fail, gets prank, gets reaction"
+          "search_keywords": "gets greedy, december 25th, gets fail, gets prank, gets reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "zEHW9a7dn4A": {
           "video_id": "zEHW9a7dn4A",
@@ -2043,7 +2377,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "05:00 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "yjzELLoVUrs": {
           "video_id": "yjzELLoVUrs",
@@ -2055,7 +2391,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "03:00 PM EST",
           "topic": "School & Classroom",
-          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         },
         "MlIRs-7zR4M": {
           "video_id": "MlIRs-7zR4M",
@@ -2067,7 +2405,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "11:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "winter makes, unnecessarily difficult, winter fail, winter prank, winter reaction"
+          "search_keywords": "winter makes, unnecessarily difficult, winter fail, winter prank, winter reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "HoqXnlHB8_8": {
           "video_id": "HoqXnlHB8_8",
@@ -2079,7 +2419,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "09:00 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cEbu5RbjArY": {
           "video_id": "cEbu5RbjArY",
@@ -2091,7 +2433,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "some friends, comforting you, some fail, some prank, some reaction"
+          "search_keywords": "some friends, comforting you, some fail, some prank, some reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "z604zvIgx_8": {
           "video_id": "z604zvIgx_8",
@@ -2103,7 +2447,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "4Ny7lIwsecU": {
           "video_id": "4Ny7lIwsecU",
@@ -2115,7 +2461,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "05:00 PM EST",
           "topic": "School & Classroom",
-          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         },
         "mbbPiu6GgOg": {
           "video_id": "mbbPiu6GgOg",
@@ -2127,7 +2475,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "01:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "why is, so complicated, why fail, why prank, why reaction"
+          "search_keywords": "why is, so complicated, why fail, why prank, why reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "pFA02r2xl2I": {
           "video_id": "pFA02r2xl2I",
@@ -2139,7 +2489,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "11:00 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "never trust, after haircut, never fail, never prank, never reaction"
+          "search_keywords": "never trust, after haircut, never fail, never prank, never reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "UIbPRlSuVdE": {
           "video_id": "UIbPRlSuVdE",
@@ -2151,7 +2503,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "09:00 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "mmwsm_apW80": {
           "video_id": "mmwsm_apW80",
@@ -2163,7 +2517,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "05:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "dads have, fixing things, dads fail, dads prank, dads reaction"
+          "search_keywords": "dads have, fixing things, dads fail, dads prank, dads reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "S8U-MQi6VcA": {
           "video_id": "S8U-MQi6VcA",
@@ -2175,7 +2531,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "03:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "fridge when, you're hungry, fridge fail, fridge prank, fridge reaction"
+          "search_keywords": "fridge when, you're hungry, fridge fail, fridge prank, fridge reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "W_ioKzXAb-4": {
           "video_id": "W_ioKzXAb-4",
@@ -2187,7 +2545,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "01:00 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "childhood playground, memories hit, childhood fail, childhood prank, childhood reaction"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "tTnXnNIP6_4": {
           "video_id": "tTnXnNIP6_4",
@@ -2199,7 +2559,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "11:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "that relationship, impossible ignore, that fail, that prank, that reaction"
+          "search_keywords": "that relationship, impossible ignore, that fail, that prank, that reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nR58gEJfVnk": {
           "video_id": "nR58gEJfVnk",
@@ -2211,7 +2573,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "new year, questionable resolutions, new fail, new prank, new reaction"
+          "search_keywords": "new year, questionable resolutions, new fail, new prank, new reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "0Q8Nj74K2Lk": {
           "video_id": "0Q8Nj74K2Lk",
@@ -2223,7 +2587,9 @@
           "usa_date": "2026-12-29",
           "usa_time": "09:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "privacy doesn't, exist parents, privacy fail, privacy prank, privacy reaction"
+          "search_keywords": "privacy doesn't, exist parents, privacy fail, privacy prank, privacy reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "NWDi9NepYzY": {
           "video_id": "NWDi9NepYzY",
@@ -2235,7 +2601,9 @@
           "usa_date": "2026-12-29",
           "usa_time": "01:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "when selfies, horribly wrong, when fail, when prank, when reaction"
+          "search_keywords": "when selfies, horribly wrong, when fail, when prank, when reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "y9hE5vzPwus": {
           "video_id": "y9hE5vzPwus",
@@ -2247,14 +2615,30 @@
           "usa_date": "2026-12-29",
           "usa_time": "11:00 AM EST",
           "topic": "School & Classroom",
-          "search_keywords": "these students, speedrunning detention, these fail, these prank, these reaction"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
+        },
+        "VG0cWshv8dE": {
+          "video_id": "VG0cWshv8dE",
+          "title": "Nobody sleeps on New Year's Eve 🎆",
+          "url": "https://www.youtube.com/watch?v=VG0cWshv8dE",
+          "published_utc": "2026-12-30T14:00:38+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-30",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "nobody sleeps, year's eve, nobody fail, nobody prank, nobody reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@Rankexa123",
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UCA1eKcNc14rzY2yv6nWfEUw": {
       "videos": {
@@ -2268,7 +2652,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "01:43 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg"
+          "search_keywords": "football skill, soccer trick, goal save, football tackle, nutmeg",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "XrgHDEIDdT0": {
           "video_id": "XrgHDEIDdT0",
@@ -2280,7 +2666,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "12:54 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "JZ9L3JacoSE": {
           "video_id": "JZ9L3JacoSE",
@@ -2292,7 +2680,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "03:18 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+          "search_keywords": "sword cut, satisfying cut, blade test, cutting fail, cutting prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "weyKIoH3_KI": {
           "video_id": "weyKIoH3_KI",
@@ -2304,7 +2694,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "02:56 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "pet fox, funny fox, fox laugh, wild fox, baby fox"
+          "search_keywords": "pet fox, funny fox, fox laugh, wild fox, cute fox",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "dU5Vh6bOj0A": {
           "video_id": "dU5Vh6bOj0A",
@@ -2316,7 +2708,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "01:56 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "3d print, 3d printer, fidget toy, cool gadget, print timelapse"
+          "search_keywords": "3d print, 3d printer, fidget toy, cool gadget, print timelapse",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Otu1njA2r6o": {
           "video_id": "Otu1njA2r6o",
@@ -2328,7 +2722,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "12:47 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "trick shot, bullseye, archery, dart throw, bottle flip"
+          "search_keywords": "trick shot, bullseye, archery, dart throw, bottle flip",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1l4ClwjPsfA": {
           "video_id": "1l4ClwjPsfA",
@@ -2340,7 +2736,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "11:59 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wk9uV6LbS6A": {
           "video_id": "wk9uV6LbS6A",
@@ -2352,7 +2750,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "11:14 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water physics, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water physics, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Xierri-Bbsw": {
           "video_id": "Xierri-Bbsw",
@@ -2364,7 +2764,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "01:36 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank"
+          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "MuJSPmB1QTQ": {
           "video_id": "MuJSPmB1QTQ",
@@ -2376,7 +2778,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "12:51 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "r2im56J1FDo": {
           "video_id": "r2im56J1FDo",
@@ -2388,7 +2792,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "04:41 PM EST",
           "topic": "School & Classroom",
-          "search_keywords": "school prank, classroom fail, teacher reaction, student funny, exam meme"
+          "search_keywords": "BLOCKED — Policy Risk (topic:School & Classroom)",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         },
         "lXBv1TtTJKw": {
           "video_id": "lXBv1TtTJKw",
@@ -2400,7 +2806,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "12:44 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "abandoned places, abandoned fail, abandoned prank, abandoned reaction, funny fail"
+          "search_keywords": "abandoned places, abandoned fail, abandoned prank, abandoned reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "WmKfUcnqnws": {
           "video_id": "WmKfUcnqnws",
@@ -2412,7 +2820,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "02:19 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "mascot fail, mascot prank, mascot reaction, couple prank, mom prank"
+          "search_keywords": "mascot fail, mascot prank, mascot reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1LMDdpggFfQ": {
           "video_id": "1LMDdpggFfQ",
@@ -2424,7 +2834,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "10:14 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "couple prank, mom prank, dad joke, wedding fail, husband prank"
+          "search_keywords": "couple prank, mom prank, dad joke, wedding fail, husband prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8XuXgzuYFvc": {
           "video_id": "8XuXgzuYFvc",
@@ -2436,7 +2848,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "04:01 PM EST",
           "topic": "Cars & Driving",
-          "search_keywords": "car drift, near miss, truck fail, car crash, dashcam"
+          "search_keywords": "car drift, near miss, truck fail, dashcam, rankning car",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "_DWTRtrir1I": {
           "video_id": "_DWTRtrir1I",
@@ -2448,7 +2862,9 @@
           "usa_date": "2026-12-04",
           "usa_time": "01:08 PM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "meme recreations, meme fail, meme prank, meme reaction, cooking fail"
+          "search_keywords": "meme recreations, meme fail, meme prank, meme reaction, cooking fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "BgHvl2TKncQ": {
           "video_id": "BgHvl2TKncQ",
@@ -2460,7 +2876,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "03:45 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "my biggest, confronted me, my fail, my prank, my reaction"
+          "search_keywords": "my biggest, confronted me, my fail, my prank, my reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "3bxbCoTR3Tc": {
           "video_id": "3bxbCoTR3Tc",
@@ -2472,7 +2890,9 @@
           "usa_date": "2026-12-06",
           "usa_time": "02:42 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank"
+          "search_keywords": "speaker fail, speaker prank, speaker reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "0D6zZKG4o9E": {
           "video_id": "0D6zZKG4o9E",
@@ -2484,7 +2904,9 @@
           "usa_date": "2026-12-05",
           "usa_time": "06:33 PM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail"
+          "search_keywords": "screen protector, phone repair, phone drop, tech fail, bubble fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Vs2W3mvnUHY": {
           "video_id": "Vs2W3mvnUHY",
@@ -2496,7 +2918,9 @@
           "usa_date": "2026-12-04",
           "usa_time": "11:45 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "spiderman fail, spiderman prank, spiderman reaction, couple prank, mom prank"
+          "search_keywords": "spiderman fail, spiderman prank, spiderman reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "GP5OXPYkdQM": {
           "video_id": "GP5OXPYkdQM",
@@ -2508,7 +2932,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "01:41 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank"
+          "search_keywords": "soda burp, soda fail, soda prank, soda reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gnapPKtb2ik": {
           "video_id": "gnapPKtb2ik",
@@ -2520,7 +2946,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "12:47 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice cream",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "F_CKkAyyIFE": {
           "video_id": "F_CKkAyyIFE",
@@ -2532,7 +2960,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "11:51 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "oh no, my airpods, oh fail, oh prank, oh reaction"
+          "search_keywords": "oh no, my airpods, oh fail, oh prank, oh reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "GMhKHC3FX_8": {
           "video_id": "GMhKHC3FX_8",
@@ -2544,7 +2974,9 @@
           "usa_date": "2026-12-18",
           "usa_time": "04:28 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "kids drawings, kids fail, kids prank, kids reaction, baby laughing"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         "x0ddLRAa_6k": {
           "video_id": "x0ddLRAa_6k",
@@ -2556,7 +2988,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "04:44 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank"
+          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "mQS9M95U-Y8": {
           "video_id": "mQS9M95U-Y8",
@@ -2568,7 +3002,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "11:12 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "iphone durability, durability test, iphone fail, iphone prank, iphone reaction"
+          "search_keywords": "iphone durability, durability test, iphone fail, iphone prank, iphone reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8plTSckOdF0": {
           "video_id": "8plTSckOdF0",
@@ -2580,7 +3016,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "11:19 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "lights off, off challenges, lights fail, lights prank, lights reaction"
+          "search_keywords": "lights off, off challenges, lights fail, lights prank, lights reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "4VfbZDs_dL4": {
           "video_id": "4VfbZDs_dL4",
@@ -2592,7 +3030,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "10:30 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "if you, go hell, if fail, if prank, if reaction"
+          "search_keywords": "if you, go hell, if fail, if prank, if reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "rVMxN240E28": {
           "video_id": "rVMxN240E28",
@@ -2604,7 +3044,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "11:40 AM EST",
           "topic": "Tech & Gaming",
-          "search_keywords": "iphone durability, durability tests, iphone fail, iphone prank, iphone reaction"
+          "search_keywords": "iphone durability, durability tests, iphone fail, iphone prank, iphone reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "DZcbvgsMzMw": {
           "video_id": "DZcbvgsMzMw",
@@ -2616,7 +3058,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "10:51 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+          "search_keywords": "sword cut, satisfying cut, blade test, sharpness fail, sharpness prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "IwHvSrX3-aI": {
           "video_id": "IwHvSrX3-aI",
@@ -2628,7 +3072,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "10:01 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "satisfying fits, satisfying fail, satisfying prank, satisfying reaction, funny fail"
+          "search_keywords": "satisfying fits, satisfying fail, satisfying prank, satisfying reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wXqcrhhs22A": {
           "video_id": "wXqcrhhs22A",
@@ -2640,7 +3086,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "10:17 AM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "pet fail, pet prank, pet reaction, funny dog, funny cat"
+          "search_keywords": "pet fail, pet prank, pet reaction, funny dog, funny cat",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "R0Cx4GlSSWE": {
           "video_id": "R0Cx4GlSSWE",
@@ -2652,7 +3100,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "04:05 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "TeRuEaQKxPw": {
           "video_id": "TeRuEaQKxPw",
@@ -2664,7 +3114,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "10:37 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "stunt training, stunt fail, stunt prank, stunt reaction, couple prank"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:stunt)",
+          "policy_safe": false,
+          "policy_flag": "keyword:stunt"
         },
         "k4qGZzjN1HM": {
           "video_id": "k4qGZzjN1HM",
@@ -2676,7 +3128,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "05:30 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "grandma secretly, 10 years, grandma fail, grandma prank, grandma reaction"
+          "search_keywords": "grandma secretly, 10 years, grandma fail, grandma prank, grandma reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "rXnDKxCjfeg": {
           "video_id": "rXnDKxCjfeg",
@@ -2688,7 +3142,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "12:07 PM EST",
           "topic": "Cars & Driving",
-          "search_keywords": "car drift, near miss, truck fail, car crash, dashcam"
+          "search_keywords": "car drift, near miss, truck fail, dashcam, car revving",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "xbfvldXuIQY": {
           "video_id": "xbfvldXuIQY",
@@ -2700,14 +3156,30 @@
           "usa_date": "2026-12-28",
           "usa_time": "07:14 PM EST",
           "topic": "Babies & Kids",
-          "search_keywords": "baby laughing, baby reaction, funny toddler, baby surprised, cute baby"
+          "search_keywords": "BLOCKED — Policy Risk (topic:Babies & Kids)",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
+        },
+        "N8390MQak4M": {
+          "video_id": "N8390MQak4M",
+          "title": "RANKING THE BEST PAPER AIRPLANE MOMENTS #usa",
+          "url": "https://www.youtube.com/watch?v=N8390MQak4M",
+          "published_utc": "2026-12-30T15:56:14+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "09:26 PM IST",
+          "usa_date": "2026-12-30",
+          "usa_time": "10:56 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "paper airplane, paper fail, paper prank, paper reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "10.4M subscribers",
-      "subscribers_count": 10400000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "subscribers_text": "6.95M subscribers",
+      "subscribers_count": 6950000,
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UCrVKjyaxfIOps6f1xV5D1nQ": {
       "videos": {
@@ -2721,7 +3193,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "02:57 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "NKRos5hSf_U": {
           "video_id": "NKRos5hSf_U",
@@ -2733,7 +3207,9 @@
           "usa_date": "2026-12-12",
           "usa_time": "08:40 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cYYGoad9JQQ": {
           "video_id": "cYYGoad9JQQ",
@@ -2745,7 +3221,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "10:07 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gWYyUvf2FiY": {
           "video_id": "gWYyUvf2FiY",
@@ -2757,7 +3235,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "1yCRshWxvHs": {
           "video_id": "1yCRshWxvHs",
@@ -2769,7 +3249,9 @@
           "usa_date": "2026-12-02",
           "usa_time": "09:06 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "stadium crowd, crowd hype, fans cheering, concert crowd, arena reaction"
+          "search_keywords": "stadium crowd, crowd hype, fans cheering, concert crowd, arena reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lY9WLEhA-FM": {
           "video_id": "lY9WLEhA-FM",
@@ -2781,7 +3263,9 @@
           "usa_date": "2026-12-01",
           "usa_time": "08:58 AM EST",
           "topic": "Pranks & Comedy",
-          "search_keywords": "fart prank, elevator prank, funny prank, awkward reaction, friend prank"
+          "search_keywords": "fart prank, elevator prank, funny prank, awkward reaction, friend prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "cxUWvo_u4Tc": {
           "video_id": "cxUWvo_u4Tc",
@@ -2793,7 +3277,9 @@
           "usa_date": "2026-11-28",
           "usa_time": "11:01 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "musical chair, musical fail, musical prank, musical reaction, mic prank"
+          "search_keywords": "musical chair, musical fail, musical prank, musical reaction, mic prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "J9UzGf0LezI": {
           "video_id": "J9UzGf0LezI",
@@ -2805,7 +3291,9 @@
           "usa_date": "2026-11-27",
           "usa_time": "08:59 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "be continued, be fail, be prank, be reaction, couple prank"
+          "search_keywords": "be continued, be fail, be prank, be reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "zdF3eli3CqE": {
           "video_id": "zdF3eli3CqE",
@@ -2817,7 +3305,9 @@
           "usa_date": "2026-11-26",
           "usa_time": "09:06 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "chinese products, chinese fail, chinese prank, chinese reaction, funny fail"
+          "search_keywords": "chinese products, chinese fail, chinese prank, chinese reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "68UsJbbjvoU": {
           "video_id": "68UsJbbjvoU",
@@ -2829,7 +3319,9 @@
           "usa_date": "2026-11-24",
           "usa_time": "11:05 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "qZcMLu2kgIs": {
           "video_id": "qZcMLu2kgIs",
@@ -2841,7 +3333,9 @@
           "usa_date": "2026-11-21",
           "usa_time": "04:00 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "qEcrQYpQI-E": {
           "video_id": "qEcrQYpQI-E",
@@ -2853,7 +3347,9 @@
           "usa_date": "2026-11-20",
           "usa_time": "09:37 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "JuiKDysx_8U": {
           "video_id": "JuiKDysx_8U",
@@ -2865,7 +3361,9 @@
           "usa_date": "2026-11-19",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "2GK7jmH_arM": {
           "video_id": "2GK7jmH_arM",
@@ -2877,7 +3375,9 @@
           "usa_date": "2026-11-17",
           "usa_time": "10:39 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lWAuOvaLyMo": {
           "video_id": "lWAuOvaLyMo",
@@ -2889,7 +3389,9 @@
           "usa_date": "2026-11-14",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Rk2pU9LP_Ek": {
           "video_id": "Rk2pU9LP_Ek",
@@ -2901,7 +3403,9 @@
           "usa_date": "2026-11-12",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "dTqjmcmuLbo": {
           "video_id": "dTqjmcmuLbo",
@@ -2913,7 +3417,9 @@
           "usa_date": "2026-11-10",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "-aJQzVZ9FB8": {
           "video_id": "-aJQzVZ9FB8",
@@ -2925,7 +3431,9 @@
           "usa_date": "2026-11-07",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ZX5Daz55GNU": {
           "video_id": "ZX5Daz55GNU",
@@ -2937,7 +3445,9 @@
           "usa_date": "2026-11-05",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "7D1a9bJJ9C0": {
           "video_id": "7D1a9bJJ9C0",
@@ -2949,7 +3459,9 @@
           "usa_date": "2026-11-03",
           "usa_time": "09:00 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "DDKJ3pPH4Iw": {
           "video_id": "DDKJ3pPH4Iw",
@@ -2961,7 +3473,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "08:57 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "TNwwqC7soeE": {
           "video_id": "TNwwqC7soeE",
@@ -2973,7 +3487,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "10:58 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "oc1LmX1ouzs": {
           "video_id": "oc1LmX1ouzs",
@@ -2985,7 +3501,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "11:30 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "uQWutHkCUWo": {
           "video_id": "uQWutHkCUWo",
@@ -2997,7 +3515,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "02:31 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "GpWkLjLE4rs": {
           "video_id": "GpWkLjLE4rs",
@@ -3009,7 +3529,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "01:00 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8sW_ElSagVs": {
           "video_id": "8sW_ElSagVs",
@@ -3021,14 +3543,16 @@
           "usa_date": "2026-12-29",
           "usa_time": "01:45 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@RankZilla23",
       "title": "RankZilla",
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     },
     "UCoUDBpfO9OdQA6GaFq2ozfw": {
       "videos": {
@@ -3042,7 +3566,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "10:36 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "extreme heat, melting, desert heat, boiling water, hot weather"
+          "search_keywords": "extreme heat, melting, desert heat, boiling water, hot weather",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "vIbGekXIFIw": {
           "video_id": "vIbGekXIFIw",
@@ -3054,7 +3580,9 @@
           "usa_date": "2026-12-14",
           "usa_time": "09:15 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "K5nGIPamW0w": {
           "video_id": "K5nGIPamW0w",
@@ -3066,7 +3594,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "09:30 PM EST",
           "topic": "Cars & Driving",
-          "search_keywords": "longboard, skateboard, speed wobble, downhill skate, skate bail"
+          "search_keywords": "longboard, skateboard, speed wobble, downhill skate, skate bail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "MUYQOLTtVVg": {
           "video_id": "MUYQOLTtVVg",
@@ -3078,7 +3608,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "07:20 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "ice skating, figure skate, ice hockey, hockey check, frozen pond"
+          "search_keywords": "ice skating, figure skate, ice hockey, hockey check, frozen pond",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "TFZD8OEHjh0": {
           "video_id": "TFZD8OEHjh0",
@@ -3090,7 +3622,9 @@
           "usa_date": "2026-12-13",
           "usa_time": "10:33 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow"
+          "search_keywords": "skiing, snowboard, ski jump, powder snow, ski fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gRbnaFvWojY": {
           "video_id": "gRbnaFvWojY",
@@ -3101,8 +3635,10 @@
           "upload_time": "01:01 AM IST",
           "usa_date": "2026-12-12",
           "usa_time": "02:31 PM EST",
-          "topic": "Construction & Tools",
-          "search_keywords": "tree falling, lumberjack, chainsaw, wood cutting, timber fall"
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "wood cutting, lumberjack, power tool, timber fall, tree falling",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hv3b1_sjWlc": {
           "video_id": "hv3b1_sjWlc",
@@ -3114,7 +3650,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "10:36 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank"
+          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "sFEklJBnwuE": {
           "video_id": "sFEklJBnwuE",
@@ -3126,7 +3664,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "06:04 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "fish fail, fish prank, fish reaction, couple prank, mom prank"
+          "search_keywords": "fish fail, fish prank, fish reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "OzcYwc6OXDQ": {
           "video_id": "OzcYwc6OXDQ",
@@ -3138,7 +3678,9 @@
           "usa_date": "2026-12-11",
           "usa_time": "10:54 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lDr9fLMb4tM": {
           "video_id": "lDr9fLMb4tM",
@@ -3150,7 +3692,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "09:43 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "fishing fail, fishing prank, fishing reaction, couple prank, mom prank"
+          "search_keywords": "fishing fail, fishing prank, fishing reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "SgLstB2xbdI": {
           "video_id": "SgLstB2xbdI",
@@ -3162,7 +3706,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "07:30 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "waterpark fail, waterpark prank, waterpark reaction, slipping ice, storm wind"
+          "search_keywords": "waterpark fail, waterpark prank, waterpark reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "FFH0cgbKLtY": {
           "video_id": "FFH0cgbKLtY",
@@ -3174,7 +3720,9 @@
           "usa_date": "2026-12-10",
           "usa_time": "01:13 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "monster fail, monster prank, monster reaction, couple prank, mom prank"
+          "search_keywords": "monster fail, monster prank, monster reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "wwKSA81o0AQ": {
           "video_id": "wwKSA81o0AQ",
@@ -3186,7 +3734,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "09:03 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "it gets, worse time, it fail, it prank, it reaction"
+          "search_keywords": "it gets, worse time, it fail, it prank, it reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "awOETgjj6K8": {
           "video_id": "awOETgjj6K8",
@@ -3198,7 +3748,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "05:52 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack"
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "yEZ0foAm320": {
           "video_id": "yEZ0foAm320",
@@ -3210,7 +3762,9 @@
           "usa_date": "2026-12-09",
           "usa_time": "09:06 AM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "random sounds, random fail, random prank, random reaction, mic prank"
+          "search_keywords": "random sounds, random fail, random prank, random reaction, mic prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "VuLDRUPta1Q": {
           "video_id": "VuLDRUPta1Q",
@@ -3222,7 +3776,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "09:57 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water pool, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "_PtFZHJxqMw": {
           "video_id": "_PtFZHJxqMw",
@@ -3234,7 +3790,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "06:09 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water pool, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "U9qQFCN92uE": {
           "video_id": "U9qQFCN92uE",
@@ -3246,7 +3804,9 @@
           "usa_date": "2026-12-08",
           "usa_time": "11:16 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank"
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "nJ3N96l-RbI": {
           "video_id": "nJ3N96l-RbI",
@@ -3258,7 +3818,9 @@
           "usa_date": "2026-12-07",
           "usa_time": "09:26 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water slide, big slide, playground slide, slide fail, snow slide"
+          "search_keywords": "water slide, big slide, slide fail, snow slide, water fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "7f7khTv6fYg": {
           "video_id": "7f7khTv6fYg",
@@ -3270,7 +3832,9 @@
           "usa_date": "2026-12-07",
           "usa_time": "06:01 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "axe designs, axe fail, axe prank, axe reaction, funny fail"
+          "search_keywords": "axe designs, axe fail, axe prank, axe reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "v0c3qfDOwoM": {
           "video_id": "v0c3qfDOwoM",
@@ -3282,7 +3846,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "09:14 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "zipline fail, zipline fall, rope swing, zip line, water jump"
+          "search_keywords": "zipline fail, zipline fall, zip line, water jump, zipline prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "tbMyfh3YQGA": {
           "video_id": "tbMyfh3YQGA",
@@ -3294,7 +3860,9 @@
           "usa_date": "2026-12-15",
           "usa_time": "11:45 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow"
+          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "riZbJXaUWXc": {
           "video_id": "riZbJXaUWXc",
@@ -3306,7 +3874,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "12:36 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "fish casting, fish fail, fish prank, fish reaction, couple prank"
+          "search_keywords": "fish casting, fish fail, fish prank, fish reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "g7FR1yHNehI": {
           "video_id": "g7FR1yHNehI",
@@ -3318,7 +3888,9 @@
           "usa_date": "2026-12-16",
           "usa_time": "09:32 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "walmart fail, walmart prank, walmart reaction, couple prank, mom prank"
+          "search_keywords": "walmart fail, walmart prank, walmart reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "i7e8GYjKMdo": {
           "video_id": "i7e8GYjKMdo",
@@ -3330,7 +3902,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "09:06 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "fishing fail, fishing prank, fishing reaction, couple prank, mom prank"
+          "search_keywords": "fishing fail, fishing prank, fishing reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "WCz3ge39qkQ": {
           "video_id": "WCz3ge39qkQ",
@@ -3342,7 +3916,9 @@
           "usa_date": "2026-12-17",
           "usa_time": "07:46 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice cream",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "xioWWGDxkxI": {
           "video_id": "xioWWGDxkxI",
@@ -3354,7 +3930,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "11:25 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "diving fail, diving prank, diving reaction, couple prank, mom prank"
+          "search_keywords": "diving fail, diving prank, diving reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "oTjMys54Ky0": {
           "video_id": "oTjMys54Ky0",
@@ -3366,7 +3944,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "09:07 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "coca-cola fail, coca-cola prank, coca-cola reaction, couple prank, mom prank"
+          "search_keywords": "coca-cola fail, coca-cola prank, coca-cola reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "lSe73bCEACs": {
           "video_id": "lSe73bCEACs",
@@ -3378,7 +3958,9 @@
           "usa_date": "2026-12-19",
           "usa_time": "06:43 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank"
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "3hitCV5MX9M": {
           "video_id": "3hitCV5MX9M",
@@ -3390,7 +3972,9 @@
           "usa_date": "2026-12-20",
           "usa_time": "08:29 PM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail"
+          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "LU2boFYhw-w": {
           "video_id": "LU2boFYhw-w",
@@ -3402,7 +3986,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "02:51 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "haircut fails, haircut fail, haircut prank, haircut reaction, excavator"
+          "search_keywords": "haircut fails, haircut fail, haircut prank, haircut reaction, excavator",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "QRidFVZpbcA": {
           "video_id": "QRidFVZpbcA",
@@ -3414,7 +4000,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "10:00 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "iphone unboxing, unboxing fails, iphone fail, iphone prank, iphone reaction"
+          "search_keywords": "iphone unboxing, unboxing fails, iphone fail, iphone prank, iphone reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "AhfdpJ75yyQ": {
           "video_id": "AhfdpJ75yyQ",
@@ -3426,7 +4014,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "07:00 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "coca-cola fail, coca-cola prank, coca-cola reaction, couple prank, mom prank"
+          "search_keywords": "coca-cola fail, coca-cola prank, coca-cola reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "tWqZABF0qtc": {
           "video_id": "tWqZABF0qtc",
@@ -3438,7 +4028,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "09:29 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank"
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "FPHG7C6pdlQ": {
           "video_id": "FPHG7C6pdlQ",
@@ -3450,7 +4042,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "08:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "lego fail, lego prank, lego reaction, couple prank, mom prank"
+          "search_keywords": "lego fail, lego prank, lego reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "P6BCDogZ_u0": {
           "video_id": "P6BCDogZ_u0",
@@ -3462,7 +4056,9 @@
           "usa_date": "2026-12-21",
           "usa_time": "02:54 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "cops vs, vs animals, cops fail, cops prank, cops reaction"
+          "search_keywords": "cops vs, vs animals, cops fail, cops prank, cops reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "f0_uuadq2wU": {
           "video_id": "f0_uuadq2wU",
@@ -3474,7 +4070,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "01:00 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water pool, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "dTaJBdio56k": {
           "video_id": "dTaJBdio56k",
@@ -3486,7 +4084,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "10:00 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "tesla fail, tesla prank, tesla reaction, couple prank, mom prank"
+          "search_keywords": "tesla fail, tesla prank, tesla reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "oYF2B_I9oIg": {
           "video_id": "oYF2B_I9oIg",
@@ -3498,7 +4098,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "07:00 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "martial arts, martial fail, martial prank, martial reaction, couple prank"
+          "search_keywords": "martial arts, martial fail, martial prank, martial reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "le7guiTqiAw": {
           "video_id": "le7guiTqiAw",
@@ -3510,7 +4112,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "04:00 PM EST",
           "topic": "Food & Cooking",
-          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail"
+          "search_keywords": "cold weather, cold fail, cold prank, cold reaction, cooking fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ivsbMKRZoM4": {
           "video_id": "ivsbMKRZoM4",
@@ -3522,7 +4126,9 @@
           "usa_date": "2026-12-22",
           "usa_time": "08:28 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "mAixR8tJc8I": {
           "video_id": "mAixR8tJc8I",
@@ -3534,7 +4140,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "01:13 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "amusement park, amusement fail, amusement prank, amusement reaction, funny fail"
+          "search_keywords": "amusement park, amusement fail, amusement prank, amusement reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "y520-T9lQKU": {
           "video_id": "y520-T9lQKU",
@@ -3546,7 +4154,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "07:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "products china, products fail, products prank, products reaction, funny fail"
+          "search_keywords": "products china, products fail, products prank, products reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "-jXAxVCeN88": {
           "video_id": "-jXAxVCeN88",
@@ -3558,7 +4168,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "06:30 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water pool, water fail, water prank, water reaction, slipping ice"
+          "search_keywords": "water pool, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8CVi2fy9ouI": {
           "video_id": "8CVi2fy9ouI",
@@ -3570,7 +4182,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "04:08 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "frozen fail, frozen prank, frozen reaction, couple prank, mom prank"
+          "search_keywords": "frozen fail, frozen prank, frozen reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "hAoWxGJZ1Zo": {
           "video_id": "hAoWxGJZ1Zo",
@@ -3582,7 +4196,9 @@
           "usa_date": "2026-12-23",
           "usa_time": "09:30 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "parkour fail, parkour prank, parkour reaction, funny fail, instant karma"
+          "search_keywords": "parkour fail, parkour prank, parkour reaction, funny fail, instant karma",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "9dwHkZMnRGs": {
           "video_id": "9dwHkZMnRGs",
@@ -3594,7 +4210,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "10:17 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "playground fail, playground prank, playground reaction, couple prank, mom prank"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:playground)",
+          "policy_safe": false,
+          "policy_flag": "keyword:playground"
         },
         "VVnX5sCioMI": {
           "video_id": "VVnX5sCioMI",
@@ -3606,7 +4224,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "08:22 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "_08k14kVkCs": {
           "video_id": "_08k14kVkCs",
@@ -3618,7 +4238,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "08:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow"
+          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing falls",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "xisEnxfGp8U": {
           "video_id": "xisEnxfGp8U",
@@ -3630,7 +4252,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "06:23 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank"
+          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "5GrtepneCAQ": {
           "video_id": "5GrtepneCAQ",
@@ -3642,7 +4266,9 @@
           "usa_date": "2026-12-24",
           "usa_time": "02:00 PM EST",
           "topic": "Cars & Driving",
-          "search_keywords": "bike fail, bike prank, bike reaction, car drift, dashcam"
+          "search_keywords": "bike fail, bike prank, bike reaction, car drift, dashcam",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gvuP9ba-8Mg": {
           "video_id": "gvuP9ba-8Mg",
@@ -3654,7 +4280,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "08:54 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "fish fail, fish prank, fish reaction, couple prank, mom prank"
+          "search_keywords": "fish fail, fish prank, fish reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "qnYH51uc06k": {
           "video_id": "qnYH51uc06k",
@@ -3666,7 +4294,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "06:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "unexpected beach, beach find, unexpected fail, unexpected prank, unexpected reaction"
+          "search_keywords": "unexpected beach, beach find, unexpected fail, unexpected prank, unexpected reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ZljO0-ujkKo": {
           "video_id": "ZljO0-ujkKo",
@@ -3678,7 +4308,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "04:00 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "wet animals, wet fail, wet prank, wet reaction, funny dog"
+          "search_keywords": "wet animals, wet fail, wet prank, wet reaction, funny dog",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "eRyGTlhVI4E": {
           "video_id": "eRyGTlhVI4E",
@@ -3690,7 +4322,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "01:53 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "snowball fail, snowball prank, snowball reaction, slipping ice, storm wind"
+          "search_keywords": "snowball fail, snowball prank, snowball reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "4YYegIiOoac": {
           "video_id": "4YYegIiOoac",
@@ -3702,7 +4336,9 @@
           "usa_date": "2026-12-25",
           "usa_time": "08:00 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "fishing easy, easy mode, fishing fail, fishing prank, fishing reaction"
+          "search_keywords": "fishing easy, easy mode, fishing fail, fishing prank, fishing reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "ArdPzL_TAuM": {
           "video_id": "ArdPzL_TAuM",
@@ -3714,7 +4350,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "11:37 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water slide, big slide, playground slide, slide fail, snow slide"
+          "search_keywords": "water slide, big slide, slide fail, snow slide, water fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "OeQdOo7zz7k": {
           "video_id": "OeQdOo7zz7k",
@@ -3726,7 +4364,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "09:01 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "pool fail, pool prank, pool reaction, couple prank, mom prank"
+          "search_keywords": "pool fail, pool prank, pool reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "Pd4zHCVv6FI": {
           "video_id": "Pd4zHCVv6FI",
@@ -3738,7 +4378,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "03:14 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "beach find, beach fail, beach prank, beach reaction, couple prank"
+          "search_keywords": "beach find, beach fail, beach prank, beach reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "VTolBowRU8Y": {
           "video_id": "VTolBowRU8Y",
@@ -3750,7 +4392,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "07:00 AM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank"
+          "search_keywords": "asmr fail, asmr prank, asmr reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "tujKp2INhm8": {
           "video_id": "tujKp2INhm8",
@@ -3762,7 +4406,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "08:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank"
+          "search_keywords": "parachute fail, parachute prank, parachute reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "m2QvzVQNo7s": {
           "video_id": "m2QvzVQNo7s",
@@ -3774,7 +4420,9 @@
           "usa_date": "2026-12-26",
           "usa_time": "06:00 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "trickshot fail, trickshot prank, trickshot reaction, slipping ice, storm wind"
+          "search_keywords": "trickshot fail, trickshot prank, trickshot reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "AjEjDq-13og": {
           "video_id": "AjEjDq-13og",
@@ -3786,7 +4434,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "01:18 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "trampoline fail, trampoline prank, trampoline reaction, couple prank, mom prank"
+          "search_keywords": "trampoline fail, trampoline prank, trampoline reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "gXVd1b4vd8U": {
           "video_id": "gXVd1b4vd8U",
@@ -3798,7 +4448,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "10:49 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "water blob, blob launches, water fail, water prank, water reaction"
+          "search_keywords": "water blob, blob launches, water fail, water prank, water reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "52Ycuv8ePYA": {
           "video_id": "52Ycuv8ePYA",
@@ -3810,7 +4462,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "04:00 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "coke vs, vs mentos, coke fail, coke prank, coke reaction"
+          "search_keywords": "coke vs, vs mentos, coke fail, coke prank, coke reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "8RSxQWaVzNc": {
           "video_id": "8RSxQWaVzNc",
@@ -3822,7 +4476,9 @@
           "usa_date": "2026-12-27",
           "usa_time": "09:44 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "UcWEbMVWQxs": {
           "video_id": "UcWEbMVWQxs",
@@ -3834,7 +4490,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "04:31 PM EST",
           "topic": "Relationship & Family",
-          "search_keywords": "summer surf, summer fail, summer prank, summer reaction, couple prank"
+          "search_keywords": "summer surf, summer fail, summer prank, summer reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "5daItvR1ZiA": {
           "video_id": "5daItvR1ZiA",
@@ -3846,7 +4504,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "01:15 PM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "lego fails, lego fail, lego prank, lego reaction, funny fail"
+          "search_keywords": "lego fails, lego fail, lego prank, lego reaction, funny fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "MgKbNr702zQ": {
           "video_id": "MgKbNr702zQ",
@@ -3858,7 +4518,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "10:38 AM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail"
+          "search_keywords": "christmas fail, santa prank, xmas tree, snow prank, holiday fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "0PA-_iKHOy0": {
           "video_id": "0PA-_iKHOy0",
@@ -3870,7 +4532,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "07:00 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics"
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "sUPShSFd2H8": {
           "video_id": "sUPShSFd2H8",
@@ -3882,7 +4546,9 @@
           "usa_date": "2026-12-29",
           "usa_time": "07:00 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test"
+          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "J5V5vGDlzM4": {
           "video_id": "J5V5vGDlzM4",
@@ -3894,7 +4560,9 @@
           "usa_date": "2026-12-28",
           "usa_time": "07:00 PM EST",
           "topic": "Nature & Weather",
-          "search_keywords": "snowball fail, snowball prank, snowball reaction, slipping ice, storm wind"
+          "search_keywords": "snowball fail, snowball prank, snowball reaction, frozen lake, storm wind",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "y7BrrcjRzfQ": {
           "video_id": "y7BrrcjRzfQ",
@@ -3906,7 +4574,9 @@
           "usa_date": "2026-12-29",
           "usa_time": "01:58 PM EST",
           "topic": "Animals & Pets",
-          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten"
+          "search_keywords": "BLOCKED — Policy Risk (keyword:knife)",
+          "policy_safe": false,
+          "policy_flag": "keyword:knife"
         },
         "76S8YA4WCag": {
           "video_id": "76S8YA4WCag",
@@ -3918,7 +4588,9 @@
           "usa_date": "2026-12-30",
           "usa_time": "07:00 AM EST",
           "topic": "Viral Moments & Fails",
-          "search_keywords": "inventions that, not work, inventions fail, inventions prank, inventions reaction"
+          "search_keywords": "inventions that, not work, inventions fail, inventions prank, inventions reaction",
+          "policy_safe": true,
+          "policy_flag": ""
         },
         "SF1hn2g47tw": {
           "video_id": "SF1hn2g47tw",
@@ -3930,14 +4602,16 @@
           "usa_date": "2026-12-29",
           "usa_time": "07:29 PM EST",
           "topic": "Voice & Sound",
-          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+          "search_keywords": "frozen lake, ice fail, icicle drop, snow fail, ice sounds",
+          "policy_safe": true,
+          "policy_flag": ""
         }
       },
       "handle": "@Rankedflow-z4g",
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "last_scanned": "2026-12-30 07:02 PM IST"
+      "last_scanned": "2026-12-30 09:32 PM IST"
     }
   }
 }

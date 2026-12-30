@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-30",
   "usa_today_date": "2026-12-30",
-  "scanned_at_ist": "2026-12-30 07:02 PM IST",
-  "scanned_at_usa": "2026-12-30 08:32 AM EST",
-  "scanned_at_utc": "2026-12-30T13:32:53.072796+00:00",
+  "scanned_at_ist": "2026-12-30 09:32 PM IST",
+  "scanned_at_usa": "2026-12-30 11:02 AM EST",
+  "scanned_at_utc": "2026-12-30T16:03:08.884021+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -25,11 +25,11 @@
       "1",
       "0",
       "0",
-      "0",
-      "0",
+      "1",
+      "1",
       "0",
       "3",
-      "4"
+      "6"
     ],
     [
       "2026-12-29",
@@ -2065,9 +2065,23 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 0,
-      "total_tracked": 89,
+      "today_uploads_count": 1,
+      "total_tracked": 90,
       "videos": [
+        {
+          "video_id": "VG0cWshv8dE",
+          "title": "Nobody sleeps on New Year's Eve 🎆",
+          "url": "https://www.youtube.com/watch?v=VG0cWshv8dE",
+          "published_utc": "2026-12-30T14:00:38+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-30",
+          "usa_time": "09:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "nobody sleeps, year's eve, nobody fail, nobody prank, nobody reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "NWDi9NepYzY",
           "title": "When selfies go horribly wrong 📸",
@@ -3320,11 +3334,25 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "10.4M subscribers",
-      "subscribers_count": 10400000,
-      "today_uploads_count": 0,
-      "total_tracked": 37,
+      "subscribers_text": "6.95M subscribers",
+      "subscribers_count": 6950000,
+      "today_uploads_count": 1,
+      "total_tracked": 38,
       "videos": [
+        {
+          "video_id": "N8390MQak4M",
+          "title": "RANKING THE BEST PAPER AIRPLANE MOMENTS #usa",
+          "url": "https://www.youtube.com/watch?v=N8390MQak4M",
+          "published_utc": "2026-12-30T15:56:14+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "09:26 PM IST",
+          "usa_date": "2026-12-30",
+          "usa_time": "10:56 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "paper airplane, paper fail, paper prank, paper reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "xbfvldXuIQY",
           "title": "Only HE Can Understand BABIES’ SECRETS!",
