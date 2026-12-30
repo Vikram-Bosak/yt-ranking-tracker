@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-30",
-  "usa_today_date": "2026-12-29",
-  "scanned_at_ist": "2026-12-30 03:11 AM IST",
-  "scanned_at_usa": "2026-12-29 04:41 PM EST",
-  "scanned_at_utc": "2026-12-29T21:41:42.712242+00:00",
+  "usa_today_date": "2026-12-30",
+  "scanned_at_ist": "2026-12-30 07:02 PM IST",
+  "scanned_at_usa": "2026-12-30 08:32 AM EST",
+  "scanned_at_utc": "2026-12-30T13:32:53.072796+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -22,14 +22,14 @@
     ],
     [
       "2026-12-30",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
       "1",
-      "1"
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
     ],
     [
       "2026-12-29",
@@ -688,9 +688,21 @@
       "title": "AuraShorts",
       "subscribers_text": "3.16 million subscribers",
       "subscribers_count": 3160000,
-      "today_uploads_count": 0,
-      "total_tracked": 39,
+      "today_uploads_count": 1,
+      "total_tracked": 40,
       "videos": [
+        {
+          "video_id": "ECKNEaoH4iI",
+          "title": "Ranking The Most Satisfying Friction Moments 🎾",
+          "url": "https://www.youtube.com/watch?v=ECKNEaoH4iI",
+          "published_utc": "2026-12-30T00:04:24+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "05:34 AM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "07:04 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "satisfying friction, satisfying fail, satisfying prank, satisfying reaction, couple prank"
+        },
         {
           "video_id": "8AiUyHpEzlc",
           "title": "Ranking Funniest Cat Prank Moments",
@@ -2938,8 +2950,8 @@
       "channel_id": "UCA1eKcNc14rzY2yv6nWfEUw",
       "handle": "@Ryth",
       "title": "Ryth",
-      "subscribers_text": "6.95M subscribers",
-      "subscribers_count": 6950000,
+      "subscribers_text": "10.4M subscribers",
+      "subscribers_count": 10400000,
       "today_uploads_count": 0,
       "total_tracked": 37,
       "videos": [
@@ -3718,9 +3730,33 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 1,
-      "total_tracked": 73,
+      "today_uploads_count": 3,
+      "total_tracked": 75,
       "videos": [
+        {
+          "video_id": "76S8YA4WCag",
+          "title": "RANKING INVENTIONS THAT SHOULD NOT WORK 📦#usa",
+          "url": "https://www.youtube.com/watch?v=76S8YA4WCag",
+          "published_utc": "2026-12-30T12:00:26+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "05:30 PM IST",
+          "usa_date": "2026-12-30",
+          "usa_time": "07:00 AM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "inventions that, not work, inventions fail, inventions prank, inventions reaction"
+        },
+        {
+          "video_id": "SF1hn2g47tw",
+          "title": "RANKING ICE SOUNDS BY CRUNCH 🧊🥶 #usa",
+          "url": "https://www.youtube.com/watch?v=SF1hn2g47tw",
+          "published_utc": "2026-12-30T00:29:56+00:00",
+          "upload_date": "2026-12-30",
+          "upload_time": "05:59 AM IST",
+          "usa_date": "2026-12-29",
+          "usa_time": "07:29 PM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "slipping ice, frozen lake, ice fail, icicle drop, snow slip"
+        },
         {
           "video_id": "y7BrrcjRzfQ",
           "title": "RANKING BEST CATS VS. FAKE KNIFE🐈#usa",
