@@ -10,7 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from sheets_sync import sync_to_google_sheets
-from topic_keywords import classify_topic, generate_search_keywords
+from topic_keywords import check_policy_safety, classify_topic, generate_search_keywords
 from youtube_scanner import entry_to_dict, fetch_channel_videos, resolve_channel
 
 
@@ -111,6 +111,9 @@ def main() -> int:
                 t = classify_topic(v_title)
                 v_obj["topic"] = t
                 v_obj["search_keywords"] = generate_search_keywords(v_title, t)
+                is_safe, risk_reason = check_policy_safety(v_title, t)
+                v_obj["policy_safe"] = is_safe
+                v_obj["policy_flag"] = risk_reason
 
         ch_state["handle"] = info.handle
         ch_state["title"] = info.title

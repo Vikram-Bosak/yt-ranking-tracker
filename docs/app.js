@@ -1,3 +1,28 @@
+
+const BLOCKED_POLICY_WORDS_JS = new Set([
+  "playground","child","children","childhood","kid","kids","baby","babies",
+  "toddler","toddlers","infant","school","classroom","daycare","minor","minors",
+  "teen","teens","boy","boys","girl","girls","son","daughter","student",
+  "teacher","homework","hallway","swing","seesaw",
+  "accident","accidents","injury","injuries","hurt","bleed","blood","hospital",
+  "crash","choke","slap","punch","beat","fight","fighting","weapon","gun",
+  "knife","chainsaw","suicide","selfharm","dead","death","die","kill","poison",
+  "electrocute","firework","stunt","fire",
+  "nsfw","nude","naked","sexy","bikini","lingerie","kiss","kissing",
+  "drunk","alcohol","drug","drugs","weed","smoke","smoking"
+]);
+function getVideoSafety(v) {
+  if (v && v.policy_safe === false) return { safe: false, flag: v.policy_flag || "policy_risk" };
+  if (v && (v.topic === "Babies & Kids" || v.topic === "School & Classroom")) {
+    return { safe: false, flag: `topic:${v.topic}` };
+  }
+  const clean = String(v?.title || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ");
+  for (const w of clean.split(/\s+/)) {
+    if (BLOCKED_POLICY_WORDS_JS.has(w)) return { safe: false, flag: `keyword:${w}` };
+  }
+  return { safe: true, flag: "" };
+}
+
 const DEFAULT_REPO = "Vikram-Bosak/yt-ranking-tracker";
 const WORKFLOW_FILE = "track-channels.yml";
 
@@ -36,6 +61,7 @@ const els = {
   searchInput: document.getElementById("searchInput"),
   dateFilter: document.getElementById("dateFilter"),
   topicFilter: document.getElementById("topicFilter"),
+  safetyFilter: document.getElementById("safetyFilter"),
   markFilter: document.getElementById("markFilter"),
   btnResetFilters: document.getElementById("btnResetFilters"),
   videosTbody: document.getElementById("videosTbody"),
@@ -587,6 +613,7 @@ function renderVideosTable() {
   const q = els.searchInput.value.trim().toLowerCase();
   const dVal = els.dateFilter.value;
   const tVal = els.topicFilter.value;
+  const sVal = els.safetyFilter ? els.safetyFilter.value : "safe";
   const mVal = els.markFilter ? els.markFilter.value : "all";
   const cutoff24h = Date.now() - 24 * 3600 * 1000;
 
@@ -623,6 +650,9 @@ function renderVideosTable() {
     } else if (!["all", "24h", "today", "usa_today", "yesterday"].includes(dVal) && v.upload_date !== dVal) {
       return false;
     }
+    const sf = getVideoSafety(v);
+    if (sVal === "safe" && !sf.safe) return false;
+    if (sVal === "blocked" && sf.safe) return false;
     if (tVal !== "all" && v.topic !== tVal) return false;
     if (mVal === "unmarked" && v.markColor) return false;
     if (mVal === "yellow" && v.markColor !== "yellow") return false;
@@ -646,7 +676,8 @@ function renderVideosTable() {
       const isToday = v.upload_date === today;
       const ago = formatTimeAgo(v.published_utc);
       const isDone = v.markColor === "yellow";
-      const rowCls = isDone ? "row-marked-yellow" : "";
+      const sf = getVideoSafety(v);
+      const rowCls = !sf.safe ? "row-policy-blocked" : (isDone ? "row-marked-yellow" : "");
       return `
         <tr class="${rowCls}">
           <td>
@@ -674,11 +705,11 @@ function renderVideosTable() {
               <button type="button" class="mini-btn btn-copy-url" data-copy="${esc(v.url)}">📋 Copy URL</button>
             </div>
           </td>
-          <td><span class="pill-topic">${esc(v.topic)}</span></td>
+          <td><span class="pill-topic">${esc(v.topic)}</span>${!sf.safe ? `<div style="margin-top:4px;font-size:0.7rem;font-weight:700;color:#fca5a5;">⛔ BLOCKED (${esc(sf.flag)})</div>` : ""}</td>
           <td>
             <div class="kw-box">
-              <span class="kw-text">${esc(v.search_keywords)}</span>
-              <button type="button" class="mini-btn btn-copy-kw" data-copy="${esc(v.search_keywords)}">📋 Copy</button>
+              <span class="kw-text" style="${!sf.safe ? "color:#fca5a5;font-weight:600;" : ""}">${!sf.safe ? esc(`BLOCKED — Child Safety / Policy Risk (${sf.flag})`) : esc(v.search_keywords)}</span>
+              ${sf.safe ? `<button type="button" class="mini-btn btn-copy-kw" data-copy="${esc(v.search_keywords)}">📋 Copy</button>` : `<button type="button" class="mini-btn" disabled style="opacity:.5;cursor:not-allowed;">🔒 Locked</button>`}
             </div>
           </td>
         </tr>
@@ -815,12 +846,14 @@ els.btnExportCsv.addEventListener("click", exportFilteredCsv);
 els.searchInput.addEventListener("input", renderVideosTable);
 els.dateFilter.addEventListener("change", renderVideosTable);
 els.topicFilter.addEventListener("change", renderVideosTable);
+els.safetyFilter?.addEventListener("change", renderVideosTable);
 els.markFilter?.addEventListener("change", renderVideosTable);
 els.btnResetFilters.addEventListener("click", () => {
   selectedChannel = "all";
   els.searchInput.value = "";
   els.dateFilter.value = "all";
   els.topicFilter.value = "all";
+  if (els.safetyFilter) els.safetyFilter.value = "safe";
   if (els.markFilter) els.markFilter.value = "all";
   renderChannelCards(dashData?.channels || [], dashData?.today_date || "");
   renderVideosTable();

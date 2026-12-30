@@ -55,6 +55,8 @@
     </section>
 
     <div id="scanBanner" class="card scan-banner hidden"></div>
+    <div style="margin:0 0 12px;padding:10px 14px;border-radius:12px;border:1px solid rgba(34,197,94,.4);background:rgba(34,197,94,.1);color:#bbf7d0;font-size:0.84rem;font-weight:600;">🛡️ Child Safety Shield Active — Kids, Baby, Playground, School, Accident, Fight &amp; Adult topics <strong>auto-blocked</strong> हैं (Copy बटन भी lock रहेगा)!</div>
+
 
     <!-- Main Section Switcher (Keeps Tracker & Last 30 Days Radar 100% separate) -->
     <nav class="mode-tabs" role="tablist" aria-label="Dashboard Sections">
@@ -140,6 +142,11 @@
         </select>
         <select id="topicFilter">
           <option value="all">All Topics</option>
+        </select>
+        <select id="safetyFilter" title="Child Safety & Policy Filter">
+          <option value="safe" selected>🛡️ Safe Only (Default)</option>
+          <option value="all">All (Safe + Blocked)</option>
+          <option value="blocked">⛔ Blocked Risky Only</option>
         </select>
         <select id="markFilter">
           <option value="all">All Status</option>
