@@ -91,6 +91,13 @@ function normalizeTopicToken(word) {
   } else if (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") && !w.endsWith("us") && !w.endsWith("is")) {
     w = w.slice(0, -1);
   }
+  if (w.length >= 6 && w.endsWith("ing")) {
+    let base = w.slice(0, -3);
+    if (base.length >= 4 && base[base.length - 1] === base[base.length - 2]) {
+      base = base.slice(0, -1);
+    }
+    w = base;
+  }
   if (w.length < 3 || TOPIC_STOPWORDS.has(w)) return "";
   return w;
 }
