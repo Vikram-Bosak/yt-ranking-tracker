@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-31",
   "usa_today_date": "2026-12-31",
-  "scanned_at_ist": "2026-12-31 02:03 PM IST",
-  "scanned_at_usa": "2026-12-31 03:33 AM EST",
-  "scanned_at_utc": "2026-12-31T08:34:09.022319+00:00",
+  "scanned_at_ist": "2026-12-31 07:17 PM IST",
+  "scanned_at_usa": "2026-12-31 08:47 AM EST",
+  "scanned_at_utc": "2026-12-31T13:48:13.643428+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -42,14 +42,14 @@
       "0",
       "0",
       "1",
-      "1",
-      "1",
-      "0",
-      "0",
+      "2",
       "1",
       "0",
       "0",
-      "10"
+      "1",
+      "0",
+      "0",
+      "11"
     ],
     [
       "2026-12-30",
@@ -6368,8 +6368,8 @@
       "channel_id": "UCHxxntAmzCI1KoyStOCPMlQ",
       "handle": "@RankJumplo",
       "title": "RankJumplo",
-      "subscribers_text": "944 thousand subscribers",
-      "subscribers_count": 944000,
+      "subscribers_text": "945 thousand subscribers",
+      "subscribers_count": 945000,
       "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
@@ -6952,9 +6952,23 @@
       "title": "The Ranking Guy",
       "subscribers_text": "86.9 thousand subscribers",
       "subscribers_count": 86900,
-      "today_uploads_count": 1,
-      "total_tracked": 20,
+      "today_uploads_count": 2,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "ZbINYyQvzK0",
+          "title": "Ranking Relatable Moments While I Fart",
+          "url": "https://www.youtube.com/watch?v=ZbINYyQvzK0",
+          "published_utc": "2026-12-31T13:13:59+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "06:43 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "08:13 AM EST",
+          "topic": "Pranks & Comedy",
+          "search_keywords": "fart prank, elevator prank, funny prank, awkward reaction, friend prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "u4z3pVSt_0E",
           "title": "Ranking Tom Sanders Vines as i Fart",
