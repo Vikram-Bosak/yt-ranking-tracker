@@ -237,6 +237,17 @@
       .map((it) => {
         const isSaved = Boolean(savedMap[it.id]);
         const cl = it.cross_links || {};
+        const dupMatches = typeof window.ytrtFindUploadedMatches === "function" ? window.ytrtFindUploadedMatches(it) : [];
+        const hasDup = dupMatches.length > 0;
+        const dupWarnText = hasDup
+          ? `⚠️ पहले बन चुका है: ${dupMatches.map((m) => `${m.channel_name} (${m.time_ist})`).join(" | ")}`
+          : "";
+        const dupBoxHtml = hasDup
+          ? `<div class="dup-alert-box" style="margin:6px 0;"><div class="dup-alert-head">⚠️ पहले अपलोड हो चुका है</div>${dupMatches
+              .slice(0, 2)
+              .map((m) => `<div class="dup-match-item"><span class="dup-ch-pill">${esc(m.channel_name)}</span><span class="dup-time">🕒 ${esc(m.time_ist || "-")}</span></div>`)
+              .join("")}</div>`
+          : "";
         const thumbHtml = it.thumbnail
           ? `<img class="l30d-thumb" src="${esc(it.thumbnail)}" alt="" loading="lazy" />`
           : `<div class="l30d-thumb-placeholder">${esc(it.niche_emoji || "🔥")}</div>`;
@@ -259,9 +270,10 @@
                 <span class="l30d-stat-vpd">⚡ ${esc(compactNum(it.views_per_day))}/day</span>
                 <span class="l30d-stat-age">${esc(it.published_text)}</span>
               </div>
+              ${dupBoxHtml}
               <div class="l30d-kw-row">
                 <span title="${esc(it.search_keywords)}">🎯 ${esc(it.search_keywords)}</span>
-                <button type="button" class="mini-btn l30d-copy-kw" data-kw="${esc(it.search_keywords)}">Copy</button>
+                <button type="button" class="mini-btn l30d-copy-kw ${hasDup ? "dup-warn" : ""}" data-kw="${esc(it.search_keywords)}" data-dup-warn="${esc(dupWarnText)}">${hasDup ? "⚠️ Copy" : "Copy"}</button>
               </div>
               <div class="l30d-actions">
                 <a class="mini-btn" href="${esc(it.url)}" target="_blank" rel="noopener">▶ Watch ↗</a>
@@ -278,7 +290,8 @@
 
     els.grid.querySelectorAll(".l30d-copy-kw").forEach((btn) => {
       btn.addEventListener("click", () => {
-        navigator.clipboard.writeText(btn.dataset.kw).then(() => toast("✓ Radar Keywords Copied!")).catch(() => {});
+        const warn = btn.dataset.dupWarn;
+        navigator.clipboard.writeText(btn.dataset.kw).then(() => toast(warn ? `✓ Copied! ${warn}` : "✓ Radar Keywords Copied!")).catch(() => {});
       });
     });
 

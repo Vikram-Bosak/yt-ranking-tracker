@@ -54,6 +54,7 @@ const els = {
   dailyMatrixWrap: document.getElementById("dailyMatrixWrap"),
 
   activeChannelTitle: document.getElementById("activeChannelTitle"),
+  uploaderSyncStats: document.getElementById("uploaderSyncStats"),
   markedStats: document.getElementById("markedStats"),
   markDbStatus: document.getElementById("markDbStatus"),
   filteredCount: document.getElementById("filteredCount"),
@@ -69,6 +70,39 @@ const els = {
 };
 
 const MARKS_DB_PATH = "docs/data/marks.json";
+const UPLOADER_HISTORY_URL = "https://vikram-bosak.github.io/ranking-shorts-studio/data/history.json";
+const UPLOADER_STATE_URL = "https://vikram-bosak.github.io/ranking-shorts-studio/data/state.json";
+
+const TOPIC_STOPWORDS = new Set([
+  "ranking","rank","ranked","moments","moment","funniest","funny","hilarious","crazy","craziest",
+  "insane","epic","best","top","ever","viral","shorts","short","usa","video","videos","clip","clips",
+  "most","the","a","an","of","in","on","at","to","and","or","for","with","when","that","this",
+  "nobody","expected","unexpected","amazing","unbelievable","wild","awkward","ultimate","real",
+  "fail","fails","failed","prank","pranks","reaction","reactions","accident","accidents",
+  "encounter","encounters","caught","camera","people","things","times","time","try","trying",
+  "hit","different","core","memory","memories","peak","true","impossible","ignore","just","got","getting"
+]);
+
+function normalizeTopicToken(word) {
+  let w = String(word || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (!w || TOPIC_STOPWORDS.has(w)) return "";
+  if (w.length > 4 && w.endsWith("ies")) {
+    w = `${w.slice(0, -3)}y`;
+  } else if (w.length > 3 && w.endsWith("s") && !w.endsWith("ss") && !w.endsWith("us") && !w.endsWith("is")) {
+    w = w.slice(0, -1);
+  }
+  if (w.length < 3 || TOPIC_STOPWORDS.has(w)) return "";
+  return w;
+}
+
+function extractCoreTokens(text) {
+  const out = new Set();
+  for (const part of String(text || "").split(/[\s_\-#,/|]+/)) {
+    const t = normalizeTopicToken(part);
+    if (t) out.add(t);
+  }
+  return out;
+}
 
 let dashData = null;
 let selectedChannel = "all";
@@ -78,6 +112,104 @@ let videoMarks = {};
 let remoteMarksSha = "";
 let dbSyncTimer = null;
 let dbSyncInFlight = false;
+let uploaderEntries = [];
+
+function buildUploaderEntries(histArr, stateObj) {
+  const entries = [];
+  const seenIds = new Set();
+  const seenKeys = new Set();
+
+  const addEntry = (raw) => {
+    const title = String(raw.title || "").trim();
+    if (!title) return;
+    const status = String(raw.status || raw.privacy_status || "").toLowerCase();
+    if (status === "failed") return;
+    const dedupKey = raw.youtube_id || `${raw.channel_name || ""}|${title.toLowerCase()}`;
+    if (seenKeys.has(dedupKey)) return;
+    seenKeys.add(dedupKey);
+    if (raw.drive_file_id) seenIds.add(raw.drive_file_id);
+
+    const coreTokens = extractCoreTokens(title);
+    if (Array.isArray(raw.topic_tokens)) {
+      for (const tk of raw.topic_tokens) {
+        const nt = normalizeTopicToken(tk);
+        if (nt) coreTokens.add(nt);
+      }
+    }
+    if (!coreTokens.size) return;
+
+    entries.push({
+      title,
+      channel_name: raw.channel_name || raw.channel_id || "Uploader",
+      time_ist: raw.time_ist || raw.uploaded_at_ist || "",
+      scheduled_for_ist: raw.scheduled_for_ist || "",
+      status: raw.status || raw.privacy_status || "uploaded",
+      youtube_url: raw.youtube_url || "",
+      youtube_id: raw.youtube_id || "",
+      coreTokens,
+    });
+  };
+
+  if (Array.isArray(histArr)) {
+    histArr.forEach(addEntry);
+  }
+  const uploadedFiles = stateObj?.uploaded_files || {};
+  for (const [fid, s] of Object.entries(uploadedFiles)) {
+    if (seenIds.has(fid)) continue;
+    const cleanTitle = String(s.file_name || "").replace(/\.[^.]+$/, "").replace(/_/g, " ").trim();
+    addEntry({
+      drive_file_id: fid,
+      title: cleanTitle,
+      channel_name: s.channel_name || s.channel_id,
+      uploaded_at_ist: s.uploaded_at_ist,
+      scheduled_for_ist: s.scheduled_for_ist,
+      privacy_status: s.privacy_status,
+      youtube_url: s.youtube_url,
+      youtube_id: s.youtube_id,
+    });
+  }
+  return entries;
+}
+
+async function fetchUploaderHistory() {
+  try {
+    const [hRes, sRes] = await Promise.all([
+      fetch(`${UPLOADER_HISTORY_URL}?_=${Date.now()}`, { cache: "no-store" }),
+      fetch(`${UPLOADER_STATE_URL}?_=${Date.now()}`, { cache: "no-store" }).catch(() => null),
+    ]);
+    const histArr = hRes?.ok ? await hRes.json() : [];
+    const stateObj = sRes?.ok ? await sRes.json() : {};
+    uploaderEntries = buildUploaderEntries(histArr, stateObj);
+  } catch (err) {
+    console.warn("Uploader history fetch failed:", err);
+  }
+}
+
+function findUploadedTopicMatches(v) {
+  if (!uploaderEntries.length) return [];
+  const titleTokens = extractCoreTokens(v?.title || "");
+  const kwTokens = extractCoreTokens(v?.search_keywords || "");
+  const allTokens = new Set([...titleTokens, ...kwTokens]);
+  if (!allTokens.size) return [];
+
+  const matches = [];
+  for (const u of uploaderEntries) {
+    let overlapCount = 0;
+    let hitsTitle = false;
+    for (const tk of u.coreTokens) {
+      if (allTokens.has(tk)) {
+        overlapCount += 1;
+        if (titleTokens.has(tk)) hitsTitle = true;
+      }
+    }
+    if (overlapCount === u.coreTokens.size || overlapCount >= 2 || hitsTitle) {
+      matches.push(u);
+    }
+  }
+  return matches;
+}
+
+window.ytrtFindUploadedMatches = findUploadedTopicMatches;
 let dbDirty = false;
 
 function normalizeMarksMap(raw) {
@@ -395,11 +527,12 @@ function getUsaDateTime(v) {
 
 async function fetchDashboardData() {
   const gasUrl = els.appsScriptUrl.value.trim();
-  // Always load GitHub Pages pre-built dashboard.json + permanent marks DB in parallel
+  // Always load GitHub Pages pre-built dashboard.json + permanent marks DB + uploader history in parallel
   try {
     const [res] = await Promise.all([
       fetch(`data/dashboard.json?_=${Date.now()}`, { cache: "no-store" }),
       fetchMarksFromDatabase(),
+      fetchUploaderHistory(),
     ]);
     if (res.ok) {
       dashData = await res.json();
@@ -632,7 +765,17 @@ function renderVideosTable() {
 
   flat.sort((a, b) => String(b.published_utc || b.upload_date).localeCompare(String(a.published_utc || a.upload_date)));
 
+  for (const v of flat) {
+    v.uploaderMatches = findUploadedTopicMatches(v);
+  }
+
   const markedTotal = flat.filter((v) => Boolean(v.markColor)).length;
+  const dupTotal = flat.filter((v) => v.uploaderMatches.length > 0).length;
+  if (els.uploaderSyncStats) {
+    els.uploaderSyncStats.textContent = uploaderEntries.length
+      ? `🎬 ${uploaderEntries.length} Uploaded · ⚠️ ${dupTotal} Topic Matches`
+      : "🎬 Uploader Sync: 0";
+  }
   if (els.markedStats) {
     els.markedStats.textContent = `✓ ${markedTotal} Marked · ${flat.length - markedTotal} Pending`;
   }
@@ -656,6 +799,8 @@ function renderVideosTable() {
     if (tVal !== "all" && v.topic !== tVal) return false;
     if (mVal === "unmarked" && v.markColor) return false;
     if (mVal === "yellow" && v.markColor !== "yellow") return false;
+    if (mVal === "uploaded_dup" && !v.uploaderMatches.length) return false;
+    if (mVal === "not_uploaded" && v.uploaderMatches.length > 0) return false;
     if (q) {
       const hay = `${v.channel} ${v.topic} ${v.title} ${v.search_keywords}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -677,7 +822,35 @@ function renderVideosTable() {
       const ago = formatTimeAgo(v.published_utc);
       const isDone = v.markColor === "yellow";
       const sf = getVideoSafety(v);
-      const rowCls = !sf.safe ? "row-policy-blocked" : (isDone ? "row-marked-yellow" : "");
+      const matches = v.uploaderMatches || [];
+      const hasDup = matches.length > 0;
+      const dupWarnText = hasDup
+        ? `⚠️ पहले बन चुका है: ${matches.map((m) => `${m.channel_name} (${m.time_ist})`).join(" | ")}`
+        : "";
+      const rowCls = [
+        !sf.safe ? "row-policy-blocked" : "",
+        isDone ? "row-marked-yellow" : "",
+        sf.safe && hasDup ? "row-uploaded-dup" : "",
+      ].filter(Boolean).join(" ");
+
+      const dupHtml = hasDup
+        ? `
+          <div class="dup-alert-box">
+            <div class="dup-alert-head">⚠️ इस टॉपिक पर पहले से वीडियो बन/अपलोड हो चुका है (${matches.length})</div>
+            ${matches
+              .slice(0, 3)
+              .map(
+                (m) => `
+              <div class="dup-match-item" title="${esc(m.title)}">
+                <span class="dup-ch-pill">${esc(m.channel_name)}</span>
+                <span class="dup-time">🕒 ${esc(m.time_ist || "-")}${m.scheduled_for_ist ? ` · 📅 Sched: ${esc(m.scheduled_for_ist)}` : ""}</span>
+                ${m.youtube_url ? `<a class="dup-yt-link" href="${esc(m.youtube_url)}" target="_blank" rel="noopener">▶ YT ↗</a>` : ""}
+              </div>`
+              )
+              .join("")}
+          </div>`
+        : "";
+
       return `
         <tr class="${rowCls}">
           <td>
@@ -709,8 +882,13 @@ function renderVideosTable() {
           <td>
             <div class="kw-box">
               <span class="kw-text" style="${!sf.safe ? "color:#fca5a5;font-weight:600;" : ""}">${!sf.safe ? esc(`BLOCKED — Child Safety / Policy Risk (${sf.flag})`) : esc(v.search_keywords)}</span>
-              ${sf.safe ? `<button type="button" class="mini-btn btn-copy-kw" data-copy="${esc(v.search_keywords)}">📋 Copy</button>` : `<button type="button" class="mini-btn" disabled style="opacity:.5;cursor:not-allowed;">🔒 Locked</button>`}
+              ${
+                sf.safe
+                  ? `<button type="button" class="mini-btn btn-copy-kw ${hasDup ? "dup-warn" : ""}" data-copy="${esc(v.search_keywords)}" data-dup-warn="${esc(dupWarnText)}">${hasDup ? "⚠️ Copy" : "📋 Copy"}</button>`
+                  : `<button type="button" class="mini-btn" disabled style="opacity:.5;cursor:not-allowed;">🔒 Locked</button>`
+              }
             </div>
+            ${sf.safe ? dupHtml : ""}
           </td>
         </tr>
       `;
@@ -734,19 +912,23 @@ function renderVideosTable() {
     btn.addEventListener("click", () => copyText(btn.dataset.copy, "✓ Video Link Copied!"));
   });
   els.videosTbody.querySelectorAll(".btn-copy-kw").forEach((btn) => {
-    btn.addEventListener("click", () => copyText(btn.dataset.copy, "✓ Keywords Copied!"));
+    btn.addEventListener("click", () => {
+      const warn = btn.dataset.dupWarn;
+      copyText(btn.dataset.copy, warn ? `✓ Copied! ${warn}` : "✓ Keywords Copied!");
+    });
   });
 }
 
 function exportFilteredCsv() {
   if (!lastFilteredRows.length) return;
-  const headers = ["Mark Status", "Channel", "USA Date", "USA Time", "India Date", "India Time (IST)", "Topic", "Video Title", "Video Link", "Search Keywords"];
+  const headers = ["Mark Status", "Already Uploaded Match", "Channel", "USA Date", "USA Time", "India Date", "India Time (IST)", "Topic", "Video Title", "Video Link", "Search Keywords"];
   const csvEscape = (val) => `"${String(val || "").replace(/"/g, '""')}"`;
   const lines = [
     headers.map(csvEscape).join(","),
-    ...lastFilteredRows.map((v) =>
-      [v.markColor ? `DONE (${v.markColor.toUpperCase()})` : "Pending", v.channel, v.usaDate, v.usaTime, v.upload_date, v.upload_time, v.topic, v.title, v.url, v.search_keywords].map(csvEscape).join(",")
-    ),
+    ...lastFilteredRows.map((v) => {
+      const dupStr = (v.uploaderMatches || []).map((m) => `${m.channel_name} (${m.time_ist}) - ${m.title}`).join(" | ");
+      return [v.markColor ? `DONE (${v.markColor.toUpperCase()})` : "Pending", dupStr, v.channel, v.usaDate, v.usaTime, v.upload_date, v.upload_time, v.topic, v.title, v.url, v.search_keywords].map(csvEscape).join(",");
+    }),
   ];
   const blob = new Blob(["\uFEFF" + lines.join("\n")], { type: "text/csv;charset=utf-8;" });
   const url = URL.createObjectURL(blob);

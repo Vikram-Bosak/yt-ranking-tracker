@@ -124,6 +124,7 @@
       <div class="card-head">
         <h2>3. Videos, Links &amp; Search Keywords (<span id="activeChannelTitle">All Channels</span>)</h2>
         <div class="row-actions">
+          <span id="uploaderSyncStats" class="hint"></span>
           <span id="markedStats" class="hint"></span>
           <span id="markDbStatus" class="hint"></span>
           <span id="filteredCount" class="hint">0 videos</span>
@@ -152,6 +153,8 @@
           <option value="all">All Status</option>
           <option value="unmarked">Pending (Not Done)</option>
           <option value="yellow">🟡 Done (Yellow)</option>
+          <option value="uploaded_dup">⚠️ Already Uploaded (Uploader Match)</option>
+          <option value="not_uploaded">🆕 Not Uploaded Yet</option>
         </select>
         <button id="btnResetFilters" class="btn btn-secondary btn-sm" type="button">Reset</button>
       </div>
