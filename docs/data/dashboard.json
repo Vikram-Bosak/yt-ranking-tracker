@@ -4,9 +4,9 @@
   "timezone": "Asia/Kolkata",
   "today_date": "2026-12-31",
   "usa_today_date": "2026-12-31",
-  "scanned_at_ist": "2026-12-31 01:59 PM IST",
-  "scanned_at_usa": "2026-12-31 03:29 AM EST",
-  "scanned_at_utc": "2026-12-31T08:30:51.406303+00:00",
+  "scanned_at_ist": "2026-12-31 02:03 PM IST",
+  "scanned_at_usa": "2026-12-31 03:33 AM EST",
+  "scanned_at_utc": "2026-12-31T08:34:09.022319+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -1661,7 +1661,7 @@
           "usa_date": "2026-12-10",
           "usa_time": "06:45 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -1910,7 +1910,7 @@
           "usa_date": "2026-09-07",
           "usa_time": "11:01 AM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "zipline fail, zipline fall, zip line, water jump, zipline fails",
+          "search_keywords": "zipline fail, zipline fall, rope swing, zip line, water jump",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -2050,7 +2050,7 @@
           "usa_date": "2026-08-25",
           "usa_time": "08:48 PM EDT",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing fail",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -4197,7 +4197,7 @@
           "usa_date": "2026-12-23",
           "usa_time": "10:51 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, sharpness fail, sharpness prank",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -4379,7 +4379,7 @@
           "usa_date": "2026-12-13",
           "usa_time": "03:18 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, cutting fail, cutting prank",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -4477,7 +4477,7 @@
           "usa_date": "2026-12-10",
           "usa_time": "12:51 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -5073,7 +5073,7 @@
           "usa_date": "2026-12-29",
           "usa_time": "07:00 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, sharpness cut, sharpness fail",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -5367,7 +5367,7 @@
           "usa_date": "2026-12-24",
           "usa_time": "08:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing falls",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -5773,7 +5773,7 @@
           "usa_date": "2026-12-15",
           "usa_time": "09:14 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "zipline fail, zipline fall, zip line, water jump, zipline prank",
+          "search_keywords": "zipline fail, zipline fall, rope swing, zip line, water jump",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -5787,7 +5787,7 @@
           "usa_date": "2026-12-15",
           "usa_time": "11:45 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing fail",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -5857,7 +5857,7 @@
           "usa_date": "2026-12-13",
           "usa_time": "10:33 AM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, snowboard, ski jump, powder snow, ski fail",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -6467,7 +6467,7 @@
           "usa_date": "2026-12-24",
           "usa_time": "01:00 PM EST",
           "topic": "Sports & Stunts",
-          "search_keywords": "skiing, snowboard, ski jump, powder snow, skiing fail",
+          "search_keywords": "skiing, ski crash, snowboard, ski jump, powder snow",
           "policy_safe": true,
           "policy_flag": ""
         },
@@ -6649,7 +6649,7 @@
           "usa_date": "2026-12-10",
           "usa_time": "11:57 PM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, perfect cut, perfect fail",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         }
@@ -8062,7 +8062,7 @@
           "usa_date": "2026-12-19",
           "usa_time": "02:40 AM EST",
           "topic": "Construction & Tools",
-          "search_keywords": "sword cut, satisfying cut, blade test, sharpness fail, sharpness prank",
+          "search_keywords": "sharp knife, knife test, sword cut, satisfying cut, blade test",
           "policy_safe": true,
           "policy_flag": ""
         },
