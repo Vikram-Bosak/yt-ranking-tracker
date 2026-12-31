@@ -72,7 +72,7 @@ RAW_SUBJECT_BANK: list[tuple[tuple[str, ...], list[str]]] = [
     (("horse",), ["funny horse", "horse fail", "horse jump", "wild horse", "horse riding"]),
     (("snake",), ["pet snake", "snake strike", "python", "snake fail", "wild snake"]),
     (("fox",), ["pet fox", "funny fox", "fox laugh", "wild fox", "cute fox"]),
-    (("baby", "babies", "toddler"), ["BLOCKED", "BLOCKED", "BLOCKED", "BLOCKED", "BLOCKED"]),
+    (("baby", "babies", "toddler"), ["funny baby", "baby laugh", "cute baby", "toddler fail", "baby reaction"]),
     (("roller skate", "rollerblade"), ["roller skate", "skate fall", "skating rink", "rollerblade", "skate fail"]),
     (("ice skating", "ice skate"), ["ice skating", "figure skate", "ice hockey", "hockey check", "frozen pond"]),
     (("longboard",), ["longboard", "skateboard", "speed wobble", "downhill skate", "skate bail"]),
@@ -115,7 +115,7 @@ BANNED_SINGLE_WORDS = {
 
 RAW_TOPIC_FALLBACKS: dict[str, list[str]] = {
     "School & Classroom": ["office prank", "daily fail", "adult funny", "reaction clip", "funny moment"],
-    "Babies & Kids": ["BLOCKED", "BLOCKED", "BLOCKED", "BLOCKED", "BLOCKED"],
+    "Babies & Kids": ["funny baby", "baby laugh", "toddler fail", "kids funny", "cute baby"],
     "Animals & Pets": ["funny dog", "funny cat", "pet reaction", "animal fail", "silly puppy"],
     "Voice & Sound": ["mic prank", "voice prank", "funny audio", "scream fail", "deep voice"],
     "Construction & Tools": ["excavator", "power tool", "heavy machine", "demolition", "machine fail"],
@@ -151,7 +151,7 @@ def _is_clean_raw_kw(kw: str) -> bool:
     if not words or len(words) > 2:
         return False
     # Never allow ranking/compilation/clickbait words alone or inside short keyword
-    bad_terms = {"ranking", "moments", "shorts", "viral", "clips", "compilation", "uncanny", "absurd", "usa", "blocked"} | _BLOCKED_SET
+    bad_terms = {"ranking", "moments", "shorts", "viral", "clips", "compilation", "uncanny", "absurd", "usa", "blocked"}
     if any(w in bad_terms for w in words):
         return False
     return True
@@ -166,9 +166,6 @@ def _extract_subject_words(title: str) -> list[str]:
 def generate_search_keywords(title: str, topic: str | None = None) -> str:
     """Return exactly 5 short (1-2 word) raw-clip search keywords without ranking fluff."""
     resolved_topic = topic or classify_topic(title)
-    is_safe, risk_reason = check_policy_safety(title, resolved_topic)
-    if not is_safe:
-        return f"BLOCKED — Policy Risk ({risk_reason})"
     lower_clean = strip_emojis_and_punct(title)
 
     picked: list[str] = []

@@ -834,11 +834,21 @@ function renderVideosTable() {
       const dupWarnText = hasDup
         ? `⚠️ पहले बन चुका है: ${matches.map((m) => `${m.channel_name} (${m.time_ist})`).join(" | ")}`
         : "";
+      const safetyWarnText = !sf.safe
+        ? `⚠️ DANGER (${sf.flag}): Child Safety / Policy Risk — चैनल टर्मिनेट हो सकता है, ध्यान से यूज़ करें!`
+        : "";
       const rowCls = [
         !sf.safe ? "row-policy-blocked" : "",
         isDone ? "row-marked-yellow" : "",
-        sf.safe && hasDup ? "row-uploaded-dup" : "",
+        hasDup ? "row-uploaded-dup" : "",
       ].filter(Boolean).join(" ");
+
+      const safetyAlertHtml = !sf.safe
+        ? `<div class="dup-alert-box" style="border-color:rgba(239,68,68,.65);background:rgba(239,68,68,.15);color:#fecaca;">
+            <div class="dup-alert-head" style="color:#fca5a5;">⚠️ DANGER (${esc(sf.flag)}) — Child Safety / Policy Risk</div>
+            <div style="font-size:10.5px;">चैनल टर्मिनेट होने का ख़तरा है — बहुत ध्यान से यूज़ करें।</div>
+          </div>`
+        : "";
 
       const dupHtml = hasDup
         ? `
@@ -885,17 +895,14 @@ function renderVideosTable() {
               <button type="button" class="mini-btn btn-copy-url" data-copy="${esc(v.url)}">📋 Copy URL</button>
             </div>
           </td>
-          <td><span class="pill-topic">${esc(v.topic)}</span>${!sf.safe ? `<div style="margin-top:4px;font-size:0.7rem;font-weight:700;color:#fca5a5;">⛔ BLOCKED (${esc(sf.flag)})</div>` : ""}</td>
+          <td><span class="pill-topic">${esc(v.topic)}</span>${!sf.safe ? `<div style="margin-top:4px;font-size:0.7rem;font-weight:700;color:#fca5a5;">⚠️ DANGER (${esc(sf.flag)})</div>` : ""}</td>
           <td>
             <div class="kw-box">
-              <span class="kw-text" style="${!sf.safe ? "color:#fca5a5;font-weight:600;" : ""}">${!sf.safe ? esc(`BLOCKED — Child Safety / Policy Risk (${sf.flag})`) : esc(v.search_keywords)}</span>
-              ${
-                sf.safe
-                  ? `<button type="button" class="mini-btn btn-copy-kw ${hasDup ? "dup-warn" : ""}" data-copy="${esc(v.search_keywords)}" data-dup-warn="${esc(dupWarnText)}">${hasDup ? "⚠️ Copy" : "📋 Copy"}</button>`
-                  : `<button type="button" class="mini-btn" disabled style="opacity:.5;cursor:not-allowed;">🔒 Locked</button>`
-              }
+              <span class="kw-text" style="${!sf.safe ? "color:#fecaca;font-weight:600;" : ""}">${esc(v.search_keywords)}</span>
+              <button type="button" class="mini-btn btn-copy-kw ${(hasDup || !sf.safe) ? "dup-warn" : ""}" data-copy="${esc(v.search_keywords)}" data-dup-warn="${esc([safetyWarnText, dupWarnText].filter(Boolean).join(" | "))}">${(hasDup || !sf.safe) ? "⚠️ Copy" : "📋 Copy"}</button>
             </div>
-            ${sf.safe ? dupHtml : ""}
+            ${safetyAlertHtml}
+            ${dupHtml}
           </td>
         </tr>
       `;
@@ -1042,7 +1049,7 @@ els.btnResetFilters.addEventListener("click", () => {
   els.searchInput.value = "";
   els.dateFilter.value = "all";
   els.topicFilter.value = "all";
-  if (els.safetyFilter) els.safetyFilter.value = "safe";
+  if (els.safetyFilter) els.safetyFilter.value = "all";
   if (els.markFilter) els.markFilter.value = "all";
   renderChannelCards(dashData?.channels || [], dashData?.today_date || "");
   renderVideosTable();
