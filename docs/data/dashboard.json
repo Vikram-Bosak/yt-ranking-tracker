@@ -2,11 +2,11 @@
   "spreadsheet_id": "1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc",
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
-  "today_date": "2026-12-31",
+  "today_date": "2027-01-01",
   "usa_today_date": "2026-12-31",
-  "scanned_at_ist": "2026-12-31 07:17 PM IST",
-  "scanned_at_usa": "2026-12-31 08:47 AM EST",
-  "scanned_at_utc": "2026-12-31T13:48:13.643428+00:00",
+  "scanned_at_ist": "2027-01-01 02:40 AM IST",
+  "scanned_at_usa": "2026-12-31 04:10 PM EST",
+  "scanned_at_utc": "2026-12-31T21:10:49.437209+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -31,25 +31,46 @@
       "Total Uploads"
     ],
     [
+      "2027-01-01",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "2"
+    ],
+    [
       "2026-12-31",
       "0",
       "0",
       "1",
-      "0",
+      "3",
+      "4",
+      "1",
       "3",
       "0",
-      "2",
-      "0",
       "0",
       "1",
       "2",
+      "2",
+      "0",
+      "1",
+      "2",
       "1",
       "0",
-      "0",
-      "1",
-      "0",
-      "0",
-      "11"
+      "21"
     ],
     [
       "2026-12-30",
@@ -1077,8 +1098,8 @@
       "0",
       "0",
       "0",
-      "0",
-      "2"
+      "1",
+      "3"
     ],
     [
       "2026-11-06",
@@ -1268,27 +1289,6 @@
       "0",
       "0",
       "1"
-    ],
-    [
-      "2026-09-29",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "1",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "0",
-      "2"
     ]
   ],
   "channels": [
@@ -2342,7 +2342,7 @@
       "title": "Mugi Ranks",
       "subscribers_text": "1 million subscribers",
       "subscribers_count": 1000000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 26,
       "videos": [
         {
@@ -2718,8 +2718,50 @@
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
       "today_uploads_count": 0,
-      "total_tracked": 92,
+      "total_tracked": 95,
       "videos": [
+        {
+          "video_id": "JMW0GizYow4",
+          "title": "Pets have zero respect for personal space 🐾",
+          "url": "https://www.youtube.com/watch?v=JMW0GizYow4",
+          "published_utc": "2026-12-31T18:00:20+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "11:30 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "01:00 PM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "pets have, personal space, pets fail, pets prank, pets reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
+        {
+          "video_id": "E6V3PEswRXI",
+          "title": "The gym is an ego destroyer 💀",
+          "url": "https://www.youtube.com/watch?v=E6V3PEswRXI",
+          "published_utc": "2026-12-31T16:00:29+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "09:30 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "11:00 AM EST",
+          "topic": "Sports & Stunts",
+          "search_keywords": "heavy deadlift, strongman, arm wrestling, gym lift, calisthenics",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
+        {
+          "video_id": "RyyZU3pne9Q",
+          "title": "Childhood memories we almost forgot 🥹",
+          "url": "https://www.youtube.com/watch?v=RyyZU3pne9Q",
+          "published_utc": "2026-12-31T14:00:34+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "07:30 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "09:00 AM EST",
+          "topic": "Babies & Kids",
+          "search_keywords": "childhood memories, almost forgot, childhood fail, childhood prank, childhood reaction",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
+        },
         {
           "video_id": "0qFZ1bQVHo4",
           "title": "Gamers taking things way too seriously 🎮",
@@ -4016,9 +4058,37 @@
       "title": "Ryth",
       "subscribers_text": "6.95M subscribers",
       "subscribers_count": 6950000,
-      "today_uploads_count": 3,
-      "total_tracked": 42,
+      "today_uploads_count": 1,
+      "total_tracked": 44,
       "videos": [
+        {
+          "video_id": "JQ83fBym7-I",
+          "title": "RANKING THE BEST PIN ART WALL MOMENTS #usa",
+          "url": "https://www.youtube.com/watch?v=JQ83fBym7-I",
+          "published_utc": "2026-12-31T19:43:10+00:00",
+          "upload_date": "2027-01-01",
+          "upload_time": "01:13 AM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "02:43 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "pin art, art wall, pin fail, pin prank, pin reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
+        {
+          "video_id": "HdrtyGMFh4k",
+          "title": "RANKING THE BEST PHYSICS MOMENTS #usa",
+          "url": "https://www.youtube.com/watch?v=HdrtyGMFh4k",
+          "published_utc": "2026-12-31T17:37:31+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "11:07 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "12:37 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "physics fail, physics prank, physics reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "qoZS3oGlFTQ",
           "title": "RANKING THE BEST TEAMWORK MOMENTS #usa",
@@ -4616,8 +4686,22 @@
       "subscribers_text": "3.22 million subscribers",
       "subscribers_count": 3220000,
       "today_uploads_count": 0,
-      "total_tracked": 26,
+      "total_tracked": 27,
       "videos": [
+        {
+          "video_id": "XLOWQ_dC6VY",
+          "title": "DON'T CHECK THE SOUND 😭😭",
+          "url": "https://www.youtube.com/watch?v=XLOWQ_dC6VY",
+          "published_utc": "2026-12-31T15:04:58+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "08:34 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "10:04 AM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "mic prank, loud scream, funny audio, jump scare, voice crack",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "8sW_ElSagVs",
           "title": "DON'T CHECK THE SOUND 😭😭",
@@ -4990,9 +5074,23 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 2,
-      "total_tracked": 77,
+      "today_uploads_count": 0,
+      "total_tracked": 78,
       "videos": [
+        {
+          "video_id": "3uK4TSz-7_s",
+          "title": "RANKING THE BEST SKYDIVING JUMP MOMENTS🪂😱 #usa",
+          "url": "https://www.youtube.com/watch?v=3uK4TSz-7_s",
+          "published_utc": "2026-12-31T16:53:27+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "10:23 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "11:53 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "skydiving jump, skydiving fail, skydiving prank, skydiving reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "Uw4Ip0fQ32g",
           "title": "RANKING FUNNIEST PARKOUR FAILS 🏃😂#usa",
@@ -6368,8 +6466,8 @@
       "channel_id": "UCHxxntAmzCI1KoyStOCPMlQ",
       "handle": "@RankJumplo",
       "title": "RankJumplo",
-      "subscribers_text": "945 thousand subscribers",
-      "subscribers_count": 945000,
+      "subscribers_text": "948 thousand subscribers",
+      "subscribers_count": 948000,
       "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
@@ -6661,7 +6759,7 @@
       "title": "misushorts",
       "subscribers_text": "279 thousand subscribers",
       "subscribers_count": 279000,
-      "today_uploads_count": 1,
+      "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
         {
@@ -6952,7 +7050,7 @@
       "title": "The Ranking Guy",
       "subscribers_text": "86.9 thousand subscribers",
       "subscribers_count": 86900,
-      "today_uploads_count": 2,
+      "today_uploads_count": 0,
       "total_tracked": 21,
       "videos": [
         {
@@ -7255,11 +7353,25 @@
       "channel_id": "UCwM6ComZJTQqhDsff3IKimA",
       "handle": "@GoJonPa",
       "title": "GoJonPa",
-      "subscribers_text": "5.84 million subscribers",
-      "subscribers_count": 5840000,
-      "today_uploads_count": 1,
-      "total_tracked": 20,
+      "subscribers_text": "5.85 million subscribers",
+      "subscribers_count": 5850000,
+      "today_uploads_count": 0,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "RG4cffjUS0Q",
+          "title": "RANK DE MOMENTOS NO GELO 🧊 #shorts #viral #neve",
+          "url": "https://www.youtube.com/watch?v=RG4cffjUS0Q",
+          "published_utc": "2026-12-31T15:15:13+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "08:45 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "10:15 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "de momentos, no gelo, de fail, de prank, de reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "BKRNjTD-x9c",
           "title": "RANK DE BICHOS NA QUIROPRAXIA #shorts #viral #animais",
@@ -7458,17 +7570,17 @@
         },
         {
           "video_id": "SoAd5SxTTV4",
-          "title": "RANK DE BEBÊS KUNG FU #shorts #viral #bebes",
+          "title": "KUNG FU BABY RANKING #shorts #viral #babies",
           "url": "https://www.youtube.com/watch?v=SoAd5SxTTV4",
           "published_utc": "2026-12-23T21:15:33+00:00",
           "upload_date": "2026-12-24",
           "upload_time": "02:45 AM IST",
           "usa_date": "2026-12-23",
           "usa_time": "04:15 PM EST",
-          "topic": "Viral Moments & Fails",
-          "search_keywords": "de beb, kung fu, de fail, de prank, de reaction",
-          "policy_safe": true,
-          "policy_flag": ""
+          "topic": "Babies & Kids",
+          "search_keywords": "funny baby, baby laugh, cute baby, toddler fail, baby reaction",
+          "policy_safe": false,
+          "policy_flag": "topic:Babies & Kids"
         },
         {
           "video_id": "vzz6lvlP4i4",
@@ -7546,11 +7658,25 @@
       "channel_id": "UCtQ_9aZaGvAaCeeVXLh2qnQ",
       "handle": "@Milosworldus",
       "title": "Milo",
-      "subscribers_text": "793 thousand subscribers",
-      "subscribers_count": 793000,
-      "today_uploads_count": 0,
-      "total_tracked": 25,
+      "subscribers_text": "794 thousand subscribers",
+      "subscribers_count": 794000,
+      "today_uploads_count": 1,
+      "total_tracked": 26,
       "videos": [
+        {
+          "video_id": "MTZXneWXYP0",
+          "title": "RANKING THE BEST REAL OR CAKE",
+          "url": "https://www.youtube.com/watch?v=MTZXneWXYP0",
+          "published_utc": "2026-12-31T20:34:49+00:00",
+          "upload_date": "2027-01-01",
+          "upload_time": "02:04 AM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "03:34 PM EST",
+          "topic": "Food & Cooking",
+          "search_keywords": "real cake, real fail, real prank, real reaction, cooking fail",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "TFdiKrLFjUY",
           "title": "RANKING THE BEST PHYSICS MOMENTS",
@@ -7907,11 +8033,25 @@
       "channel_id": "UCeJVhXTGl1y8qSeEFSjf9cA",
       "handle": "@MrPurifiedWater",
       "title": "MrPurifiedWater",
-      "subscribers_text": "2.85 million subscribers",
-      "subscribers_count": 2850000,
+      "subscribers_text": "2.86 million subscribers",
+      "subscribers_count": 2860000,
       "today_uploads_count": 0,
-      "total_tracked": 19,
+      "total_tracked": 20,
       "videos": [
+        {
+          "video_id": "wa_BjQmJmL8",
+          "title": "Ranking Best Of Pool Moments",
+          "url": "https://www.youtube.com/watch?v=wa_BjQmJmL8",
+          "published_utc": "2026-12-31T17:59:34+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "11:29 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "12:59 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "pool fail, pool prank, pool reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "SxiGPVfgx70",
           "title": "Ranking Best Of Smoothest Moments",
@@ -8186,9 +8326,23 @@
       "title": "Hurly",
       "subscribers_text": "1 MILLION SUBSCRIBERS",
       "subscribers_count": 1000000,
-      "today_uploads_count": 1,
-      "total_tracked": 20,
+      "today_uploads_count": 0,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "EAao01mJz28",
+          "title": "Ranking REALLY annoying moments😎😒",
+          "url": "https://www.youtube.com/watch?v=EAao01mJz28",
+          "published_utc": "2026-12-31T17:07:00+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "10:37 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "12:07 PM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "really annoying, really fail, really prank, really reaction, couple prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "CFP7s0kvhe0",
           "title": "Ranking the FUNNIEST winter moments😂",
@@ -8478,8 +8632,22 @@
       "subscribers_text": "1.19 million subscribers",
       "subscribers_count": 1190000,
       "today_uploads_count": 0,
-      "total_tracked": 20,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "rEYKHMQl4Ac",
+          "title": "Ranking Best Cats Parkour Moments 😳",
+          "url": "https://www.youtube.com/watch?v=rEYKHMQl4Ac",
+          "published_utc": "2026-12-31T13:45:27+00:00",
+          "upload_date": "2026-12-31",
+          "upload_time": "07:15 PM IST",
+          "usa_date": "2026-12-31",
+          "usa_time": "08:45 AM EST",
+          "topic": "Animals & Pets",
+          "search_keywords": "funny cat, cat fail, cat jump, angry cat, silly kitten",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "o5F2eeTOERM",
           "title": "Ranking Funniest Orange Cat Moments 😂",
@@ -8769,7 +8937,7 @@
       "subscribers_text": "1.07 million subscribers",
       "subscribers_count": 1070000,
       "today_uploads_count": 0,
-      "total_tracked": 18,
+      "total_tracked": 19,
       "videos": [
         {
           "video_id": "i4_n2oIGeaI",
@@ -9022,6 +9190,20 @@
           "search_keywords": "english premier, league chants, english fail, english prank, english reaction",
           "policy_safe": true,
           "policy_flag": ""
+        },
+        {
+          "video_id": "xJ_eBFcd0fI",
+          "title": "Ranking The Funniest English Teacher Fails 📚😂",
+          "url": "https://www.youtube.com/watch?v=xJ_eBFcd0fI",
+          "published_utc": "2026-11-06T11:00:03-08:00",
+          "upload_date": "2026-11-07",
+          "upload_time": "12:30 AM IST",
+          "usa_date": "2026-11-06",
+          "usa_time": "02:00 PM EST",
+          "topic": "School & Classroom",
+          "search_keywords": "office prank, daily fail, reaction clip, adult funny, exam meme",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
         }
       ]
     }
