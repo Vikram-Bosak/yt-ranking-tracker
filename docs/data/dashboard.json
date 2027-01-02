@@ -3,10 +3,10 @@
   "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1EjpbteIMN5re2M79sEfd_Z_UT9ouBqpj3oQHSzj-oTc/edit",
   "timezone": "Asia/Kolkata",
   "today_date": "2027-01-02",
-  "usa_today_date": "2027-01-01",
-  "scanned_at_ist": "2027-01-02 03:02 AM IST",
-  "scanned_at_usa": "2027-01-01 04:32 PM EST",
-  "scanned_at_utc": "2027-01-01T21:33:31.353738+00:00",
+  "usa_today_date": "2027-01-02",
+  "scanned_at_ist": "2027-01-02 06:24 PM IST",
+  "scanned_at_usa": "2027-01-02 07:54 AM EST",
+  "scanned_at_utc": "2027-01-02T12:55:32.146419+00:00",
   "scan_interval_hours": 3,
   "daily_matrix_rows": [
     [
@@ -35,21 +35,21 @@
       "0",
       "0",
       "0",
-      "1",
-      "0",
-      "0",
-      "0",
-      "0",
+      "2",
       "0",
       "0",
       "1",
+      "0",
+      "0",
+      "1",
+      "1",
+      "1",
       "1",
       "1",
       "1",
       "0",
       "0",
-      "0",
-      "5"
+      "9"
     ],
     [
       "2027-01-01",
@@ -465,11 +465,11 @@
       "0",
       "0",
       "2",
-      "1",
+      "2",
       "0",
       "1",
       "1",
-      "17"
+      "18"
     ],
     [
       "2026-12-12",
@@ -2717,9 +2717,23 @@
       "title": "Rankexa",
       "subscribers_text": "951 thousand subscribers",
       "subscribers_count": 951000,
-      "today_uploads_count": 1,
-      "total_tracked": 97,
+      "today_uploads_count": 2,
+      "total_tracked": 98,
       "videos": [
+        {
+          "video_id": "UbT4MMk-GZc",
+          "title": "School was a daily survival test 🎒",
+          "url": "https://www.youtube.com/watch?v=UbT4MMk-GZc",
+          "published_utc": "2027-01-01T22:00:17+00:00",
+          "upload_date": "2027-01-02",
+          "upload_time": "03:30 AM IST",
+          "usa_date": "2027-01-01",
+          "usa_time": "05:00 PM EST",
+          "topic": "School & Classroom",
+          "search_keywords": "office prank, daily fail, reaction clip, adult funny, exam meme",
+          "policy_safe": false,
+          "policy_flag": "topic:School & Classroom"
+        },
         {
           "video_id": "WpyButGanEY",
           "title": "That one friend with unlimited rizz 😏",
@@ -5144,9 +5158,23 @@
       "title": "Ranked Flow",
       "subscribers_text": "2.93M subscribers",
       "subscribers_count": 2930000,
-      "today_uploads_count": 0,
-      "total_tracked": 79,
+      "today_uploads_count": 1,
+      "total_tracked": 80,
       "videos": [
+        {
+          "video_id": "7PK4e-adGL4",
+          "title": "RANKING THE FUNNIEST WATER SURFING MOMENTS 🏄🌊 #usa",
+          "url": "https://www.youtube.com/watch?v=7PK4e-adGL4",
+          "published_utc": "2027-01-01T23:59:23+00:00",
+          "upload_date": "2027-01-02",
+          "upload_time": "05:29 AM IST",
+          "usa_date": "2027-01-01",
+          "usa_time": "06:59 PM EST",
+          "topic": "Nature & Weather",
+          "search_keywords": "water surfing, water fail, water prank, water reaction, frozen lake",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "6o_eJ5KAFaM",
           "title": "RANKING FUNNIEST TATTOO FAILS ✒️😂#usa",
@@ -6550,8 +6578,8 @@
       "channel_id": "UCHxxntAmzCI1KoyStOCPMlQ",
       "handle": "@RankJumplo",
       "title": "RankJumplo",
-      "subscribers_text": "953 thousand subscribers",
-      "subscribers_count": 953000,
+      "subscribers_text": "956 thousand subscribers",
+      "subscribers_count": 956000,
       "today_uploads_count": 0,
       "total_tracked": 20,
       "videos": [
@@ -6843,9 +6871,23 @@
       "title": "misushorts",
       "subscribers_text": "279 thousand subscribers",
       "subscribers_count": 279000,
-      "today_uploads_count": 0,
-      "total_tracked": 20,
+      "today_uploads_count": 1,
+      "total_tracked": 21,
       "videos": [
+        {
+          "video_id": "-_FTBNYe1io",
+          "title": "Bro is Magnus Blunderson✌🥀",
+          "url": "https://www.youtube.com/watch?v=-_FTBNYe1io",
+          "published_utc": "2027-01-02T01:57:48+00:00",
+          "upload_date": "2027-01-02",
+          "upload_time": "07:27 AM IST",
+          "usa_date": "2027-01-01",
+          "usa_time": "08:57 PM EST",
+          "topic": "Viral Moments & Fails",
+          "search_keywords": "bro is, magnus blunderson, bro fail, bro prank, bro reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "-P0gje-fIew",
           "title": "This guy might be a genius😭🥀",
@@ -7132,8 +7174,8 @@
       "channel_id": "UCUIHcfyZFlTGzP5KdJhkhVg",
       "handle": "@OfficialRankingGuy",
       "title": "The Ranking Guy",
-      "subscribers_text": "86.9 thousand subscribers",
-      "subscribers_count": 86900,
+      "subscribers_text": "87.2 thousand subscribers",
+      "subscribers_count": 87200,
       "today_uploads_count": 1,
       "total_tracked": 22,
       "videos": [
@@ -8187,10 +8229,10 @@
       "channel_id": "UCeJVhXTGl1y8qSeEFSjf9cA",
       "handle": "@MrPurifiedWater",
       "title": "MrPurifiedWater",
-      "subscribers_text": "2.87 million subscribers",
-      "subscribers_count": 2870000,
+      "subscribers_text": "2.88 million subscribers",
+      "subscribers_count": 2880000,
       "today_uploads_count": 1,
-      "total_tracked": 21,
+      "total_tracked": 22,
       "videos": [
         {
           "video_id": "TJcWdrcMXEM",
@@ -8473,6 +8515,20 @@
           "policy_flag": ""
         },
         {
+          "video_id": "912EhSbcWZE",
+          "title": "Ranking Best Of Weirdest Bug Sounds",
+          "url": "https://www.youtube.com/watch?v=912EhSbcWZE",
+          "published_utc": "2026-12-12T12:45:37-08:00",
+          "upload_date": "2026-12-13",
+          "upload_time": "02:15 AM IST",
+          "usa_date": "2026-12-12",
+          "usa_time": "03:45 PM EST",
+          "topic": "Voice & Sound",
+          "search_keywords": "weirdest bug, bug sounds, weirdest fail, weirdest prank, weirdest reaction",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
+        {
           "video_id": "zlC-17-ZnpM",
           "title": "Ranking Best Of Don't Trust Your Eyes (Pt.3)",
           "url": "https://www.youtube.com/watch?v=zlC-17-ZnpM",
@@ -8494,9 +8550,23 @@
       "title": "Hurly",
       "subscribers_text": "1 MILLION SUBSCRIBERS",
       "subscribers_count": 1000000,
-      "today_uploads_count": 0,
-      "total_tracked": 23,
+      "today_uploads_count": 1,
+      "total_tracked": 24,
       "videos": [
+        {
+          "video_id": "_NlW0EMWjZk",
+          "title": "Ranking the BEST OF smoothest moments😎🤡",
+          "url": "https://www.youtube.com/watch?v=_NlW0EMWjZk",
+          "published_utc": "2027-01-02T05:01:48+00:00",
+          "upload_date": "2027-01-02",
+          "upload_time": "10:31 AM IST",
+          "usa_date": "2027-01-02",
+          "usa_time": "12:01 AM EST",
+          "topic": "Relationship & Family",
+          "search_keywords": "smoothest fail, smoothest prank, smoothest reaction, couple prank, mom prank",
+          "policy_safe": true,
+          "policy_flag": ""
+        },
         {
           "video_id": "roHlImYPzfs",
           "title": "Ranking the BEST cold weather moments🥶😅",
